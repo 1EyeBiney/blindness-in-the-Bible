@@ -1156,3 +1156,73 @@ Everything in this folder was retrieved on 2026-10-03 with Brian's approval, usi
 - Retrieved: 2026-10-20, with Brian's approval, for the words page
 - Licence basis: The parsing and lemma data are CC BY-SA 3.0 (morphgnt_README.md). The SBLGNT text is under the SBLGNT end-user licence, which permits free non-commercial use; the site does not republish the Greek text, it only counts and locates lemmas, and quotes the English Berean text.
 - Odd things: One word per line: book-chapter-verse code (04 is John), part of speech, parsing, the word three ways, then the lemma. The site matches by lemma (for example the Greek for blind), not by Strong's number, which these files do not carry. Read by src/greek.py.
+
+## Shelf additions for the spiritual blindness series (13 December 2026)
+
+Retrieved on 2026-12-13 with Brian's approval, using the User-Agent "shelf-research/1.0 (non-commercial Bible study)", at most one request per second. Every request is in `request_log.txt`; fifteen short look-ups made by hand while finding the files (first bytes of a file, the archive.org search and item records) were written into the log afterwards with one shared time.
+
+## Augustine, Homilies on the Gospel of John (Nicene and Post-Nicene Fathers, first series, vol. 7)
+
+- File: `augustine_john_npnf107.txt`
+- Author: Augustine of Hippo; the Tractates on John translated by John Gibb and James Innes, the homilies on 1 John by H. Browne, the Soliloquies by C. C. Starbuck; edited by Philip Schaff
+- Year: Augustine preached these about 406 to 420; this translation 1873, in Schaff's library 1888 (CCEL print basis: New York, Christian Literature Publishing Co., 1886)
+- Source URL: https://www.ccel.org/ccel/s/schaff/npnf107/cache/npnf107.txt
+- Retrieved: 2026-12-13
+- Licence basis: Public domain (pre-1930 text; CCEL header in the file says "Rights: Public Domain").
+- Size: 3,204,445 bytes
+- Odd things: One file holds three works: 124 Tractates on the Gospel of John, ten homilies on 1 John, and the Soliloquies. Tractates are headed 'Tractate XXXIV.' and so on in Roman numerals. Footnote numbers appear as [1234] in the text. Taken for John 1, 8, 9 and 12, and for 1 John 2.
+
+## Delitzsch, Biblical Commentary on the Prophecies of Isaiah, vol. 1 (chapters 1 to 27)
+
+- File: `delitzsch_isaiah_vol1_1884.txt`
+- Author: Franz Delitzsch, translated from the German by James Martin
+- Year: 1884 printing (Edinburgh, T. and T. Clark, Clark's Foreign Theological Library, fourth series, vol. 14; the translation first appeared in 1867)
+- Source URL: https://archive.org/download/isaiahsprophecie01deliuoft/isaiahsprophecie01deliuoft_djvu.txt
+- Retrieved: 2026-12-13
+- Licence basis: Public domain (published 1884, long before the 1930 cut-off; the archive.org record is marked NOT_IN_COPYRIGHT). The text is the OCR of the University of Toronto scan on the Internet Archive (item `isaiahsprophecie01deliuoft`).
+- Size: 1,374,964 bytes after LF normalisation
+- Odd things: Raw OCR with words double-spaced and some misread letters (for example 'ivalk' for 'walk'); Hebrew type is garbled and must not be quoted from this file. Page headers sit in the running text. Chosen over the 1890 translation of the fourth German edition because this is the translation printed in the Keil and Delitzsch set.
+
+## Delitzsch, Biblical Commentary on the Prophecies of Isaiah, vol. 2 (chapters 28 to 66)
+
+- File: `delitzsch_isaiah_vol2_1884.txt`
+- Author: Franz Delitzsch, translated from the German by James Martin
+- Year: 1884 printing (Edinburgh, T. and T. Clark, Clark's Foreign Theological Library, fourth series, vol. 15)
+- Source URL: https://archive.org/download/isaiahsprophecie02deliuoft/isaiahsprophecie02deliuoft_djvu.txt
+- Retrieved: 2026-12-13
+- Licence basis: Public domain (published 1884; the archive.org record is marked NOT_IN_COPYRIGHT). OCR of the University of Toronto scan (item `isaiahsprophecie02deliuoft`).
+- Size: 1,610,711 bytes after LF normalisation
+- Odd things: As volume 1: raw OCR, double-spaced, garbled Hebrew.
+
+## The Letters to the Seven Churches of Asia (W. M. Ramsay)
+
+- File: `ramsay_seven_churches_1904.txt`
+- Author: William Mitchell Ramsay
+- Year: 1904
+- Source URL: https://www.ccel.org/ccel/r/ramsay/letters/cache/letters.txt
+- Retrieved: 2026-12-13
+- Licence basis: Public domain in the United States (published 1904, before the 1930 cut-off). The CCEL header in the file carries no rights line, so the basis is the publication date on the title page in the file.
+- Size: 768,041 bytes
+- Odd things: Ramsay was an archaeologist who travelled Asia Minor; taken for Laodicea (its medical school, the Phrygian eye powder, its wool and its banks) in Revelation 3:14-18. Illustrations are absent from the text file.
+
+## Spurgeon's sermons on blindness, darkness and light (a selection of 64)
+
+- File: `spurgeon_sermons_selected.txt`
+- Author: Charles Haddon Spurgeon
+- Year: preached 1855 to 1891, printed 1855 to 1917 (New Park Street Pulpit and Metropolitan Tabernacle Pulpit)
+- Source URL: https://www.ccel.org/ccel/s/spurgeon/sermons01/cache/sermons01.txt (and sermons02 to sermons63 at the same address pattern)
+- Retrieved: 2026-12-13
+- Licence basis: Public domain (Spurgeon died in 1892 and the last volume was printed in 1917, before the 1930 cut-off). The CCEL volume files carry no rights line.
+- Size: 2,500,720 bytes
+- Odd things: All 63 CCEL volume files were fetched (each request is in the log) and 3,001 sermons were listed by number, title and text; only the 64 whose text is one of this site's passages were kept, each copied whole and unchanged under a heading line 'SERMON No. N | title | text | CCEL volume NN'. The volume files themselves were not kept. CCEL's volumes 7 to 12 and 33 to 36 hold only a few sermons each, so sermons from those years are mostly absent. IMPORTANT: most CCEL volumes from 13 to 61 carry a modernised wording ('you' for 'thou'), not Spurgeon's printed words; volumes 1 to 6 and 62 to 63 are in the original wording. A sermon from a modernised volume must not be quoted as Spurgeon's exact words until the sentence has been checked against an original printing.
+
+## Spurgeon, Immanuel, the Light of Life (sermon No. 2163, on Isaiah 9:1-2)
+
+- File: `spurgeon_sermon_2163_immanuel_the_light_of_life.txt`
+- Author: Charles Haddon Spurgeon
+- Year: preached 14 September 1890; Metropolitan Tabernacle Pulpit, vol. 36
+- Source URL: https://www.spurgeon.org/resource-library/sermons/immanuel-the-light-of-life/
+- Retrieved: 2026-12-13
+- Licence basis: Public domain (preached and printed in 1890). The text was taken from the sermon page of the Spurgeon Library; only Spurgeon's words were kept, and the page's menus and links were removed.
+- Size: 36,392 bytes
+- Odd things: Fetched separately because CCEL's volume 36 does not hold it, and it is the one sermon on the shelf preached on Isaiah 9:2. Original wording, not modernised. The page text has a few scanning slips (for example 'bath he made' for 'hath he made').

@@ -64,6 +64,24 @@ WORKS = [
     ("levy_blindness", "W. Hanks Levy, Blindness and the Blind (1872)",
      "How blind people lived and worked in the nineteenth century, and what was known of earlier times.",
      "Levy was himself blind. His history of the ancient world is thin, and the page that uses him says so.", ["Levy"]),
+    ("augustine_john", "Augustine, Homilies on the Gospel of John (preached about 406 to 420; translated 1873)",
+     "How a preacher sixteen hundred years ago read the light of the world, the man born blind, and the eyes "
+     "that would not see.",
+     "The oldest voice on the shelf. A bishop preaching to his own people in North Africa; he looks for a "
+     "second meaning in most details, and the pages say when a reading is his.", ["Augustine"]),
+    ("delitzsch_isaiah", "Franz Delitzsch, Biblical Commentary on the Prophecies of Isaiah (Martin's translation, "
+     "1884 printing), two volumes",
+     "The setting and the Hebrew of Isaiah's sayings about darkness, light, and a people called blind.",
+     "A German scholar of Hebrew. The scanned text is rough and its Hebrew letters are garbled, so Hebrew is "
+     "taken from the tagged Hebrew Bible, never from this file.", ["Delitzsch"]),
+    ("ramsay_seven_churches", "W. M. Ramsay, The Letters to the Seven Churches of Asia (1904)",
+     "Laodicea as it was: its doctors, its eye powder, its wool and its banks.",
+     "An archaeologist who walked the ground. Read for the cities, not for his views on the book of "
+     "Revelation.", ["Ramsay"]),
+    ("spurgeon_sermon", "C. H. Spurgeon, sermons on the blind and the light (1855 to 1917), a selection",
+     "What a Victorian preacher made of the verses on blindness, darkness and light.",
+     "Sermons, not commentary: warm, plain, and aimed at the listener. Only the sermons on this site's "
+     "passages were kept from the sixty-three volumes.", ["Spurgeon"]),
     ("strongs-hebrew", "Strong's Hebrew dictionary (1894), Open Scriptures edition",
      "The meaning of the Hebrew word behind each law about the blind.",
      "A concordance dictionary: brief glosses, not a modern lexicon. Used for the plain sense of a word.",

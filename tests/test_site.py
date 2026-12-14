@@ -490,7 +490,10 @@ def test_bookshelf_lists_every_source_with_its_pages(tmp_path):
                 assert f in shown, f"{f} is on the shelf but not on the bookshelf page"
     for w in bs.works():
         assert build_site.e(w["title"]) in h and "<b>Terms:</b>" in h
-        if not w["title"].startswith(("The Pulpit", "Easton")):
+        # The last four were shelved on 13 December 2026 for the spiritual blindness series; drop each from this
+        # list when the first page cites it.
+        if not w["title"].startswith(("The Pulpit", "Easton", "Augustine", "Franz Delitzsch", "W. M. Ramsay",
+                                      "C. H. Spurgeon")):
             assert w["pages"], w["title"]
         for href, _ in w["pages"]:
             assert (tmp_path / href).is_file(), href

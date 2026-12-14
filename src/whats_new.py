@@ -13,6 +13,11 @@ FEED = "feed.xml"
 SITE = "https://blindnessinthebible.com/"
 
 ENTRIES = [
+    ("2026-12-13", "Four more old books on the shelf",
+     "Augustine's sermons on the Gospel of John, Delitzsch on Isaiah, Ramsay on the seven churches of Revelation, "
+     "and a selection of Spurgeon's sermons on the blind, the dark and the light. They are for the verses where the "
+     "Bible uses blindness as a picture. No page quotes them yet; the bookshelf says what each is and how to read it.",
+     "bookshelf.html"),
     ("2026-11-23", "Pictures from the episodes on the six sight-lost pages",
      "Zedekiah, Isaac, Jacob, Eli, Ahijah and Samson each now carry four paintings from their episode, under what led "
      "up to it, what happens, in their shoes, and the place and the time, with the map after them. Every picture has "
