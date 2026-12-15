@@ -20,6 +20,13 @@ SECTIONS = {
     "life": ("Living blind, then", "What daily life would have been like for a blind person in each kind of place "
                                    "Scripture shows. Written from what the text says and what the reference shelf "
                                    "adds, with room for the people who know: Brian and others who live without sight."),
+    "spiritual": ("Spiritual blindness", "The Bible calls people blind whose eyes work perfectly well, and it does "
+                                         "it often: about three dozen verses. In not one of them is the person "
+                                         "being called blind a blind person. This series asks who is. Each page "
+                                         "here matches an episode of Not By Sight. The first is the Christmas "
+                                         "study, A great light. The others will be added as the series is made. "
+                                         "The verses themselves are read, group by group, under Blindness as a "
+                                         "picture."),
 }
 
 LAW_PAGES = [
@@ -376,7 +383,173 @@ FAITH_PAGE = {
     ],
 }
 
-PAGES = LAW_PAGES + LIFE_PAGES + [FAITH_PAGE]
+# The series on spiritual blindness (from December 2026): one page for each episode. The first is the Christmas
+# study. Its prose follows the episode script Brian read and approved; his paragraphs are his words from it.
+SPIRITUAL_PAGES = [
+    {
+        "slug": "a-great-light", "section": "spiritual", "title": "A great light",
+        "question": "The Bible tells the birth of Jesus as light coming into darkness. Who saw the light when it "
+                    "came, and who did not?",
+        "passages": [("Isaiah", 9, 1, 2), ("Isaiah", 9, 6, 6), ("Luke", 1, 78, 79), ("Luke", 2, 8, 20),
+                     ("Luke", 2, 25, 32), ("Matthew", 2, 1, 11), ("John", 1, 1, 11), ("John", 8, 12, 12)],
+        "listen": {"youtube": "UPZxjhsfQcU", "mp3": "not_by_sight_17_a_great_light.mp3", "minutes": 37,
+                   "title": "Not By Sight, Episode 17: A great light",
+                   "inside": "the passages read word for word, the Hebrew and Greek words for darkness and light, "
+                             "two imagined scenes, the old books, and Brian's own thoughts, with music. It closes "
+                             "with Silent Night, sung by the Singing Sergeants of the United States Air Force Band"},
+        "around": "Isaiah spoke these words in the years when Assyria took the north of Israel. The country around "
+                  "the Sea of Galilee belonged to two tribes, Zebulun and Naphtali, and it lay open to the armies "
+                  "that came down from the north. The book of Kings gives its fall one verse: Tiglath-pileser king "
+                  "of Assyria captured Galilee, including all the land of Naphtali, and took the people as captives "
+                  "to Assyria (2 Kings 15:29). That was years before the rest of the northern kingdom fell. Isaiah "
+                  "lived through those years, and it is that country he picks out by name. More than seven hundred "
+                  "years later, Luke and Matthew tell of a birth at Bethlehem, about five miles south of Jerusalem, "
+                  "and John opens his Gospel with the same event told as light coming into the world.",
+        "says": "Isaiah names the land that went into the dark early and says it will be honored: the people "
+                "walking in darkness have seen a great light. Four verses later he says how the light will come: "
+                "unto us a child is born. Zechariah sings Isaiah's verse over his own newborn son: the Dawn will "
+                "visit us from on high, to shine on those who live in darkness and in the shadow of death. Luke "
+                "tells us three things about the shepherds and no more. They were living out in the fields, it was "
+                "night, and they were keeping watch. The glory of the Lord shone around them and they were "
+                "terrified, and what the angel gave them was a sentence: good news, a Savior, born today, and a "
+                "sign they could go and check for themselves. They went, and came back praising God for all they "
+                "had heard and seen. Heard comes first. In the Temple, Simeon took the child in his arms and called "
+                "Him a light for revelation to the Gentiles, which is Isaiah again: I will also make You a light "
+                "for the nations (Isaiah 49:6). Then Magi from the east arrived in Jerusalem. They had seen His "
+                "star, taken it to mean that a king had been born to the Jews, and set out, and at the capital they "
+                "asked the way. Herod's chief priests and scribes answered at once, from the prophet Micah: in "
+                "Bethlehem in Judea. The Magi went on and worshiped Him. Matthew does not name one of the scribes "
+                "who went. John says the same of the whole world: the true Light was coming into the world, and "
+                "the world did not recognize Him. Thirty years on, Jesus made His home at Capernaum, in the region "
+                "of Zebulun and Naphtali, and Matthew quotes Isaiah's verse as fulfilled (Matthew 4:13-16). In the "
+                "Temple He said who He was, \"I am the light of the world\" (John 8:12), and He said it a second "
+                "time standing over a man blind from birth (John 9:5).",
+        "notice": "The words carry more than the English shows. The Hebrew word for darkness in Isaiah 9:2 is "
+                  "choshek, said kho-SHEK. Strong's dictionary gives its plain meaning first, the dark, and then "
+                  "what the word is used as a picture of: misery, destruction, death, ignorance, sorrow, "
+                  "wickedness. Six things, and every one of them can happen at noon. Having eyes that do not work "
+                  "is not on the list. The word for light is or, said ORE: illumination, used in every sense, "
+                  "happiness among them. The shadow of death is three words in English and one in Hebrew, "
+                  "tsalmaveth, said tsal-MAW-veth: shade of death, which the dictionary explains as the grave. "
+                  "Isaiah's people could see the road they were walking on. What they could not see was whether "
+                  "God had forgotten them. In John 1:5 the Berean has \"overcome\" where the King James has "
+                  "\"comprehended\". The Greek word is katalambano, said kat-al-am-BAN-o, and Strong's defines it "
+                  "as to take eagerly, to seize, to possess. A thing can be seized with the hands or with the "
+                  "mind, and we still say that we grasp an idea. Read that way, John's sentence means both at "
+                  "once: the darkness could not put the light out, and it could not take it in. Herod tried the "
+                  "first, with soldiers, and failed. The scribes are the second. They held the answer in their "
+                  "hands and did not grasp it. And John does not write that the light shone. He writes that it "
+                  "shines.",
+        "assumes": "Nothing, and that is worth saying. In these passages the darkness is not knowing: whether God "
+                   "is near, whether He has forgotten His people, who the child is. It is a picture of light and "
+                   "dark, not of eyes that do not work. Night was the shepherds' ordinary work, and Luke does not "
+                   "say the dark troubled them. It was when the light came that they were afraid. The one place a "
+                   "blind person stands beside these words is John 9. There Jesus says \"I am the light of the "
+                   "world\" with a man beside Him who had never seen light at all, and He has just denied that the "
+                   "man's blindness came from anyone's sin. Isaiah had put the two together long before: a light "
+                   "to the nations, to open the eyes of the blind (Isaiah 42:6-7).",
+        "who": "No one in the Christmas story is called blind, and no one in it is blind. Count who saw the light "
+               "when it came. Shepherds on a night watch. A man in the Temple, waiting on one promise before he "
+               "died. Foreigners who saw one star, set out, and asked the way. Count who did not. A king, and the "
+               "best Bible scholars in the country, with the right page open in front of them. Nothing was wrong "
+               "with anyone's eyes in Herod's hall. Those men could read the smallest letters on the scroll. They "
+               "had more light than the Magi, and it did them no good, because knowing where the light is and "
+               "walking toward it are two different things. That is what the Bible means, all through the verses "
+               "this series reads, when it calls people who can see blind: they did not recognize Him, and they "
+               "did not receive Him (John 1:10-11).",
+        "brian": [
+            "My pastor asked me to say a few words on Christmas Eve this year, and he gave me the subject. Light. "
+            "Think about that for a second. He has a whole church full of people who can see, and he asked one "
+            "blind man who can't. I have been totally blind since 2014. I could not tell you whether the lights "
+            "are on in the room I am sitting in right now. So either Pastor John has a sense of humor, or he knows "
+            "something. I think it's both.",
+            "I want to tell you the one thing I wish I could see every Christmas. On Christmas Eve our church "
+            "lights candles, and we sing Silent Night while it happens. Most churches do. I watched it many times "
+            "in the years when I could see, in other churches, and it is such a moving thing to watch. I have never "
+            "seen it in the church I belong to now. I take part in it there, and somebody describes it to me. I "
+            "will be honest with you. When I sat down to work on this episode I teared up just thinking about it, "
+            "and I had not thought about it in a long time.",
+            "So when I tell you in a minute that I do not live in darkness, do not hear me saying that I do not "
+            "miss the light. I do. Both of those things are true.",
+            "Here is the thing. I am no expert on light. But I know darkness. And I can tell you that darkness is "
+            "not the color black. Darkness is not knowing. Not knowing what is in front of you. Not knowing who "
+            "just walked into the room. Not knowing whether you are alone.",
+            "That is the darkness Isaiah was talking about. The people walking in darkness had eyes that worked "
+            "fine. They could see the road. What they could not see was God. They did not know whether He was "
+            "near, or whether He had forgotten them. They did not know whether anyone was in the room. Then one "
+            "night in Bethlehem a baby was born. God did not send a message. He did not send a map. He came "
+            "Himself. He walked into the room, and in time He said who He was.",
+            "I am the light of the world. Whoever follows Me will never walk in the darkness. Now, I follow Him, "
+            "and my eyes still do not work. He never said they would. Listen to what He promised. Not that I would "
+            "always see the road. That I would never walk it in the dark. Because I know who is with me.",
+            "And John says the darkness has not overcome it. He does not say the darkness went away. There is "
+            "still plenty of dark in this world, and some of you listening are carrying some of it this Christmas. "
+            "Grief. Worry. An empty chair at the table. I can't see your face, but I know it is true. And John says "
+            "the dark does not win.",
+            "So here I am, a man who has not seen light in twelve years, telling you that I do not live in "
+            "darkness. The light that came at Christmas is not the kind you need eyes for. This Christmas Eve our "
+            "church will light those candles again. I will be standing in the middle of all that light and I will "
+            "not see one flame. And I will not be in the dark.",
+        ],
+        "place_and_time": [
+            {"text": "Charles Spurgeon preached on Isaiah 9:1-2 in London on 14 September 1890. He called Galilee that "
+                     "\"first land to be invaded by the enemy\", and he saw why Jesus went to live there: "
+                     "\"our Lord made his home in the darkest parts. He looked about and saw no country so "
+                     "ignorant, no country so sorrowful, as Galilee of the Gentiles, and therefore he went there\". "
+                     "Ignorance and sorrow are both on the Hebrew dictionary's list under darkness. Spurgeon read "
+                     "the verse in the King James Bible, which words Isaiah 9:1 differently: lightly afflicted at "
+                     "first, and more grievously afterward. The Berean, like most Bibles since, has humbled in the "
+                     "past and honored in the future.",
+             "source": "C. H. Spurgeon, sermon 2163, \"Immanuel, the Light of Life\" (1890), Metropolitan "
+                       "Tabernacle Pulpit, volume 36."},
+            {"text": "Was the flock on open ground or inside a walled fold? Luke does not say, and the old books "
+                     "describe both. Easton's dictionary has the shepherd of those lands bringing the flock \"home "
+                     "to the fold\" at night. Edersheim, from a passage in the Mishnah, concluded that the flocks "
+                     "near Bethlehem \"lay out all the year round\" and were \"destined for Temple-sacrifices\", so "
+                     "that the men in those fields were raising lambs for the altar. That is his inference, and the "
+                     "page gives it as one.",
+             "source": "Easton's Bible Dictionary (1897), entry \"Shepherd\"; Edersheim, The Life and Times of "
+                       "Jesus the Messiah (1883), Book II, chapter VI."},
+            {"text": "Matthew Henry noticed who did not get the news that night. The angel \"was not sent to the "
+                     "chief priests or the elders (they were not prepared to receive these tidings), but to a "
+                     "company of poor shepherds\". And when the chief priests and scribes had told Herod the place "
+                     "and stayed where they were, he could not get over it: \"it is very strange that they went "
+                     "alone; that not one person of the court, church, or city, should accompany them, if not in "
+                     "conscience, yet in civility to them, or touched with a curiosity to see this young prince.\"",
+             "source": "Matthew Henry, Commentary on the Whole Bible (1706-1721), on Luke 2 and Matthew 2."},
+            {"text": "The scribes' answer was the common one. Edersheim says Micah's prediction \"was at the time "
+                     "universally understood as pointing to Bethlehem, as the birthplace of the Messiah\". "
+                     "Bethlehem, in Easton's words, \"is about 5 miles south of Jerusalem\": less than two hours "
+                     "on foot.",
+             "source": "Edersheim, The Life and Times of Jesus the Messiah (1883), Book II, chapter VIII; Easton's "
+                       "Bible Dictionary (1897), entry \"Bethlehem\"."},
+            {"text": "Simeon's words about the Gentiles were not what most people in the Temple courts were "
+                     "waiting for. Luke does not call him a priest or a teacher, only righteous and devout. "
+                     "Edersheim says there was nothing of the Jewish thinking of his day in what Simeon first "
+                     "said, \"only what was of the Old Testament\". The light for the nations had been in "
+                     "Isaiah's scroll for seven hundred years.",
+             "source": "Edersheim, The Life and Times of Jesus the Messiah (1883), Book II, chapter VII."},
+            {"text": "Jesus said \"I am the light of the world\" just after the Feast of Tabernacles. Edersheim "
+                     "describes what Jerusalem had been looking at all that week: at night \"all these vast "
+                     "Temple-buildings stood out, illuminated by the great Candelabras that burned in the Court of "
+                     "the Women, and by the glare of torches\". With those lamps fresh in mind, he says, \"the "
+                     "Pharisees could not have mistaken the Messianic meaning in the words of Jesus\".",
+             "source": "Edersheim, The Life and Times of Jesus the Messiah (1883), Book IV, chapter VI."},
+            {"text": "Augustine was born in North Africa about three hundred and fifty years after Christ. His "
+                     "mother was a Christian. He was not, and for years she prayed for him and wept over him. He "
+                     "was past thirty when he believed. Looking back, he wrote in a prayer: \"Thou flashedst, "
+                     "shonest, and scatteredst my blindness.\" He became bishop of Hippo and took his people "
+                     "through the whole Gospel of John, sermon by sermon. On John 8:12 he said: \"How He has "
+                     "withdrawn thee from the eyes of the flesh, and recalled thee to the eyes of the heart!\" And "
+                     "then this man who could see said of himself and of everyone listening: \"We, too, have been "
+                     "born blind of Adam, and have need of Him to enlighten us.\"",
+             "source": "Augustine, Homilies on the Gospel of John (translated 1873), Tractate XXXIV; Augustine, "
+                       "The Confessions (Pusey's translation, 1838), Book X."},
+        ],
+    },
+]
+
+PAGES = LAW_PAGES + LIFE_PAGES + [FAITH_PAGE] + SPIRITUAL_PAGES
 
 
 def by_section(section: str) -> list[dict]:

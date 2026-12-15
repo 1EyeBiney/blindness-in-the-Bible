@@ -13,6 +13,12 @@ FEED = "feed.xml"
 SITE = "https://blindnessinthebible.com/"
 
 ENTRIES = [
+    ("2026-12-15", "Episode 17: A great light, and a new series",
+     "A Christmas episode, and the first of a series on the people the Bible calls blind, who could all see. Isaiah's "
+     "great light over Galilee, the shepherds, Simeon, the Magi, and the scribes who knew the answer and stayed home, "
+     "with Brian on the candles he cannot see on Christmas Eve. The new page has the study, the old books, the "
+     "player and the map, under a new heading, Spiritual blindness.",
+     "spiritual/a-great-light.html"),
     ("2026-12-13", "Four more old books on the shelf",
      "Augustine's sermons on the Gospel of John, Delitzsch on Isaiah, Ramsay on the seven churches of Revelation, "
      "and a selection of Spurgeon's sermons on the blind, the dark and the light. They are for the verses where the "

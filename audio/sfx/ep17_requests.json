@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "ep17/night_fields_wind_sheep",
+    "seconds": 22,
+    "variants": 2,
+    "influence": 0.5,
+    "loop": true,
+    "prompt": "Open pasture land at night in dry hill country, a low steady wind across grass, a flock of sheep resting close by, soft shifting and rustling of animals, one sheep bleating quietly now and then, calm and wide and very quiet, no insects, no birds, no fire, no voices, no music, no modern sounds",
+    "use": "The opening (four seconds alone, then under the Narrator) and again, closer, under the shepherds scene. Cut it dead for the second of silence before the angel; bring it back low after 'the shepherds alone'."
+  },
+  {
+    "slug": "ep17/stone_hall_scribes_scroll",
+    "seconds": 22,
+    "variants": 2,
+    "influence": 0.55,
+    "loop": false,
+    "prompt": "Interior of a large ancient stone audience hall, a quiet group of older men standing and waiting, the rustle of heavy robes, a single dry cough, sandals shifting on stone, then the dry papery creak of a parchment scroll being slowly unrolled, long reverberant stone acoustics, hushed, no clear words, no music, no modern sounds",
+    "use": "Herod's hall, under the Narrator's imagined scene with the chief priests and scribes."
+  },
+  {
+    "slug": "ep17/many_footsteps_leave_stone_hall",
+    "seconds": 12,
+    "variants": 2,
+    "influence": 0.55,
+    "loop": false,
+    "prompt": "A group of a dozen men in sandals and long robes walking away across a stone hall at an unhurried pace, many overlapping footsteps receding into the distance, robes brushing, reverberant stone room, then a large heavy wooden door closes with a deep thud, silence after, no voices, no music",
+    "use": "The scribes going home at the end of the hall scene. If the door is weak, the library has door_closes_bolt."
+  }
+]

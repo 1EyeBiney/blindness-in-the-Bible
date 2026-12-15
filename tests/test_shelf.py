@@ -8,7 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 SHELF = ROOT / "data" / "raw" / "shelf"
 INDEX = ROOT / "data" / "reference" / "shelf_index.csv"
 ALLOWED = ("gutenberg.org", "ccel.org", "biblehub.com", "en.wikipedia.org", "archive.org", "raw.githubusercontent.com",
-           "spurgeon.org")   # 2026-12-13: one Spurgeon sermon that CCEL does not hold
+           "spurgeon.org",   # 2026-12-13: one Spurgeon sermon that CCEL does not hold
+           "en.wikisource.org")   # 2026-12-13: the hymn texts for the close of the episodes
 
 
 def collapse(s):
@@ -49,7 +50,7 @@ def test_index_rows_point_to_real_text():
 
 def test_request_log_hosts_and_count():
     lines = (SHELF / "request_log.txt").read_text(encoding="utf-8").splitlines()
-    assert 0 < len(lines) <= 220   # 2026-12-13: Augustine, Delitzsch, Ramsay and the 63 Spurgeon volumes; 2026-10-14: the Hebrew dictionary and tagged text; 2026-10-20: the rest of the Hebrew Bible, the Greek dictionary and MorphGNT
+    assert 0 < len(lines) <= 270   # 2026-12-13: the hymn texts; 2026-12-13: Augustine, Delitzsch, Ramsay and the 63 Spurgeon volumes; 2026-10-14: the Hebrew dictionary and tagged text; 2026-10-20: the rest of the Hebrew Bible, the Greek dictionary and MorphGNT
     for ln in lines:
         t, status, url, size = ln.split("\t")
         host = urlparse(url).hostname or ""

@@ -19,3 +19,5 @@ shots/images/
 !shots/images/maps/*.png
 sfx/*/
 deliver/*/captions_burn.*
+# The sampled piano (Salamander Grand, CC BY 3.0): 376 MB of recordings, fetched locally, not for the repository.
+music/instruments/

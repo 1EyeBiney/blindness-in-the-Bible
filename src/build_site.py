@@ -143,6 +143,7 @@ def page(title: str, body: str, current: str, root: str = "", share: dict | None
                              "the water, with the words Not By Sight, studies on blindness in the Bible."}
     nav = [("index.html", "Home"), ("what-blind-means.html", "What blind means"), ("stories/index.html", "The stories"), ("episodes.html", "Episodes"), ("law/index.html", "The law"),
            ("life/index.html", "Living blind, then"), ("picture/index.html", "Blindness as a picture"),
+           ("spiritual/index.html", "Spiritual blindness"),
            ("walk-by-faith.html", "Walk by faith"),
            ("catalog.html", "The catalog"), ("how-it-was-made.html", "How it was made"),
            ("words.html", "The words"), ("brian-asks.html", "Brian asks"), ("check-our-work.html", "Check our work"), ("bookshelf.html", "The bookshelf"),
@@ -553,7 +554,7 @@ def listen_html(listen: dict | None, root: str, law: bool = False) -> str:
         return ""
     yt = e(listen["youtube"])
     what = ("study" if law else "story")
-    inside = ("the law read word for word in its chapter, the Hebrew word followed through the Bible, the old books "
+    inside = listen.get("inside") or ("the law read word for word in its chapter, the Hebrew word followed through the Bible, the old books "
               "in their own voices, and Brian's own thoughts, with music. There are no imagined scenes in the Law episodes"
               if law else
               "the passage read word for word, the place and the time, two imagined scenes, and Brian's own thoughts, "
@@ -791,6 +792,8 @@ answer and the page that answers it in full, and the ones still open.</li>
 village, the walled town, Jerusalem, with and without a guide, and through the centuries since.</li>
 <li><a href="picture/index.html">Blindness as a picture</a>: seven pages reading the verses where blindness stands for
 something else, plainly, and asking who is actually called blind.</li>
+<li><a href="spiritual/index.html">Spiritual blindness</a>: the series on the people the Bible calls blind, who
+could all see. Its first page is the Christmas study, A great light.</li>
 <li><a href="walk-by-faith.html">Walk by faith</a>: the verse the site is named for.</li>
 <li><a href="catalog.html">The catalog</a>: every verse, sorted and open to review.</li>
 <li><a href="how-it-was-made.html">How it was made</a>: the method, and why the quotations can be trusted.</li>
@@ -910,7 +913,7 @@ def render_all(out: Path = OUT) -> None:
         (out / "stories" / f"{t['slug']}.html").write_text(
             page(t["title"], thread_page(t, bible), "stories/index.html", root="../"), encoding="utf-8")
     import pages as pg
-    for section in ("law", "life"):
+    for section in ("law", "life", "spiritual"):
         (out / section).mkdir(exist_ok=True)
         (out / section / "index.html").write_text(
             page(pg.SECTIONS[section][0], section_index(section), f"{section}/index.html", root="../",

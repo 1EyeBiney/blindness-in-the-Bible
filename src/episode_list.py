@@ -89,6 +89,16 @@ EPISODES = [
      "a man who was blind before his eyes were taken, the quarryman's word naqar, the bronze that ties the first man of "
      "the series to the last, Hebrews 11, and at the end of the six the first verse this program ever read: not whose "
      "fault, but whose glory."),
+    (17, "A great light", "Isaiah 9, Luke 2, Matthew 2 and John 1", ["spiritual/a-great-light"],
+     "A Christmas episode, and the first of a series on the people the Bible calls blind, who could all see. Brian's "
+     "pastor asked the one blind man in the church to speak on Christmas Eve about light. The episode starts seven "
+     "hundred years before Bethlehem, with Galilee marched away into Assyria and Isaiah naming that land for a great "
+     "light. Then the Hebrew words for darkness and light, Luke 2 word for word, the shepherds keeping watch at night, "
+     "Simeon in the Temple, the Magi who saw one star and asked the way, and an imagined hall in Jerusalem where every "
+     "scribe gives the right answer and nobody walks the five miles to Bethlehem. John 1:5 and the Greek word behind "
+     "overcome, Charles Spurgeon on Galilee, Jesus in the Temple saying I am the light of the world, and the count of "
+     "who was in the dark. Brian on the one thing he wishes he could see every Christmas. It closes with Silent "
+     "Night, sung."),
 ]
 
 # The trailer: a short taste of the episodes, on the home page and at the top of the Episodes page.

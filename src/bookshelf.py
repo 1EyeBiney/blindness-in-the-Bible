@@ -69,6 +69,10 @@ WORKS = [
      "that would not see.",
      "The oldest voice on the shelf. A bishop preaching to his own people in North Africa; he looks for a "
      "second meaning in most details, and the pages say when a reading is his.", ["Augustine"]),
+    ("augustine_confessions", "Augustine, The Confessions (written about 397 to 400; Pusey's translation, 1838)",
+     "Augustine's own account of the years before he believed, and of his mother's prayers and tears for him.",
+     "Written as one long prayer, in old English with thee and thou. Read it for his life, not for comment on "
+     "a Bible passage.", ["Confessions"]),
     ("delitzsch_isaiah", "Franz Delitzsch, Biblical Commentary on the Prophecies of Isaiah (Martin's translation, "
      "1884 printing), two volumes",
      "The setting and the Hebrew of Isaiah's sayings about darkness, light, and a people called blind.",
@@ -82,6 +86,10 @@ WORKS = [
      "What a Victorian preacher made of the verses on blindness, darkness and light.",
      "Sermons, not commentary: warm, plain, and aimed at the listener. Only the sermons on this site's "
      "passages were kept from the sixty-three volumes.", ["Spurgeon"]),
+    ("hymns_for_the_close", "Six old hymns, from printings of 1840 to 1920",
+     "The exact words of the hymn that closes each episode.",
+     "Hymn books change the words from one printing to the next, so each hymn is quoted from the one "
+     "old printing kept here. Two of the pages are not yet proofread; the record says which.", ["hymn book"]),
     ("strongs-hebrew", "Strong's Hebrew dictionary (1894), Open Scriptures edition",
      "The meaning of the Hebrew word behind each law about the blind.",
      "A concordance dictionary: brief glosses, not a modern lexicon. Used for the plain sense of a word.",

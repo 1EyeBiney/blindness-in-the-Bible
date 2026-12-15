@@ -597,6 +597,26 @@
         "- Hebron: two or three days, 3 o'clock, where he carried the gate"
       ],
       "description": "Episode 16, Between the pillars. Gaza is in gold, the southernmost of the five Philistine cities, near the sea, where Samson was brought blind, ground grain in the prison, and died with his hands on the pillars. Stand at Gaza and face north; north is twelve o'clock. Ashkelon, another of the five, is half a day up the coast at one o'clock. A line runs inland to Zorah at two o'clock, two days' walk and uphill, the town where Samson was born and the road his brothers carried him home to his father's tomb; the Valley of Sorek, where Delilah lived, lies just below it. Jerusalem is at two o'clock too, past Zorah and farther up, three days from Gaza, a Jebusite town in Samson's day with no temple in it. Hebron is at three o'clock, two or three days east and uphill, the hill he once carried the gate of Gaza toward. The series map ends here, at its south-western corner: from Jerusalem, where it began, the six men's places run to Beersheba, Goshen, Shiloh twice, and now Gaza."
+    },
+    "ep17": {
+      "title": "A great light",
+      "focus": "bethlehem",
+      "visited": [],
+      "route": [
+        "jerusalem",
+        "nazareth",
+        "capernaum"
+      ],
+      "labels": {"jerusalem": [-26, -38, "rm"], "nazareth": [-30, 4, "rm"]},
+      "panel": [
+        "In gold: Bethlehem, the city of David; and the road down from Galilee.",
+        "Facing north from Bethlehem, north at twelve o'clock:",
+        "- Jerusalem: five miles, 12 o'clock, less than two hours",
+        "- Nazareth: three days at least, 12 o'clock, far beyond Jerusalem",
+        "- Capernaum, on the Sea of Galilee: a little right of 12, farther still; Zebulun and Naphtali",
+        "- The east, where the Magi came from: 3 o'clock, across the Jordan and the desert"
+      ],
+      "description": "Episode 17, A great light. Bethlehem is in gold, the city of David, on a ridge in the hill country of Judah. Stand at Bethlehem and face north; north is twelve o'clock. Jerusalem is straight ahead at twelve, about five miles off, less than two hours on foot. A line runs on from Jerusalem to Nazareth, also at twelve o'clock but far beyond, the road Mary and Joseph came down; Edersheim reckons it at three days at the very least. The line ends at Capernaum on the shore of the Sea of Galilee, a little to the right of twelve and farther still. That is the old country of Zebulun and Naphtali, the land Isaiah named, where Jesus made His home thirty years later. At three o'clock, across the Jordan and the desert and off the edge of this map, is the east, where the Magi came from."
     }
   }
 }

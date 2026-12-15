@@ -382,8 +382,8 @@ def test_every_story_and_every_study_page_has_a_banner(tmp_path):
     import stories as st
     build_site.render_all(tmp_path)
     assert {s["slug"] for s in st.STORIES} == set(images.STORY_PICTURES)
-    want = ["index", "stories/index", "law/index", "life/index", "picture/index", "walk-by-faith"]
-    want += [f"{sec}/{p['slug']}" for sec in ("law", "life") for p in pg.by_section(sec)]
+    want = ["index", "stories/index", "law/index", "life/index", "picture/index", "spiritual/index", "walk-by-faith"]
+    want += [f"{sec}/{p['slug']}" for sec in ("law", "life", "spiritual") for p in pg.by_section(sec)]
     want += [f"picture/{p['slug']}" for p in pic.PICTURE_PAGES]
     assert set(want) == set(images.PAGE_PICTURES) - {"about"}
     for key in want:
@@ -493,7 +493,7 @@ def test_bookshelf_lists_every_source_with_its_pages(tmp_path):
         # The last four were shelved on 13 December 2026 for the spiritual blindness series; drop each from this
         # list when the first page cites it.
         if not w["title"].startswith(("The Pulpit", "Easton", "Augustine", "Franz Delitzsch", "W. M. Ramsay",
-                                      "C. H. Spurgeon")):
+                                      "C. H. Spurgeon", "Six old hymns")):
             assert w["pages"], w["title"]
         for href, _ in w["pages"]:
             assert (tmp_path / href).is_file(), href

@@ -34,7 +34,12 @@ def main(remake: bool = False) -> None:
                 raise SystemExit(f"missing source painting: {src}")
             im = Image.open(src).convert("RGB")
             if im.size != images.SOURCE_SIZE:
-                raise SystemExit(f"{src.name} is {im.size}, expected {images.SOURCE_SIZE}")
+                # The paintings for episode 17 came out at 2720 by 1530, under one per cent off the usual shape.
+                # Bring a near miss to the usual size; anything further off is a mistake and stops the run.
+                want, got = images.SOURCE_SIZE[0] / images.SOURCE_SIZE[1], im.width / im.height
+                if abs(got / want - 1) > 0.015:
+                    raise SystemExit(f"{src.name} is {im.size}, expected {images.SOURCE_SIZE}")
+                im = im.resize(images.SOURCE_SIZE, Image.LANCZOS)
             if "crop" in pic:
                 im = im.crop(pic["crop"])
             h = round(im.height * w / im.width)

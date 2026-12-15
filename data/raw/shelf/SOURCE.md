@@ -1225,4 +1225,26 @@ Retrieved on 2026-12-13 with Brian's approval, using the User-Agent "shelf-resea
 - Retrieved: 2026-12-13
 - Licence basis: Public domain (preached and printed in 1890). The text was taken from the sermon page of the Spurgeon Library; only Spurgeon's words were kept, and the page's menus and links were removed.
 - Size: 36,392 bytes
-- Odd things: Fetched separately because CCEL's volume 36 does not hold it, and it is the one sermon on the shelf preached on Isaiah 9:2. Original wording, not modernised. The page text has a few scanning slips (for example 'bath he made' for 'hath he made').
+- Odd things: Fetched separately because CCEL's volume 36 does not hold it, and it is the one sermon on the shelf preached on Isaiah 9:2. Original wording, not modernised. The page text has a few scanning slips (for example 'bath he made' for 'hath he made'). Checked 14 December 2026: CCEL's volume 36 text file (https://www.ccel.org/ccel/s/spurgeon/sermons36/cache/sermons36.txt) does hold a copy of this sermon after all, with modernised punctuation. Where this file reads 'met a blind who told', that copy reads 'met a blind man who told'; episode 17 quotes the sentence with 'man'.
+
+## Hymn texts for the close of the episodes (six hymns)
+
+- File: `hymns_for_the_close.txt`
+- Author: Reginald Heber (1826), Joseph Mohr (1818, in English), Robert Robinson (1758), Fanny J. Crosby (1873), John Newton (1779), Horatio G. Spafford (1873)
+- Year: printings of 1840 (Olney Hymns), 1883 (Gospel Hymns Consolidated), 1918 (The Canadian Soldiers' Song Book) and 1920 (The Army and Navy Hymnal)
+- Source URL: https://en.wikisource.org/wiki/The_Army_and_Navy_Hymnal (hymns 4, 37, 112 and 212); https://en.wikisource.org/wiki/Olney_Hymns_(1840)/Book_1/Hymn_41 ; https://en.wikisource.org/wiki/The_Canadian_Soldiers%27_Song_Book/When_Peace_Like_a_River ; https://archive.org/download/gospelhymnsconso00blis/gospelhymnsconso00blis_djvu.txt (verses 3 and 4 of It Is Well)
+- Retrieved: 2026-12-13
+- Licence basis: Public domain. Every hymn was written before 1900 and every printing used is from before 1930. Wikisource marks The Army and Navy Hymnal as public domain in the United States; its transcriptions are offered under CC BY-SA, which covers the transcribers' work and not the hymns.
+- Size: 6,249 bytes
+- Odd things: Only the six hymns were kept, not the books. The words were copied as transcribed, with the wiki markup and the printed music removed and nothing corrected. The Army and Navy Hymnal pages for Come, Thou Fount and Blessed Assurance are marked on Wikisource as not yet proofread: Come, Thou Fount opens 'O Come' against its own title, has a zero for the letter O in its third verse, and ends 'Seal it from my courts above', a slip for 'for thy courts'; quote only lines checked against a second printing. The Silent Night here is not the familiar John Freeman Young translation after its first verse. The Canadian song book prints three verses of It Is Well and leaves out the last, so verses 3 and 4 were added from the archive.org scan of Gospel Hymns Consolidated (1883), whose first two verses are broken up by the printed music. Three other archive.org scans of Gospel Hymns, one more that returned 404, the CCEL text of Olney Hymns and several searches were fetched while looking and not kept; each request is in the log. A search of gutendex.com returned nothing before it was stopped and is not in the log.
+
+## Augustine, The Confessions (E. B. Pusey's translation)
+
+- File: `augustine_confessions_pg3296.txt`
+- Author: Augustine of Hippo; translated by Edward Bouverie Pusey
+- Year: written about 397 to 400; Pusey's translation 1838; Project Gutenberg eBook 3296 (released 2002, updated 15 September 2026)
+- Source URL: https://www.gutenberg.org/cache/epub/3296/pg3296.txt
+- Retrieved: 2026-12-14
+- Licence basis: Public domain in the United States (an 1838 translation of an ancient work; the Project Gutenberg header says it may be copied and re-used at no cost).
+- Size: 632,170 bytes
+- Odd things: The whole book in one file, thirteen books headed 'BOOK I' and so on, with the Project Gutenberg header and licence text left in. Pusey's English keeps thee and thou and the old verb endings ('scatteredst my blindness'). The dates of writing and of the translation are not stated in the file; they are the commonly given ones. Taken for Augustine's own account of his unbelieving years and his mother Monnica's tears (book 3), his conversion (book 8), her death (book 9), and the line about his blindness (book 10). Fetched with a generic client name.

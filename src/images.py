@@ -388,6 +388,51 @@ for _page, _pics in LAW_PICTURES.items():
     PAGE_PICTURES[_page] = [p for p in PAGE_PICTURES[_page] if p["slot"] == "banner"] + _pics
 
 
+# The series on spiritual blindness: a banner for the section front, and for each page a banner, pictures from its
+# episode under the main sections, and the episode map (December 2026).
+SPIRITUAL_PICTURES = {
+    "spiritual/index": [
+        {"slot": "banner", "source": "ep17_a_great_light/14_one_flame_in_the_dark.jpg", "name": "spiritual-index-banner",
+         "alt": "A small clay oil lamp with a single flame, set on a rough stone ledge. Everything around it is dark, "
+                "and the flame lights only the lamp and a little of the stone.",
+         "caption": "The Light shines in the darkness, and the darkness has not overcome it. From John 1:5." + IMAGINED},
+    ],
+    "spiritual/a-great-light": [
+        {"slot": "banner", "source": "ep17_a_great_light/03_a_great_light.jpg", "name": "spiritual-a-great-light-banner",
+         "alt": "A small group of travelers with a donkey, seen from behind, on a winding road through dark hills. "
+                "Ahead of them the sun is breaking over the far ridge and lighting the road.",
+         "caption": "The people walking in darkness have seen a great light. From Isaiah 9:2. The pictures on this "
+                    "page are paintings made for the episode. They are imagined, not records."},
+        {"slot": "around", "source": "ep17_a_great_light/02_marched_away_from_galilee.jpg", "name": "spiritual-a-great-light-marched-away",
+         "alt": "A long line of people with bundles and donkeys, seen from behind, walking away along a dusty road "
+                "that winds through open hills toward distant mountains.",
+         "caption": "Galilee, including all the land of Naphtali, taken as captives to Assyria." + IMAGINED},
+        {"slot": "says", "source": "ep17_a_great_light/07_the_glory_shone_around.jpg", "name": "spiritual-a-great-light-glory-shone",
+         "alt": "A hillside at night with a flock of sheep. Three shepherds are on their knees, bent low, as broad "
+                "rays of light pour down on them from the sky. A hill town stands in the distance.",
+         "caption": "The glory of the Lord shone around them, and they were terrified." + IMAGINED},
+        {"slot": "word", "source": "ep17_a_great_light/11_herods_hall.jpg", "name": "spiritual-a-great-light-herods-hall",
+         "alt": "A long pillared hall crowded with robed men, seen from behind. One near the front holds an open "
+                "scroll. A throne stands far off at the end of the hall.",
+         "caption": "Every chief priest and scribe, with the right answer from the right scroll." + IMAGINED},
+        {"slot": "place", "source": "ep17_a_great_light/12_the_road_nobody_took.jpg", "name": "spiritual-a-great-light-empty-road",
+         "alt": "A dirt road running from a city gate in a high stone wall toward a small town on a far hill at dusk. "
+                "Two figures stand at the gate. The road is empty.",
+         "caption": "The road from Jerusalem to Bethlehem, about five miles." + IMAGINED},
+        {"slot": "map", "source": "maps/ep17.png", "name": "map-ep17",
+         "alt": "The series map, with Bethlehem marked in gold and a line running north through Jerusalem and "
+                "Nazareth to Capernaum.",
+         "caption": "The map, in words. Stand at Bethlehem and face north, with north at twelve o'clock. Jerusalem is "
+                    "straight ahead at twelve, about five miles off, less than two hours on foot. Nazareth is at "
+                    "twelve o'clock too, far beyond Jerusalem, three days' journey at the least. Capernaum, on the "
+                    "Sea of Galilee, is a little to the right of twelve and farther still: that is Zebulun and "
+                    "Naphtali, the country Isaiah named. The east, where the Magi came from, is at three o'clock, "
+                    "across the Jordan and the desert."},
+    ],
+}
+PAGE_PICTURES.update(SPIRITUAL_PICTURES)
+
+
 def thumbs() -> list[dict]:
     """Story banners, which are also made small for the list of stories."""
     return [pics[0] for pics in STORY_PICTURES.values()]

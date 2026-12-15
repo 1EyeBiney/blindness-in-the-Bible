@@ -1,0 +1,153 @@
+# ep17_a_great_light_v2: shots and credits
+
+Each still, with its written description (for blind viewers and for the record):
+
+- 00:00  Brian's picture.
+- 00:24  A small plain church on a winter afternoon before the service, seen from the back row: empty pews, a lectern, unlit candles on the windowsills, a wreath, nobody there.
+- 00:37  Brian's picture.
+- 00:51  Title card: Not By Sight, Episode 17: A great light, lettered over the shepherds' fields at night.
+- 01:13  The series picture: a clay lamp burning on a windowsill, a dark land at dusk beyond it.
+- 01:28  Men standing together in a lamplit room, turned toward a figure who gestures to them: eyes that cannot see.
+- 01:36  A long line of people walking hand in hand down a valley at dusk.
+- 01:50  The series picture: a clay lamp burning on a windowsill, a dark land at dusk beyond it.
+- 02:01  Brian's picture.
+- 02:13  Title card: Not By Sight, Episode 17: A great light, lettered over the shepherds' fields at night.
+- 02:23  Capernaum on the shore of the Sea of Galilee, from episode 4.
+- 02:39  The shore of the Sea of Galilee, boats and nets, from episode 3.
+- 02:56  The scroll: Scripture being read.
+- 03:17  A long line of people with bundles walking away across a plain toward far northern mountains at dusk, soldiers with spears alongside, all seen from far behind.
+- 03:36  The scroll: Scripture being read.
+- 03:42  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.
+- 04:03  Capernaum on the shore of the Sea of Galilee, from episode 4.
+- 04:21  The scroll: Scripture being read.
+- 04:39  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.
+- 04:50  The scroll: Scripture being read.
+- 05:11  A dark stone room with one small lamp, from episode 14.
+- 05:32  A long line of people walking hand in hand down a valley at dusk.
+- 05:40  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.
+- 05:56  The burial cave at Hebron, from episode 12.
+- 06:15  A long line of people walking hand in hand down a valley at dusk.
+- 06:32  The episode map: Bethlehem in gold, a line north through Jerusalem and Nazareth to Capernaum on the Sea of Galilee. The side panel gives the distances the Narrator reads.
+- 07:24  An old priest at the altar of incense, beside the golden lampstand, from episode 9.
+- 07:45  The scroll: Scripture being read.
+- 08:01  An old priest at the altar of incense, beside the golden lampstand, from episode 9.
+- 08:21  The scroll: Scripture being read.
+- 08:33  A man leading a donkey with a woman riding, seen from behind on a stony road climbing to a small hill town at dusk, a few lamps in its windows.
+- 08:40  A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.
+- 08:56  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 09:09  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 09:27  A lamb in a stone pen and a man's hand on the gate, from episode 9.
+- 09:37  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 09:55  The Temple court in Jerusalem, from episode 1.
+- 10:15  Matthew Henry at his desk, from episode 7.
+- 10:30  Teachers seated in rows in a stone hall, from episode 1.
+- 10:42  The scroll: Scripture being read.
+- 10:49  The same fields flooded with a great golden-white light from above: the shepherds, seen from behind, down on their knees and shielding their eyes, long shadows behind them, the sheep lit bright. No angel is pictured, only the light.
+- 11:35  The same fields flooded with a great golden-white light from above: the shepherds, seen from behind, down on their knees and shielding their eyes, long shadows behind them, the sheep lit bright. No angel is pictured, only the light.
+- 12:04  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 12:11  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 12:20  The scroll: Scripture being read.
+- 12:32  The stable doorway from outside at night: three shepherds from behind, kneeling on their staffs, looking in at the lamplit manger and the baby, the woman seated beside it turned away, stars over the roof.
+- 12:48  A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.
+- 12:53  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 13:03  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 13:26  The Temple court in Jerusalem, from episode 1.
+- 13:38  The scroll: Scripture being read.
+- 14:00  A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.
+- 14:28  A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.
+- 14:54  The Temple court in Jerusalem, from episode 1.
+- 15:09  The scroll: Scripture being read.
+- 15:21  A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.
+- 15:34  The Temple court in Jerusalem, from episode 1.
+- 15:49  The episode map: Bethlehem in gold, a line north through Jerusalem and Nazareth to Capernaum on the Sea of Galilee. The side panel gives the distances the Narrator reads.
+- 16:01  The scroll: Scripture being read.
+- 16:01  Travellers from the east at a great gate of Jerusalem at evening, seen from behind: men in rich robes beside laden camels, one of them asking a gatekeeper who points into the city.
+- 16:20  Travellers from the east at a great gate of Jerusalem at evening, seen from behind: men in rich robes beside laden camels, one of them asking a gatekeeper who points into the city.
+- 16:43  The scroll: Scripture being read.
+- 16:50  A king's great stone hall: a crowd of older men in long robes and prayer shawls, seen from behind, one holding an open scroll, facing a far-off throne where a king sits small and in shadow.
+- 17:17  A king's great stone hall: a crowd of older men in long robes and prayer shawls, seen from behind, one holding an open scroll, facing a far-off throne where a king sits small and in shadow.
+- 17:45  The scroll: Scripture being read.
+- 17:51  A king's great stone hall: a crowd of older men in long robes and prayer shawls, seen from behind, one holding an open scroll, facing a far-off throne where a king sits small and in shadow.
+- 18:09  From a gate of Jerusalem at dusk: an empty road running south over bare hills to a small town on a far ridge, its lamps just lit, and in the foreground the backs of three robed men walking the other way, in through the gate.
+- 18:36  Matthew Henry at his desk, from episode 7.
+- 18:55  From a gate of Jerusalem at dusk: an empty road running south over bare hills to a small town on a far ridge, its lamps just lit, and in the foreground the backs of three robed men walking the other way, in through the gate.
+- 19:01  The scroll: Scripture being read.
+- 19:17  A small plain house at night, one lamp: men in rich eastern robes kneeling low on the floor, seen from behind, open chests and jars set before them, facing a young woman seated with a small child on her lap, both turned away.
+- 19:31  A small plain house at night, one lamp: men in rich eastern robes kneeling low on the floor, seen from behind, open chests and jars set before them, facing a young woman seated with a small child on her lap, both turned away.
+- 19:40  A king's great stone hall: a crowd of older men in long robes and prayer shawls, seen from behind, one holding an open scroll, facing a far-off throne where a king sits small and in shadow.
+- 19:59  The scroll: Scripture being read.
+- 20:23  Men standing together in a lamplit room, turned toward a figure who gestures to them: eyes that cannot see.
+- 20:35  A small plain church on a winter afternoon before the service, seen from the back row: empty pews, a lectern, unlit candles on the windowsills, a wreath, nobody there.
+- 20:43  The scroll: Scripture being read.
+- 21:06  One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.
+- 21:12  One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.
+- 21:15  Matthew Henry at his desk, from episode 7.
+- 21:56  One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.
+- 22:07  A king's great stone hall: a crowd of older men in long robes and prayer shawls, seen from behind, one holding an open scroll, facing a far-off throne where a king sits small and in shadow.
+- 22:22  One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.
+- 22:31  A man standing to read from a scroll in a small synagogue.
+- 22:50  The scroll: Scripture being read.
+- 22:50  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.
+- 23:22  Capernaum on the shore of the Sea of Galilee, from episode 4.
+- 23:29  A vast Victorian London chapel lit by gas, seen from the back of the gallery: thousands of people in dark coats and bonnets on the floor and in two curved galleries, and far off on a railed platform a stout bearded preacher in black with one hand raised.
+- 23:57  A dark stone room with one small lamp, from episode 14.
+- 24:06  A vast Victorian London chapel lit by gas, seen from the back of the gallery: thousands of people in dark coats and bonnets on the floor and in two curved galleries, and far off on a railed platform a stout bearded preacher in black with one hand raised.
+- 24:11  A crowd of the sick gathered on a green hillside, from episode 6.
+- 24:23  The shore of the Sea of Galilee, boats and nets, from episode 3.
+- 24:32  The Temple court in Jerusalem, from episode 1.
+- 24:44  The Temple courts at night during the feast: four enormous golden lampstands taller than a house with bowls of fire at the top, their blaze on white marble walls and on a crowd of small figures below, a black sky above.
+- 25:15  The Temple courts at night during the feast: four enormous golden lampstands taller than a house with bowls of fire at the top, their blaze on white marble walls and on a crowd of small figures below, a black sky above.
+- 25:28  A plain Roman church in North Africa about the year 400: an older bishop in a pale robe seated with an open book on his knees, seen from behind, speaking to a standing crowd that fills the nave, sunlight from high windows.
+- 25:48  One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.
+- 25:58  A plain Roman church in North Africa about the year 400: an older bishop in a pale robe seated with an open book on his knees, seen from behind, speaking to a standing crowd that fills the nave, sunlight from high windows.
+- 26:48  The blind man's begging bowl on the Temple steps, from episode 1.
+- 27:01  The scroll: Scripture being read.
+- 27:24  Hands making mud on the pavement, from episode 1.
+- 27:36  The title card of episode 1, The man born blind.
+- 27:52  Hands making mud on the pavement, from episode 1.
+- 28:06  The scroll: Scripture being read.
+- 28:35  A man standing to read from a scroll in a small synagogue.
+- 28:43  The series picture: a clay lamp burning on a windowsill, a dark land at dusk beyond it.
+- 28:56  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 28:59  A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.
+- 29:03  Travellers from the east at a great gate of Jerusalem at evening, seen from behind: men in rich robes beside laden camels, one of them asking a gatekeeper who points into the city.
+- 29:08  A king's great stone hall: a crowd of older men in long robes and prayer shawls, seen from behind, one holding an open scroll, facing a far-off throne where a king sits small and in shadow.
+- 29:17  A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.
+- 29:34  Brian's picture.
+- 29:44  A small church on Christmas Eve with the lights off, seen from the back: the congregation standing in the pews from behind, every person holding a small lit candle, hundreds of flames filling the dark room with gold light.
+- 29:57  A small plain church on a winter afternoon before the service, seen from the back row: empty pews, a lectern, unlit candles on the windowsills, a wreath, nobody there.
+- 30:11  Brian's picture.
+- 30:20  A small plain church on a winter afternoon before the service, seen from the back row: empty pews, a lectern, unlit candles on the windowsills, a wreath, nobody there.
+- 30:25  Brian's picture.
+- 30:30  A closed wooden door at the end of a dim passage, from episode 11.
+- 30:41  A long line of people walking hand in hand down a valley at dusk.
+- 30:57  A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.
+- 31:09  The Temple courts at night during the feast: four enormous golden lampstands taller than a house with bowls of fire at the top, their blaze on white marble walls and on a crowd of small figures below, a black sky above.
+- 31:14  Brian's picture.
+- 31:21  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.
+- 31:27  One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.
+- 31:37  A table set for a Christmas meal in a modest home, one candle burning in the middle, and one chair left empty and pushed in. Nobody in the picture.
+- 31:48  Brian's picture.
+- 31:58  A small church on Christmas Eve with the lights off, seen from the back: the congregation standing in the pews from behind, every person holding a small lit candle, hundreds of flames filling the dark room with gold light.
+- 32:13  A small church on Christmas Eve with the lights off, seen from the back: the congregation standing in the pews from behind, every person holding a small lit candle, hundreds of flames filling the dark room with gold light.
+- 32:30  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 33:01  A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.
+- 33:07  Hymn card over the candles on Christmas Eve: Silent Night, words by Joseph Mohr, tune by Franz Gruber, first sung on Christmas Eve 1818; sung by the Singing Sergeants of the United States Air Force Band.
+- 33:15  Brian's picture.
+- 33:18  Robed men walking away down a narrow street, from episode 1.
+- 33:30  Brian's picture.
+- 33:35  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.
+- 33:58  Closing card: For we walk by faith, not by sight. 2 Corinthians 5:7. blindnessinthebible.com. Lettered over one small flame in the dark.
+- 34:06  Hymn card over the candles on Christmas Eve: Silent Night, words by Joseph Mohr, tune by Franz Gruber, first sung on Christmas Eve 1818; sung by the Singing Sergeants of the United States Air Force Band.
+- 34:26  Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.
+- 34:47  The same fields flooded with a great golden-white light from above: the shepherds, seen from behind, down on their knees and shielding their eyes, long shadows behind them, the sheep lit bright. No angel is pictured, only the light.
+- 35:08  The stable doorway from outside at night: three shepherds from behind, kneeling on their staffs, looking in at the lamplit manger and the baby, the woman seated beside it turned away, stars over the roof.
+- 35:29  A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.
+- 35:50  A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.
+- 36:11  A small plain house at night, one lamp: men in rich eastern robes kneeling low on the floor, seen from behind, open chests and jars set before them, facing a young woman seated with a small child on her lap, both turned away.
+- 36:32  A small church on Christmas Eve with the lights off, seen from the back: the congregation standing in the pews from behind, every person holding a small lit candle, hundreds of flames filling the dark room with gold light.
+- 36:54  Closing card: For we walk by faith, not by sight. 2 Corinthians 5:7. blindnessinthebible.com. Lettered over one small flame in the dark.
+
+Scripture quotations are from the Holy Bible, Berean Standard Bible, BSB, public domain.
+Scenes introduced with the word 'imagine' are our own. Voices generated with ElevenLabs; mix by Brian Clark.
+Original music by Brian Clark, made with Suno. All rights held by the author.

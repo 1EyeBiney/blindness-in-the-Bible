@@ -33,7 +33,7 @@ CAPTION_SECONDS = 6.0       # target length of one caption
 
 
 # Caption labels for speakers whose cast tag is not a plain name (Law series, 18 October 2026).
-LABELS = {"HENRY": "Matthew Henry", "BOOKS": "The old books"}
+LABELS = {"HENRY": "Matthew Henry", "BOOKS": "The old books", "SPURGEON": "Charles Spurgeon"}
 
 
 def srt_time(t: float) -> str:
@@ -158,6 +158,8 @@ def main(project: str, mix: str) -> None:
         section's text and placed by its share of the words, which is close enough for a still."""
         a, b = span_of[shot["from"]]
         phrase = shot.get("at_phrase")
+        if shot.get("at_mix_seconds") is not None:       # a fixed time in the mix, for pictures under music after the
+            return float(shot["at_mix_seconds"])         # last spoken line (the choir that closes episode 17)
         if shot.get("at_seconds") is not None:           # a fixed offset into the section, for a map after the first sentence
             return min(a + float(shot["at_seconds"]), b - 1.0)
         if not phrase:
@@ -197,6 +199,9 @@ def main(project: str, mix: str) -> None:
     srt = out / "captions.srt"
     burn = out / "captions_burn.ass"
     caps = captions(sections, texts, sent_times)
+    # captions for sound that is not speech (a sung hymn), given in the shot list as [start, end, text] in mix time
+    caps += [(float(a), float(b), str(t)) for a, b, t in shots.get("extra_captions", [])]
+    caps.sort(key=lambda c: c[0])
     shot_starts = [c[0] for c in cues] + [total]
 
     def panel(t: float) -> bool:

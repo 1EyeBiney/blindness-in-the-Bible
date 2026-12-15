@@ -107,6 +107,13 @@
       "stability": 0.7,
       "_voice": "George (picked by Brian, 18 October 2026, third audition)"
     },
+    "SPURGEON": {
+      "name": "Charles Spurgeon",
+      "voice_id": "fx8RiSGwEISGAZiVD71O",
+      "description": "Reads Charles Spurgeon's sermons word for word, from episode 17 on. A mature British preacher in his fifties, commanding and warm, with the cadence of a nineteenth-century pulpit. Not the narrator, not Matthew Henry, not the other old books.",
+      "stability": 0.7,
+      "_voice": "Spurgeon (a voice Brian generated in his own ElevenLabs library; chosen by Brian for Spurgeon's lines, 14 December 2026)"
+    },
     "ISAAC": {
       "name": "Isaac",
       "voice_id": "txnCCHHGKmYIwrn7HfHQ",
