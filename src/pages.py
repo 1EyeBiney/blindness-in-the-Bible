@@ -473,10 +473,10 @@ SPIRITUAL_PAGES = [
             "miss the light. I do. Both of those things are true.",
             "Here is the thing. I am no expert on light. But I know darkness. And I can tell you that darkness is "
             "not the color black. Darkness is not knowing. Not knowing what is in front of you. Not knowing who "
-            "just walked into the room. Not knowing whether you are alone.",
+            "just walked into the room. Not knowing who is with you.",
             "That is the darkness Isaiah was talking about. The people walking in darkness had eyes that worked "
             "fine. They could see the road. What they could not see was God. They did not know whether He was "
-            "near, or whether He had forgotten them. They did not know whether anyone was in the room. Then one "
+            "near, or whether He had forgotten them. Then one "
             "night in Bethlehem a baby was born. God did not send a message. He did not send a map. He came "
             "Himself. He walked into the room, and in time He said who He was.",
             "I am the light of the world. Whoever follows Me will never walk in the darkness. Now, I follow Him, "
