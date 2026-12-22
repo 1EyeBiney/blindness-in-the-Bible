@@ -429,6 +429,39 @@ SPIRITUAL_PICTURES = {
                     "Naphtali, the country Isaiah named. The east, where the Magi came from, is at three o'clock, "
                     "across the Jordan and the desert."},
     ],
+    # The five pages that follow went up as drafts on 22 December 2026, each with one banner from a painting
+    # already made for an earlier episode. Their own pictures come when each episode is made.
+    "spiritual/blind-guides": [
+        {"slot": "banner", "source": "ep01_man_born_blind/15_blind_guides.png", "name": "spiritual-blind-guides-banner",
+         "alt": "A narrow stone street in an old city. A group of men in striped prayer shawls, seen from behind, "
+                "walk away up the street together. In the foreground a worn mat lies empty in a patch of sunlight.",
+         "caption": "They are blind guides. If a blind man leads a blind man, both will fall into a pit. From "
+                    "Matthew 15:14." + IMAGINED},
+    ],
+    "spiritual/are-we-blind-too": [
+        {"slot": "banner", "source": "ep01_man_born_blind/11_pharisees.png", "name": "spiritual-are-we-blind-too-banner",
+         "alt": "A pillared stone hall with light slanting down from a high window. One man stands in the middle of "
+                "the floor, seen from behind, facing rows of seated teachers in prayer shawls.",
+         "caption": "Are we blind too? From John 9:40." + IMAGINED},
+    ],
+    "spiritual/the-veil": [
+        {"slot": "banner", "source": "site_batch1/09_saul.jpg", "name": "spiritual-the-veil-banner",
+         "alt": "Three men walking away from us down a dusty road between olive trees, toward a walled city in the "
+                "distance. The man in the middle is being led by the hand by the two on either side of him.",
+         "caption": "So they led him by the hand into Damascus. From Acts 9:8." + IMAGINED},
+    ],
+    "spiritual/salve-for-your-eyes": [
+        {"slot": "banner", "source": "ep08_the_servants_eye/08_silver_weighed.jpg", "name": "spiritual-salve-for-your-eyes-banner",
+         "alt": "A rough wooden table in a lamplit room. A man's hands set small pieces of silver in the pan of a "
+                "brass balance. Stone weights and a burning oil lamp stand beside it.",
+         "caption": "You say, I am rich; I have grown wealthy and need nothing. From Revelation 3:17." + IMAGINED},
+    ],
+    "spiritual/eyes-opened": [
+        {"slot": "banner", "source": "ep03_bethsaida/10_there_is_the_lake.png", "name": "spiritual-eyes-opened-banner",
+         "alt": "Two men on a grassy shore, seen from behind, looking out over a wide lake in clear light, with boats "
+                "on the water and hills beyond. One of them has lifted both hands.",
+         "caption": "Then the eyes of the blind will be opened. From Isaiah 35:5." + IMAGINED},
+    ],
 }
 PAGE_PICTURES.update(SPIRITUAL_PICTURES)
 

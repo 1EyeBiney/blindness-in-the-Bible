@@ -490,10 +490,8 @@ def test_bookshelf_lists_every_source_with_its_pages(tmp_path):
                 assert f in shown, f"{f} is on the shelf but not on the bookshelf page"
     for w in bs.works():
         assert build_site.e(w["title"]) in h and "<b>Terms:</b>" in h
-        # The last four were shelved on 13 December 2026 for the spiritual blindness series; drop each from this
-        # list when the first page cites it.
-        if not w["title"].startswith(("The Pulpit", "Easton", "Augustine", "Franz Delitzsch", "W. M. Ramsay",
-                                      "C. H. Spurgeon", "Six old hymns")):
+        # The Pulpit Commentary and the hymns are used in episodes and not yet cited on a page.
+        if not w["title"].startswith(("The Pulpit", "Six old hymns")):
             assert w["pages"], w["title"]
         for href, _ in w["pages"]:
             assert (tmp_path / href).is_file(), href
@@ -653,3 +651,60 @@ def test_the_thread_verb_nakar_is_in_every_verse_the_page_says_it_is():
         assert sum(w["strongs"] == "H5234" for w in hb.words("1 Kings", 14, vs)) == n, vs
     assert "scrutinize" in hb.entry("H5234")["strongs_def"] and "look intently" in hb.entry("H5234")["strongs_def"]
     assert hb.has("Genesis", 29, 17, "H7390")    # Leah's eyes: rak, tender, by implication weak
+
+
+def test_spiritual_series_drafts_are_marked_and_every_quotation_is_real(tmp_path):
+    """The five pages for episodes 18 to 22 went up as first drafts for Brian to read. Each says so at the top, is
+    marked in the section list, asks search engines to leave it, and holds nothing in Brian's voice. Every phrase in
+    double quotation marks is in the Berean Standard Bible or in a shelf file named on its paragraph."""
+    import pages as pg
+    import spiritual_series as ss
+    build_site.render_all(tmp_path)
+    assert [p["slug"] for p in ss.PAGES] == ["blind-guides", "are-we-blind-too", "the-veil", "salve-for-your-eyes",
+                                             "eyes-opened"]
+    assert [p["slug"] for p in pg.by_section("spiritual")] == ["a-great-light"] + [p["slug"] for p in ss.PAGES]
+    first = (tmp_path / "spiritual" / "a-great-light.html").read_text(encoding="utf-8")
+    assert "Under construction" not in first and "noindex" not in first
+    idx = (tmp_path / "spiritual" / "index.html").read_text(encoding="utf-8")
+    assert idx.count("<b>Under construction.</b>") == sum(1 for p in ss.PAGES if p.get("draft"))
+
+    def norm(x):
+        for a, b in (("\u2019", "'"), ("\u2018", "'"), ("\u201c", '"'), ("\u201d", '"')):
+            x = x.replace(a, b)
+        return re.sub(r"\s+", " ", x)
+
+    raw = (ROOT / "data" / "raw" / "berean" / "bsb.txt").read_text(encoding="utf-8").splitlines()
+    bsb = norm(" ".join(line.split("\t", 1)[1] for line in raw if "\t" in line)).replace('"', "").replace("'", "")
+    shelf = {}
+
+    def book(name):
+        if name not in shelf:
+            shelf[name] = norm((ROOT / "data" / "raw" / "shelf" / name).read_text(encoding="utf-8"))
+        return shelf[name]
+
+    def in_bible(q):
+        k = q.replace("'", "")
+        return any(v in bsb for x in (k, k.rstrip(".,;:!?")) for v in (x, x[0].upper() + x[1:], x[0].lower() + x[1:]))
+
+    king_james = {"their minds were blinded", "cannot see afar off"}      # said to be the King James wording
+    for p in ss.PAGES:
+        h = (tmp_path / "spiritual" / f"{p['slug']}.html").read_text(encoding="utf-8")
+        if p.get("draft"):
+            assert "<b>Under construction.</b>" in h and '<meta name="robots" content="noindex">' in h, p["slug"]
+            assert not p.get("brian") and "Open for Brian" in h, p["slug"]
+        for href, _ in p["see_also"]:
+            assert (tmp_path / href).is_file() and f'href="../{href}"' in h, href
+        for field in ("question", "around", "says", "notice", "assumes", "who"):
+            t = norm(p[field])
+            assert t.count('"') % 2 == 0, (p["slug"], field)
+            for q in re.findall(r'"([^"]+)"', t):
+                if q in king_james:
+                    assert q in book("matthew_henry_vol6.txt"), q
+                else:
+                    assert in_bible(q), (p["slug"], field, q)
+        assert len(p["place_and_time"]) >= 6, p["slug"]
+        for item in p["place_and_time"]:
+            t = norm(item["text"])
+            assert t.count('"') % 2 == 0 and '"' in t and item["files"], (p["slug"], t[:50])
+            for q in re.findall(r'"([^"]+)"', t):
+                assert any(q in book(name) for name in item["files"]) or in_bible(q), (p["slug"], q)

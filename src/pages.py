@@ -24,7 +24,8 @@ SECTIONS = {
                                          "it often: about three dozen verses. In not one of them is the person "
                                          "being called blind a blind person. This series asks who is. Each page "
                                          "here matches an episode of Not By Sight. The first is the Christmas "
-                                         "study, A great light. The others will be added as the series is made. "
+                                         "study, A great light. The next five are up as first drafts, marked under "
+                                         "construction, while Brian reads them. Their episodes come later. "
                                          "The verses themselves are read, group by group, under Blindness as a "
                                          "picture."),
 }
@@ -548,6 +549,10 @@ SPIRITUAL_PAGES = [
         ],
     },
 ]
+
+import spiritual_series as _series      # the five pages for episodes 18 to 22, first drafts from 22 December 2026
+
+SPIRITUAL_PAGES += _series.PAGES
 
 PAGES = LAW_PAGES + LIFE_PAGES + [FAITH_PAGE] + SPIRITUAL_PAGES
 

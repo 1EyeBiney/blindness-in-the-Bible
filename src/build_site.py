@@ -678,6 +678,10 @@ def word_html(page: dict, bible: dict, root: str) -> str:
     return "\n".join(parts)
 
 
+DRAFT_NOTE = ("This page is a first draft. It has been put up so that Brian can read it, and it will change. "
+              "His own thoughts are still to be added.")
+
+
 def context_page(page: dict, bible: dict, root: str, back: tuple[str, str]) -> str:
     import images
     pics = {x["slot"]: figure_html(x, root) for x in images.PAGE_PICTURES.get(f"{page.get('section')}/{page['slug']}", [])
@@ -686,6 +690,8 @@ def context_page(page: dict, bible: dict, root: str, back: tuple[str, str]) -> s
     if page.get("question"):
         parts.append(f'<p class="lede">{e(page["question"])}</p>')
     parts.append(f'<p class="lede">{e("; ".join(passage_label(p) for p in page["passages"]))}.</p>')
+    if page.get("draft"):            # up for Brian to read before it is finished (22 December 2026)
+        parts.append(f'<p class="slot" role="note"><b>Under construction.</b> {e(DRAFT_NOTE)}</p>')
     parts.append(listen_html(page.get("listen"), root, law=True))
     parts.append(f"<h2>What leads up to it</h2><p>{e(page['around'])}</p>" + pics.get("around", ""))
     parts.append(f"<h2>What it says</h2><p>{e(page['says'])}</p>" + pics.get("says", ""))
@@ -703,6 +709,10 @@ def context_page(page: dict, bible: dict, root: str, back: tuple[str, str]) -> s
         parts.append(pics.get("place", "") + pics.get("map", ""))
         for item in page["place_and_time"]:
             parts.append(f"<p>{e(item['text'])}</p><p class=\"source\">Source: {e(item['source'])}</p>")
+    if page.get("see_also"):         # other pages on the site that read the same verses or tell the same story
+        parts.append("<h2>More on this site</h2><ul>")
+        parts.extend(f'<li><a href="{root}{href}">{e(label)}</a></li>' for href, label in page["see_also"])
+        parts.append("</ul>")
     parts.append("<h2>The passage</h2>")
     for p in page["passages"]:
         book, ch, a, z = p
@@ -724,9 +734,12 @@ def section_index(section: str) -> str:
     parts = [f"<h1>{e(title)}</h1>", f'<p class="lede">{e(intro)}</p>', "<ul>"]
     for p in pg.by_section(section):
         refs = "; ".join(passage_label(x) for x in p["passages"])
-        line = f'<li><a href="{p["slug"]}.html">{e(p["title"])}</a>. {e(refs)}.'
+        stop = "" if p["title"].endswith(("?", "!", ".")) else "."        # no full stop after a title that is a question
+        line = f'<li><a href="{p["slug"]}.html">{e(p["title"])}</a>{stop} {e(refs)}.'
         if p.get("question"):
             line += f" {e(p['question'])}"
+        if p.get("draft"):
+            line += " <b>Under construction.</b>"
         parts.append(line + "</li>")
     parts.append("</ul>")
     if section == "life":
@@ -919,9 +932,12 @@ def render_all(out: Path = OUT) -> None:
             page(pg.SECTIONS[section][0], section_index(section), f"{section}/index.html", root="../",
                  banner=banner(f"{section}/index")), encoding="utf-8")
         for p_ in pg.by_section(section):
-            (out / section / f"{p_['slug']}.html").write_text(
-                page(p_["title"], context_page(p_, bible, "../", ("index.html", pg.SECTIONS[section][0])),
-                     f"{section}/index.html", root="../", banner=banner(f"{section}/{p_['slug']}")), encoding="utf-8")
+            html_ = page(p_["title"], context_page(p_, bible, "../", ("index.html", pg.SECTIONS[section][0])),
+                         f"{section}/index.html", root="../", banner=banner(f"{section}/{p_['slug']}"))
+            if p_.get("draft"):      # a draft is reachable by its link, but search engines are asked to leave it
+                html_ = html_.replace('<meta charset="utf-8">',
+                                      '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+            (out / section / f"{p_['slug']}.html").write_text(html_, encoding="utf-8")
     import picture as pic
     (out / "picture").mkdir(exist_ok=True)
     idx = [f"<h1>{e(pic.OPENING['title'])}</h1>"] + [f'<p class="lede">{e(pic.OPENING["intro"][0])}</p>'] + \

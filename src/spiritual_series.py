@@ -1,0 +1,727 @@
+"""The rest of the series on spiritual blindness: one page for each episode from 18 to 22.
+
+These five pages went up on 22 December 2026 as first drafts for Brian to read, each marked "draft" so the
+site shows an Under construction note, keeps the page out of search engines, and marks it in the section list.
+Take the "draft" key off a page when Brian has approved it.
+
+The bones are the same as every study page (see src/pages.py). `around` and `says` come from the text and its
+near context. `notice` is a reading, worded as one. `place_and_time` quotes the reference shelf word for word,
+with the source named on every paragraph; tests/test_site.py checks every quoted phrase against the Bible text
+and the shelf files. `brian` is empty on purpose: his paragraphs are written with him, after he has read the page.
+"""
+from __future__ import annotations
+
+
+def _t(text: str) -> str:
+    """One paragraph, written over several lines."""
+    return " ".join(text.split())
+
+
+BLIND_GUIDES = {
+    "slug": "blind-guides", "section": "spiritual", "title": "Blind guides", "draft": True,
+    "question": _t("""Jesus called the most respected Bible teachers of His day blind guides. Not one of them had
+                   anything wrong with his eyes. What did He see that they could not?"""),
+    "passages": [("Matthew", 15, 1, 14), ("Matthew", 23, 16, 26), ("Luke", 6, 39, 42), ("Isaiah", 56, 10, 11),
+                 ("Romans", 2, 17, 21)],
+    "around": _t("""Twice in Matthew's Gospel Jesus calls the scribes and Pharisees blind, and the two scenes are far
+                 apart. The first is in Galilee. Some Pharisees and scribes have come all the way from Jerusalem, and
+                 they have a complaint: His disciples do not wash their hands before they eat. Mark explains that
+                 this was a matter of holding to the tradition of the elders (Mark 7:3). Jesus calls it "your
+                 tradition", and He sets it against the command of God. The second scene is in Jerusalem, in the
+                 last week before the cross. Jesus is speaking to the crowds and to His disciples about the men who
+                 "sit in Moses' seat" (Matthew 23:2), and He says woe to them seven times. Luke gives the same
+                 picture as a short parable told to His own disciples. Isaiah had used it of Israel's leaders some
+                 seven hundred years before, and Paul uses it once more in his letter to Rome."""),
+    "says": _t("""In Galilee Jesus answers the complaint with a question of His own: "why do you break the command
+               of God for the sake of your tradition?" He gives one case. God said to honor father and mother. The
+               tradition let a man call his money "a gift devoted to God", and then he did not have to help his
+               parents with it. "Thus you nullify the word of God for the sake of your tradition." He quotes Isaiah
+               at them: these people honor Me with their lips, but their hearts are far from Me. Afterwards the
+               disciples come to Him worried. Does He know the Pharisees were offended? His answer is the first
+               time the phrase is heard: "Disregard them! They are blind guides. If a blind man leads a blind man,
+               both will fall into a pit." In the Temple, months later, He says blind five times in eleven verses:
+               blind guides, blind fools, blind men, blind guides again, and at last "Blind Pharisee!" Each time He
+               names something they have the wrong way round. They taught that an oath sworn by the Temple could be
+               broken and an oath sworn by the gold of the Temple could not. So He asks, "Which is greater: the
+               gold, or the temple that makes it sacred?" They counted out a tenth of their garden herbs, "mint,
+               dill, and cumin", and let go of "justice, mercy, and faithfulness". He does not tell them to stop
+               counting herbs. He says, "You should have practiced the latter, without neglecting the former."
+               Then the picture nobody forgets: "You strain out a gnat but swallow a camel." They clean the outside
+               of the cup and leave the inside as it is. In Luke the saying comes as a question, "Can a blind man
+               lead a blind man?", and the speck and the beam follow at once: a man offers to take a speck out of
+               his brother's eye and cannot see the beam in his own. Isaiah says that Israel's watchmen are blind,
+               "shepherds with no discernment", every one of them after his own gain. And Paul writes to the man
+               who is "convinced that you are a guide for the blind, a light for those in darkness": you, then,
+               who teach others, do you not teach yourself?"""),
+    "notice": _t("""Look at what the blindness is in each charge. It is never that they do not know the Scriptures.
+                 They knew them better than anyone in the country. It is a matter of size. They cannot tell the
+                 large thing from the small: the Temple from its gold, the altar from the gift lying on it, mercy
+                 from mint, a camel from a gnat, the inside of the cup from the outside. Everything Jesus points to
+                 was in plain view, and they had studied all of it. The Greek word for blind in these verses is
+                 typhlos, said toof-LOSS. Strong's dictionary gives its root sense as opaque, as if smoky, and
+                 says it is used of blindness of the body and of the mind alike. It comes from a verb that means
+                 to wrap in smoke, and that verb has a second use in the New Testament: to be puffed up with
+                 conceit. So in Greek, blindness and a high opinion of oneself are neighbors, and smoke is what
+                 they share. The word for guide is hodegos, said hod-ayg-OSS, made from the words for road and
+                 for leading. It is the one who goes in front on the road, and Strong's adds that it was used of
+                 a teacher. Notice too who falls. Jesus does not say that the blind guide falls into the pit. He
+                 says both fall. What He is warning about is the people who follow. Luke makes the same point with
+                 the sentence he sets between the blind guide and the beam: "everyone who is fully trained will be
+                 like his teacher." A student ends up where his teacher is. And notice the eye in Luke's parable.
+                 The man with the beam is not accused of looking at nothing. He is busy looking at his brother's
+                 eye. Jesus says he will "see clearly" only when he has dealt with his own."""),
+    "assumes": _t("""The saying takes it for granted that one blind man could not safely lead another along a road
+                  with an open pit in it. On the roads of Galilee in those days, with no long cane and no trained
+                  dog, that was a fair thing to assume, and everyone who heard it would have agreed. But look at
+                  what the saying leaves alone. It does not say that a blind person cannot learn the road, or
+                  cannot teach, or should not be followed in anything. The Bible shows blind people being led by
+                  the hand again and again and blames no one for it: the man at Bethsaida (Mark 8:23), Saul going
+                  into Damascus (Acts 9:8), Samson in Gaza (Judges 16:26). God says He will do it Himself: "I will
+                  lead the blind by a way they did not know" (Isaiah 42:16). The fault Jesus finds is not that
+                  these men cannot see. It is that they cannot see and have taken the front of the line."""),
+    "who": _t("""Count who is called blind on this page. The scribes and Pharisees, five times in one speech, the
+              men who sat in Moses' seat. The watchmen of Israel in Isaiah's day, whose whole work was to look out
+              and give warning. The teacher in Romans who is sure he is a light for people in the dark. And in
+              Luke's parable, a disciple of Jesus who has started correcting his brother. Every one of them can
+              see. Every one of them is a leader or a teacher, or wants to be. No blind person is called a blind
+              guide anywhere in the Bible. And notice who is not blamed here: the people who were being led.
+              Jesus's anger is for the guides. In the same chapter He says of the crowds of Jerusalem that He had
+              longed to gather them as a hen gathers her chicks under her wings (Matthew 23:37)."""),
+    "brian": [],
+    "place_and_time": [],
+}
+
+ARE_WE_BLIND_TOO = {
+    "slug": "are-we-blind-too", "section": "spiritual", "title": "Are we blind too?", "draft": True,
+    "question": _t("""Some Pharisees asked Jesus, "Are we blind too?" Can a person with good eyes refuse to see?
+                   And what does the Bible mean when it says that God closed their eyes?"""),
+    "passages": [("John", 9, 35, 41), ("Isaiah", 6, 8, 10), ("Matthew", 13, 10, 17), ("John", 12, 37, 43)],
+    "around": _t("""The question is asked at the very end of the longest story about a blind man in the Bible. Jesus
+                 had given sight to a man blind from birth, and He had done it on a Sabbath. The Pharisees questioned
+                 the man twice and his parents once. When he would not say what they wanted, they threw him out.
+                 Jesus heard of it and went and found him. The man had never seen the One who healed him. Now he
+                 saw Him, believed, and worshiped. Some Pharisees were standing near enough to hear what Jesus said
+                 next. Behind His words is a much older scene. "In the year that King Uzziah died", more than seven
+                 hundred years earlier, Isaiah saw the Lord seated on a throne in the Temple, heard Him ask who
+                 would go, and said, "Here am I. Send me!" The message he was given is one of the hardest in the
+                 Bible, and the New Testament comes back to it again and again."""),
+    "says": _t("""Jesus says, "For judgment I have come into this world, so that the blind may see and those who see
+               may become blind." The first half had just happened in front of them. The Pharisees hear the second
+               half and ask, "Are we blind too?" His answer turns the word over: "If you were blind," He
+               says, "you would not be guilty of sin. But since you claim you can see, your guilt remains." Now Isaiah. He is sent to
+               say to the people, "Be ever hearing, but never understanding; be ever seeing, but never perceiving."
+               And then he is given an order: make their hearts calloused, deafen their ears "and close their
+               eyes", or they might see and hear and understand, "and turn and be healed". Isaiah does not
+               argue. He asks, "How long, O Lord?" (Isaiah 6:11). Jesus quotes these words when the disciples ask
+               why He teaches the crowds in parables: "Though seeing, they do not see". Then He turns to the
+               twelve: "But blessed are your eyes because they see". John quotes the same words at the end of
+               Jesus's public work. He had done so many signs in front of them, and still they did not believe,
+               and John writes, "For this reason they were unable to believe." He gives Isaiah's line as "He has
+               blinded their eyes and hardened their hearts". The next thing John says is easy to miss:
+               "Nevertheless, many of the leaders believed in Him." They kept quiet about it, "for fear that they
+               would be put out of the synagogue", which is the very thing that had been done to the man born
+               blind. Mark and Luke quote Isaiah's words too (Mark 4:12; Luke 8:10), and Paul quotes them in the
+               last chapter of Acts, to the leaders of the Jews in Rome (Acts 28:25-27). All four Gospels and
+               Acts: few verses of the Old Testament are quoted in so many places."""),
+    "notice": _t("""Set three wordings of the one verse side by side. In Isaiah the prophet is told to do it: close
+                 their eyes. In Matthew, where Jesus quotes it, the people have done it to themselves: "they have
+                 closed their eyes". In John, God has done it: "He has blinded their eyes". It is the same verse
+                 each time, and the hand that shuts the eyes is the preacher's, then the people's own, then God's.
+                 The Bible does not choose one and drop the others, and this page will not either. The Greek words
+                 are worth a moment. John's word for blinded is typhloo, to make blind. His word for hardened is
+                 poroo, said po-RO-o, which Strong's defines as to petrify, to turn to stone. Matthew's word for the
+                 calloused heart is pachyno, to thicken or fatten, and the Hebrew word in Isaiah means fat. The
+                 picture is of a heart with a layer grown over it. And Matthew's word for closing the eyes is
+                 kammyo, to shut down. It is what a person does with his own eyelids. Now look at the order of
+                 things in John 9. Nobody in that chapter loses any sight he had. The Pharisees had every piece of
+                 evidence a person could ask for: a man they had known for years as a beggar, his parents, his own
+                 account given twice. The more they were shown, the angrier they became. The man himself kept to
+                 what he knew: "I was blind, but now I see!" What separates him from them at the end is not what
+                 each could see. It is what each was willing to say about himself. He said he had been blind. They claimed they could see. That is where Jesus puts the guilt."""),
+    "assumes": _t("""John 9:41 is one of the plainest things the Bible says about blindness and blame, and it is
+                  easy to read straight past it. If they were blind, He says, they "would not be guilty of sin". Jesus takes
+                  real blindness as the very picture of a thing nobody can be blamed for. The chapter began with
+                  the disciples asking whose sin it was that the man was born blind, and Jesus saying "Neither this
+                  man nor his parents sinned" (John 9:3). It ends with Him saying the same thing another way. A
+                  person who cannot see is not at fault for what he cannot see. The picture assumes one thing more,
+                  that a blind person knows he is blind. The man in this story never pretended otherwise. That is
+                  the one thing the Pharisees would not say."""),
+    "who": _t("""Count who is called blind on this page. Some of the Pharisees, by Jesus: "those who see" who
+              become blind. The people of Judah in Isaiah's day. The crowds beside the Sea of Galilee who listened
+              to the parables. The people of Jerusalem who watched the signs. All of them could see, and that is
+              the whole point of the charge: "Though seeing, they do not see". The one person in these passages who
+              really had been blind is never called blind in this second sense. By the end of his story he sees
+              twice over. And notice the group John adds at the last moment, the leaders who believed and said
+              nothing. They are not called blind. They saw perfectly well, and kept quiet about it, "for they
+              loved praise from men more than praise from God"."""),
+    "brian": [],
+    "place_and_time": [],
+}
+
+THE_VEIL = {
+    "slug": "the-veil", "section": "spiritual", "title": "The veil", "draft": True,
+    "question": _t("""Paul could see perfectly well, and he was wrong about Jesus. Then for three days he could not
+                   see at all. Years later he wrote about a veil over the mind. What did he mean by it?"""),
+    "passages": [("Exodus", 34, 29, 35), ("Acts", 9, 1, 19), ("Acts", 26, 12, 18), ("2 Corinthians", 3, 12, 18),
+                 ("2 Corinthians", 4, 1, 6)],
+    "around": _t("""Saul of Tarsus was a Pharisee, brought up in Jerusalem and "educated at the feet of Gamaliel"
+                 (Acts 22:3). He says of those years that he was "advancing in Judaism beyond many of my
+                 contemporaries" (Galatians 1:14). Few men alive knew the Scriptures better, and he was certain
+                 that the followers of Jesus were wrong. When Stephen was stoned, the witnesses laid their
+                 garments at Saul's feet, and he gave his approval (Acts 7:58; 8:1). When this page's story opens
+                 he is on the road to Damascus with letters from the high priest, to bring any of them he finds
+                 back to Jerusalem as prisoners. Years afterwards, as Paul the apostle, he wrote to the church at
+                 Corinth about people who hear Moses read aloud and do not find Christ there. For his picture he
+                 reached back to an old story: Moses coming down from Mount Sinai with his face shining."""),
+    "says": _t("""When Moses came down the mountain "his face had become radiant from speaking with the LORD", and
+               he did not know it. The people were afraid to come near him. He called them back and told them
+               everything the LORD had said, and when he had finished speaking "he put a veil over his face". He
+               took it off when he went in before the LORD and put it on again when he came out. Now the road.
+               "About noon", Paul says, a light from heaven, "brighter than the sun", flashed around him. He fell,
+               and a voice said, "Saul, Saul, why do you persecute Me?" He asked who was speaking. "I am Jesus,
+               whom you are persecuting". Then Luke writes: "Saul got up from the ground, but when he opened his
+               eyes he could not see a thing. So they led him by the hand into Damascus. For three days he was
+               without sight, and he did not eat or drink anything." The men with him kept their sight. A
+               disciple in the city named Ananias was sent to him. Ananias was afraid, and said so, and went.
+               He laid his hands on the man who had come to arrest him and said, "Brother Saul". "At that
+               instant, something like scales fell from Saul's eyes, and his sight was restored." When Paul tells
+               the story to King Agrippa he adds what Jesus sent him to do: "I am sending you to them to open
+               their eyes, so that they may turn from darkness to light". In his letter to Corinth Paul picks up
+               Moses's veil and moves it, three times. First it is on Moses's face. Then it is on the reading:
+               "to this day the same veil remains at the reading of the old covenant". Then it is on the people
+               listening: "a veil covers their hearts". And then the way out: "whenever anyone turns to the Lord,
+               the veil is taken away". A few lines later he says who is behind it: "The god of this age has
+               blinded the minds of unbelievers, so they cannot see the light of the gospel of the glory of
+               Christ". The paragraph ends with a sentence that sounds like the Damascus road: "For God, who said,
+               'Let light shine out of darkness,' made His light shine in our hearts"."""),
+    "notice": _t("""Paul is the one person in the Bible of whom both kinds of darkness are told. Notice the order.
+                 For years he had perfect eyesight and could not see who Jesus was. Then the light came, and it was
+                 the light that took his sight. Then Ananias says the two things together: "so that you may see
+                 again and be filled with the Holy Spirit". Paul never says in his letters that those three days
+                 taught him how to write about blindness, and this page will not say it for him. But the man who
+                 wrote about blinded minds had once been led into a city by the hand. He did not use the word blind
+                 of his earlier self. He said, "I had acted in ignorance and unbelief" (1 Timothy 1:13). Now the
+                 words. The veil is kalymma, said KAL-oo-mah: a cover. Where the Berean has "their minds were
+                 closed", the Greek word is poroo, to turn to stone, the same word John used for hardened hearts,
+                 and the King James Bible has "their minds were blinded". The word for blinded in the next chapter
+                 is typhloo, to make blind. It is used only three times in the New Testament, never once of eyes
+                 that stopped working, and each time a different hand does it: God in John 12:40, "the god of this
+                 age" here, and in 1 John 2:11 the darkness itself. In every one of these verses the thing covered
+                 or blinded is the mind or the heart. The eyes are not mentioned. And notice what a veil is. It is
+                 not an injury. Nothing is wrong with the eyes behind it. That is why the cure in Paul's sentence
+                 is so plain. Nothing has to be mended. A cover has to come off, and it comes off when a person
+                 "turns to the Lord". Last, the scales. Luke's word is lepis, a flake, and he writes "something
+                 like scales". Paul calls Luke "the beloved physician" (Colossians 4:14), and the physician gives a
+                 comparison, not a diagnosis."""),
+    "assumes": _t("""Saul's three days are told plainly and without a word of blame. The story assumes that a man
+                  who suddenly cannot see will need to be led on a strange road, and he was. It does not treat him
+                  as less than he had been. In those same three days the Lord says two things about him: "he is
+                  praying", and "This man is My chosen instrument". Ananias calls him brother before the scales
+                  fall, not after. And the commission "to open their eyes" belongs to a man who, when he first
+                  heard that voice, was about to lose the use of his own. The veil is a different kind of picture
+                  from the others in this series, and a gentler one. It is not about eyes that fail. It is about
+                  something laid over eyes that work."""),
+    "who": _t("""Count who is called blind on this page. Unbelievers, whose minds the god of this age has blinded.
+              The people at the reading of Moses, whose minds were closed and whose hearts are veiled. And, in his
+              own later judgment, Saul the Pharisee, who could see to read every line of the Law and acted "in
+              ignorance". During the three days when Saul really could not see, nobody in the story calls him
+              blind in the other sense. The Lord calls him chosen. So the count holds here too, in the one life
+              where the two kinds of blindness actually met: the word is used of him for the years when his eyes
+              were good."""),
+    "brian": [],
+    "place_and_time": [],
+}
+
+SALVE_FOR_YOUR_EYES = {
+    "slug": "salve-for-your-eyes", "section": "spiritual", "title": "Salve for your eyes", "draft": True,
+    "question": _t("""The church at Laodicea said, "I am rich; I have grown wealthy and need nothing." Christ told
+                   it that it was blind. How can God's own people be the blind ones, and not know it?"""),
+    "passages": [("Isaiah", 42, 16, 20), ("Isaiah", 43, 8, 10), ("2 Peter", 1, 5, 9), ("Revelation", 3, 14, 22)],
+    "around": _t("""Most of the Bible's hard words about blindness are aimed at people on the outside: the teachers
+                 who opposed Jesus, the crowds who would not believe, the unbeliever under the veil. The words on
+                 this page are aimed at God's own. In Isaiah the Lord is speaking to Israel, the people He calls
+                 "My servant" and "My covenant partner". Peter is writing to believers, people who have "been
+                 cleansed" from their past sins. And the letter to Laodicea is the last of seven letters to seven
+                 churches in the Roman province of Asia, which the risen Christ told John to write down while John
+                 was "on the island of Patmos" (Revelation 1:9-11). In it He has not one word of praise for the church."""),
+    "says": _t("""In Isaiah 42 the Lord makes a promise first: "I will lead the blind by a way they did not know".
+               Two verses later He calls out, "Listen, you deaf ones; look, you blind ones, that you may see!" And
+               then He says who He means: "Who is blind but My servant, or deaf like the messenger I am sending?"
+               The charge is exact: "Though seeing many things, you do not keep watch." This servant has eyes and
+               uses them. He sees many things. What he does not do is watch. In the next chapter the Lord says,
+               "Bring out a people who have eyes but are blind", and to these same people, in the very next
+               breath, "You are My witnesses". He does not send for better ones. Peter lists seven things a
+               believer is to add to his faith, one on top of another, ending in love, and says: "whoever lacks
+               these traits is nearsighted to the point of blindness, having forgotten that he has been cleansed
+               from his past sins." Then Laodicea. "I know your deeds; you are neither cold nor hot." The church's
+               own account of itself is quoted back to it: "I am rich; I have grown wealthy and need nothing." And
+               the answer: "But you do not realize that you are wretched, pitiful, poor, blind, and naked." Three
+               counsels follow, one for each of the last three words. Buy from Me gold refined by fire. Buy white
+               garments. Buy "salve to anoint your eyes so that you may see". Then the voice changes: "Those I
+               love I rebuke and discipline." And the best known sentence in the letter: "Behold, I stand at the
+               door and knock." It is said to a church, and He is on the outside of the door."""),
+    "notice": _t("""The words "you do not realize" carry the whole letter. Laodicea is not rebuked for being poor
+                 or blind. It is rebuked for not knowing it. Notice that every one of these passages ends in an
+                 invitation. Look, "that you may see". "Make every effort". "Buy from Me". "Be earnest and repent."
+                 This is the first blindness in the series that is spoken of as something a person can do
+                 something about, and the One who names it is the One offering the cure. He tells people who
+                 think they have plenty of money to come and buy. Now the words. Peter's word for nearsighted is
+                 myopazo, said moo-ope-AD-zo. It is where the word myopia comes from, and it is found in the
+                 New Testament only this once. Strong's gives its sense as to shut the eyes, to blink, to see
+                 indistinctly, and the King James Bible has "cannot see afar off". So Peter is not describing
+                 total blindness. He is describing a believer who sees what is close, today and what is in front
+                 of him, and has lost the distance in both directions: where he came from, for he has "forgotten
+                 that he has been cleansed", and where he is going. It is the one place in the New Testament where
+                 a sight problem short of blindness is used as a picture. The word for salve is kollourion, said
+                 kol-LOO-ree-on. It also is found only here. Strong's connects it with a word for a small cake
+                 or roll, which was the shape the medicine was sold in. And in Isaiah, notice the plain statement
+                 that the blind servant sees many things. His trouble is not too little light. A watchman has one
+                 task, and he has stopped doing it."""),
+    "assumes": _t("""Isaiah 42 is careful, and it is worth being as careful as he is. In verse 16 the blind are
+                  people God promises to lead, to turn darkness into light in front of them, and never to forsake.
+                  In verse 19 the blind one is a servant He rebukes. The first are people who cannot see. The
+                  second can. The chapter never mixes them up, and it has nothing but kindness for the first. The
+                  letter to Laodicea assumes that sore eyes can be treated with a medicine, which was true of
+                  much of the eye trouble of that world and is the reason the picture worked in a town known for its medical school. It also assumes something that is true of blind people and was not true of
+                  Laodicea: a person who cannot see knows it. Peter, for his part, uses nearsightedness as a
+                  picture of neglect. Nearsightedness is no one's fault. What he is describing is a believer who
+                  has stopped looking up from what is right in front of him."""),
+    "who": _t("""Count who is called blind on this page. The servant of the LORD, His covenant partner, the
+              messenger He is sending. A people who have eyes. A believer who has stopped adding to his faith. A
+              whole church, rich and comfortable and sure of itself. For the first time in this series the word
+              falls on people who belong to God, and in Laodicea's case on Christians. It still does not fall on
+              one person who cannot see. The blind people who appear on this page are in Isaiah 42:16, and what
+              is said of them is this: "I will not forsake them.\""""),
+    "brian": [],
+    "place_and_time": [],
+}
+
+EYES_OPENED = {
+    "slug": "eyes-opened", "section": "spiritual", "title": "Eyes opened", "draft": True,
+    "question": _t("""If the blindness the Bible speaks of most is not in the eyes, what opens it? And what does it
+                   mean to walk by faith, not by sight?"""),
+    "passages": [("Isaiah", 35, 3, 6), ("Isaiah", 42, 6, 7), ("Luke", 4, 16, 21), ("Luke", 24, 13, 35),
+                 ("Luke", 24, 44, 45), ("Ephesians", 1, 17, 18), ("2 Corinthians", 5, 6, 7),
+                 ("1 Corinthians", 13, 12, 12), ("Revelation", 22, 3, 5)],
+    "around": _t("""Isaiah, who was sent to close the eyes of his own generation, is also the prophet who says most
+                 often that eyes will be opened. Jesus began His public work with one of those promises. In the
+                 synagogue at Nazareth, where He had grown up, He stood to read, was handed the scroll of Isaiah,
+                 and read aloud that He had been sent to proclaim "recovery of sight to the blind". The longest
+                 story on this page comes at the other end of the Gospel, on the day He rose. Two of His
+                 followers are leaving Jerusalem that afternoon for a village called Emmaus, "about seven miles"
+                 away. They have heard the women's report that the tomb is empty. They are walking away from it.
+                 After that come three sentences of Paul, written to churches years later, and last a few lines
+                 from the final page of the Bible."""),
+    "says": _t("""Isaiah 35 says, "Then the eyes of the blind will be opened and the ears of the deaf unstopped."
+               Isaiah 42 says the Servant of the LORD will be "a light to the nations, to open the eyes of the
+               blind". At Nazareth Jesus read His text, rolled up the scroll, sat down with every eye in the room
+               fixed on Him, and said, "Today this Scripture is fulfilled in your hearing." On the road to Emmaus
+               "Jesus Himself came up and walked along with them. But their eyes were kept from recognizing Him."
+               They could see Him. They talked with Him for miles. They told Him the whole story and got every
+               fact right, down to the empty tomb, and ended, "But Him they did not see." He did not say, look at
+               Me. He said, "O foolish ones, and slow of heart to believe all that the prophets have spoken!"
+               And "beginning with Moses and all the Prophets, He explained to them what was written in all the
+               Scriptures about Himself." At the village they pressed Him to stay. At the table "He took bread,
+               spoke a blessing and broke it, and gave it to them. Then their eyes were opened and they recognized
+               Jesus". In the same breath Luke adds, "and He disappeared from their sight." The moment they knew
+               Him was the moment they could no longer see Him, and it did not trouble them at all. "They got up
+               that very hour" and went back the whole way to Jerusalem. What they remembered was the road:
+               "Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures
+               to us?" That night, with the others, "He opened their minds to understand the Scriptures." Paul
+               prays for the Christians at Ephesus, who believe already, "that the eyes of your heart may be
+               enlightened". He tells the Corinthians, "we walk by faith, not by sight", and "Now we see but a dim
+               reflection as in a mirror; then we shall see face to face." And the last chapter of the Bible
+               says of God's servants, "They will see His face". There will be no night there, and "they will have
+               no need for the light of a lamp or of the sun"."""),
+    "notice": _t("""Luke uses one Greek verb three times in his last chapter. It is dianoigo, said dee-an-OY-go,
+                 and Strong's gives it as to open thoroughly. Their eyes were opened. He opened the Scriptures. He
+                 opened their minds. It is the same word each time. And notice the order. The Scriptures were
+                 opened first, out on the road, while their eyes were still held. The word for "kept" is krateo,
+                 to hold fast. They heard for seven miles before they saw for a moment. Hearing came before
+                 seeing, as it did for the shepherds in the first study of this series. At Nazareth Jesus says the
+                 same thing in a few words: the promise of sight is "fulfilled in your hearing". There is
+                 something to notice in what He read there too. Our Isaiah 61:1 does not have the words "recovery
+                 of sight to the blind". It ends with "freedom to the prisoners". The Hebrew behind that is a
+                 single unusual word for an opening, and it is built on paqach, said paw-KAKH, the verb Isaiah
+                 uses for opening blind eyes. Opening a prison and opening eyes were one thought to him, and he
+                 puts them side by side in chapter 42 as well. The promise itself is meant both ways. When John
+                 the Baptist sent to ask whether Jesus was the One, Jesus first "gave sight to many who were
+                 blind" and then sent back the answer, "The blind receive sight" (Luke 7:21-22). Those were real
+                 eyes. Last, the words this site is named for. "Sight" in 2 Corinthians 5:7 is eidos, which
+                 Strong's gives as a view, a form: the thing that is seen. Paul is not praising blindness, and he
+                 is not running down eyesight. He is saying what a believer goes by for now, while "away from the
+                 Lord", and it is not what is in view. In the next letter over he says how long that lasts:
+                 "then we shall see face to face." The series began with people walking in darkness who saw a
+                 great light. The Bible ends in a city with no night and no lamp."""),
+    "assumes": _t("""Here, at last, the word falls on people who cannot see and means them. The promise of Isaiah
+                  35 assumes that blindness is something God intends to undo, and Jesus treated it that way with
+                  His own hands. The rest of the page assumes something about everyone else. "We walk by faith,
+                  not by sight" is written to people with working eyes, and it tells them that for the present
+                  they are going by a word they have heard and a Guide they trust, and not by what they can see
+                  ahead. In that one respect the Bible puts every believer where a blind traveler stands. It is
+                  not said as an insult or as a hardship to be pitied. Paul says it in the same sentence as "we
+                  are always confident"."""),
+    "who": _t("""The last count. Nobody on this page is called blind as a rebuke. Cleopas and his friend are
+              called "foolish" and "slow of heart", and their eyes are held, not blamed. The blind of Isaiah 35 are
+              people who cannot see, and what they are given is a promise. Now add up the series. The first study had a king and his scholars, who knew
+              where the light was and did not go. After them, the people the Bible calls blind in these studies are
+              the scribes and Pharisees, the watchmen of Israel, the crowds who watched the signs, Saul with his eyes
+              wide open, the unbeliever under the veil, the Lord's own servant, and a rich church. Every one of
+              them could see. The people in these same pages who could not see are a man born blind, Saul in
+              Damascus, and the blind of Isaiah's promises. Not one of them is rebuked for it. They are the ones
+              who are found, led by the hand, called brother, and promised."""),
+    "brian": [],
+    "place_and_time": [],
+}
+
+PAGES = [BLIND_GUIDES, ARE_WE_BLIND_TOO, THE_VEIL, SALVE_FOR_YOUR_EYES, EYES_OPENED]
+
+
+# ---- the place and the time, and the old books. Every phrase in double quotation marks below is in one of the
+# shelf files named in "files" (data/raw/shelf), or in the Berean Standard Bible; tests/test_site.py checks each.
+HENRY = "Matthew Henry, Commentary on the Whole Bible (1706-1721)"
+EDER = "Edersheim, The Life and Times of Jesus the Messiah (1883)"
+SKETCHES = "Edersheim, Sketches of Jewish Social Life in the Days of Christ (1876)"
+SMITH = "Smith's Bible Dictionary (1884 edition)"
+EASTON = "Easton's Bible Dictionary (1897)"
+ISBE = "The International Standard Bible Encyclopedia (1915)"
+RAMSAY = "W. M. Ramsay, The Letters to the Seven Churches of Asia (1904)"
+DELITZSCH = "Franz Delitzsch, Biblical Commentary on the Prophecies of Isaiah (1884 edition)"
+AUG = "Augustine, Homilies on the Gospel of John (translated 1873)"
+H1, H4, H5, H6 = ("matthew_henry_vol1_genesis_to_deuteronomy.txt", "matthew_henry_vol4.txt",
+                  "matthew_henry_vol5_matthew_to_john.txt", "matthew_henry_vol6.txt")
+ED, SK = "edersheim_life_and_times.txt", "edersheim_sketches.txt"
+SM, EA, RA = "smiths_bible_dictionary.txt", "easton_ebd.txt", "ramsay_seven_churches_1904.txt"
+D1, D2 = "delitzsch_isaiah_vol1_1884.txt", "delitzsch_isaiah_vol2_1884.txt"
+AU, CONF = "augustine_john_npnf107.txt", "augustine_confessions_pg3296.txt"
+JA, JW = "josephus_antiquities_pg2848.txt", "josephus_wars_pg2850.txt"
+
+
+def _pt(text: str, source: str, *files: str) -> dict:
+    return {"text": _t(text), "source": source, "files": list(files)}
+
+
+BLIND_GUIDES["place_and_time"] = [
+    _pt("""The complaint about unwashed hands comes straight after Jesus fed five thousand people. Edersheim sets
+        the two side by side: "So this was all which these Pharisees and Scribes could see in the miracle of
+        Christ's feeding the Multitude - that it had not been done according to Law!" The washing had nothing to
+        do with dirt. It was a rite. Water was poured over both hands, and the hands were held up so that it ran
+        down to the wrist. The rabbis themselves admitted it was "not a Law of Moses, but a tradition of the
+        elders". And the rule was new. Edersheim says it "dates from the time just before, and was finally carried
+        into force in the very days of Christ". The rule held against His disciples was hardly older than He
+        was.""", f"{EDER}, Book III, chapter XXXI.", ED),
+    _pt("""How far did people trust these men? Josephus, the Jewish historian of that century, counts the
+        Pharisees at only "above six thousand" in Herod's day, and yet he says "the Pharisees have the multitude
+        on their side". Edersheim, drawing on the rabbis' own writings, says: "Each Scribe outweighed all the
+        common people, who must accordingly pay him every honour." Their sayings were to be believed "even if they
+        were to declare that to be at the right hand which was at the left". That is the weight behind the
+        disciples' worried question, and behind the answer Jesus gave them.""",
+        "Josephus, The Antiquities of the Jews (Whiston's translation, 1737), Book XIII, chapter 10, and Book "
+        f"XVII, chapter 2; {EDER}, Book I, chapter VIII.", JA, ED),
+    _pt("""Mark's account of the scene in Galilee gives the word the Pharisees used: Corban, a gift. The old books
+        do not agree about how the vow worked. Easton's dictionary says that anything the word was spoken over
+        "was irrevocably dedicated to the temple". Edersheim says it did not have to go to the Temple at all. For
+        the person named, the thing was simply to be treated "as if it were Qorban, laid on the altar, and put
+        entirely out of their reach". Smith's dictionary puts the result plainly: "A person might thus exempt
+        himself from any inconvenient obligation under plea of corban." On either account a man could say one
+        word, and his father and mother could get nothing from him.""",
+        f"{EASTON}, entry \"Corban\"; {EDER}, Book III, chapter XXXI; {SMITH}, entry \"Corban\".", EA, ED, SM),
+    _pt("""Jesus did not invent the small things He named. Easton's dictionary says that mint was a garden herb,
+        and that tithing it kept the Law of Moses. Of the gnat it says: "The custom of filtering wine for this
+        purpose was common among the Jews." People really did strain their wine, so as not to swallow an unclean
+        insect by accident. And Edersheim tells us what made a man a Pharisee in the first place. The members were
+        "bound by these two vows", he says: one about tithing and one about purity. Those are the two things Jesus
+        takes up one after the other in Matthew 23, the tithe of mint and the washing of the cup. He was calling
+        them blind in the very things that made them Pharisees.""",
+        f"{EASTON}, entries \"Mint\" and \"Gnat\"; {SKETCHES}, chapter 14.", EA, SK),
+    _pt("""Matthew Henry answered this page's question in one sentence, at the place where Jesus calls them
+        hypocrites: "The eye of man can perceive open profaneness, but it is only the eye of Christ that can
+        discern hypocrisy". On the words Blind Pharisee he wrote: "They thought themselves the seers of the land,
+        but (John ix. 39) Christ calls them blind." And he said what kind of blindness it was: "Self-ignorance is
+        the most shameful and hurtful ignorance". He also noticed why blind guides is said twice in Matthew 23.
+        The first time it is "for their corrupt teaching". The second time, at the gnat and the camel, it is
+        "for their corrupt living".""", f"{HENRY}, on Matthew 15 and Matthew 23.", H5),
+    _pt("""Isaiah's word for a watchman comes from a Hebrew verb that Strong's dictionary gives as "to lean
+        forward, i.e. to peer into the distance". A watchman is the one man in the town whose whole work is to
+        see. Delitzsch says of Isaiah 56:10, "the watchmen of the nation are blind, in direct opposition to both
+        their title and their calling". He takes them to be the prophets of the time of the exile. Matthew Henry
+        asks, "If the seers see not, who shall see for us?" He thought the verse might also look ahead to the
+        chief priests and scribes of Jesus's day, "who should have discerned the signs of the times" and told the
+        people that the Messiah was near.""",
+        f"Strong's Hebrew dictionary (1894), number 6822; {DELITZSCH}, volume 2, on Isaiah 56:10; {HENRY}, on "
+        "Isaiah 56.", "strongs-hebrew-dictionary.js", D2, H4),
+    _pt("""Not every Pharisee was a blind guide, and the old books say so. Smith's dictionary warns that "it would
+        be a great mistake to suppose that the Pharisees were wealthy and luxurious", and adds that there were
+        "many individuals among them who were upright and pure". It names "Nicodemus, Gamaliel, Joseph of
+        Arimathea and Paul". Matthew Henry saw that the cure was open to every one of them: "Though they were
+        blind, if they had owned it, and come to Christ for eye-salve, they might have seen".""",
+        f"{SMITH}, entry \"Pharisees\"; {HENRY}, on Matthew 15.", SM, H5),
+]
+
+ARE_WE_BLIND_TOO["place_and_time"] = [
+    _pt("""Uzziah had been king of Judah for fifty-two years. Delitzsch, writing in the 1800s, puts his death in
+        758 B.C. Uzziah himself ended badly. Matthew Henry: "King Uzziah died under a cloud, for he was shut up as
+        a leper till the day of his death." It was in that year that Isaiah saw the Lord. John's Gospel says
+        whose glory it was, and Delitzsch remarks on it: "John, in his Gospel, is bold enough to say that it was
+        Jesus whose glory Isaiah saw". Henry counted how often the New Testament comes back to the words Isaiah
+        was given: "These verses are quoted in part, or referred to, six times, in the New Testament". He does
+        not list the six. Five are plain: Matthew 13, Mark 4, Luke 8, John 12 and Acts 28.""",
+        f"{DELITZSCH}, volume 1, on Isaiah 6:1; {HENRY}, on Isaiah 6.", D1, H4),
+    _pt("""Delitzsch translates the order given to Isaiah very plainly: "Make ye the heart of this people greasy,
+        and their ears heavy, and their eyes sticky". The last verb, he says, means "to smear thickly, or paste
+        over". It is the picture of eyes that are stuck shut in the morning, "firmly closed by the hardening of
+        the adhesive substance secreted in the night". And he feels how hard the errand was. A seraph had just
+        touched Isaiah's own lips with a burning coal and taken his guilt away. Now, Delitzsch writes, he was sent
+        "that he as prophet might not absolve, but harden his people by his word".""",
+        f"{DELITZSCH}, volume 1, on Isaiah 6:9-10.", D1),
+    _pt(""""For this reason they were unable to believe." Augustine preached on that sentence about four hundred
+        years after John wrote it, and he did not pretend it was easy. His first answer was short: "But if I am
+        asked why they could not, I reply at once, because they would not". His second was about what it means
+        for God to blind anyone: "For God thus blinds and hardens, simply by letting alone and withdrawing His
+        aid". Then he stopped. "This is too high for my stature, and too strong for my strength", he said, and
+        "God forbid that I should not be still more ready to learn than to teach.\"""",
+        f"{AUG}, Tractate LIII.", AU),
+    _pt("""Matthew Henry began the same way: "This is a hard saying, who can explain it?" His answer has two steps,
+        and he gives it on Isaiah 6: "those that were wilfully blind should be judicially blinded". First they
+        would not see. Then they could not. He points to Pharaoh, who hardened his own heart for a good while
+        before the Bible says that God hardened it. Delitzsch says much the same, that the two are one thing seen
+        from two sides. But both men notice that the sentence falls on a nation and not on any one person.
+        Delitzsch says it "did not preclude the possibility of the salvation of individuals". Henry says it kept
+        "a door of hope open to particular persons; for each one might say, Why may not I be of that
+        remnant?\"""",
+        f"{HENRY}, on John 12, Isaiah 6 and Matthew 13; {DELITZSCH}, volume 1, on Isaiah 6:10.", H5, H4, D1),
+    _pt("""The man born blind paid for his answers. John says, "they threw him out". His parents had been afraid of
+        exactly that. Edersheim describes what such a ban could mean. In a lighter form, "as if he were a leper,
+        people would keep at a distance of four cubits from him". In the heaviest: "Henceforth he was like one
+        dead." No one was to study with him or deal with him, and "he was not even to be shown the road". None of
+        the old books says which kind was laid on this man. Edersheim says only that the Pharisees cast him out
+        "with bitter reproaches". Augustine put the end of the story in six words: "They cast out, but Christ
+        received." And Edersheim noticed what the man's new eyes were first used for: "the first time he saw his
+        Deliverer, it was to worship Him".""",
+        f"{EDER}, Book IV, chapter IX; {AUG}, Tractate XLIV.", ED, AU),
+    _pt("""Edersheim draws the line that this whole page turns on. Of the Pharisees he says: "It was not the
+        calamity of blindness; but it was a blindness in which they were guilty, and for which they were
+        responsible". Matthew Henry heard the pride in their question and wrote it out as they might have said
+        it: "What we? The rabbin, the doctors, the learned in the laws, the graduates in the schools, are we blind
+        too?" Then he gave his own verdict: "No patients are so hardly managed as those in a frenzy who say that
+        they are well, and nothing ails them." Augustine had used the same picture thirteen hundred years before
+        him. They would not go to the physician, so they stayed as they were: "ye seek not the physician, ye
+        remain in your blindness".""",
+        f"{EDER}, Book IV, chapter IX; {HENRY}, on John 9; {AUG}, Tractate XLIV.", ED, H5, AU),
+    _pt("""The parables were something new. Edersheim says of that day beside the lake: "It appears, therefore, to
+        have been the first time that this mode of popular teaching was adopted by him." He could not accept that
+        Jesus told stories in order to hide what might have saved people: "it seems impossible to believe, that
+        Jesus had adopted a special mode of teaching for the purpose of concealing the truth". The cause, he
+        says, was already in the hearers. They had turned away from plain teaching, and so "their own hardening
+        merged into the judgment of hardening". Smith's dictionary says of the parables: "They withdraw the light
+        from those who love darkness.\"""",
+        f"{EDER}, Book III, chapter XXIII; {SMITH}, entry \"Parable\".", ED, SM),
+]
+
+THE_VEIL["place_and_time"] = [
+    _pt("""From Jerusalem to Damascus was, in Easton's words, "a long journey of about 130 miles, which would
+        occupy perhaps six days". Saul was near the end of it when the light came. Acts does not say whether the
+        party rode or walked. Damascus had a very large Jewish community, which is why Saul carried letters to
+        more than one synagogue. Josephus tells of a massacre there during the Jewish war, a generation later,
+        in which the Jews killed were "in number ten thousand". The street where Saul lodged is still pointed
+        out. Easton describes it as "a long broad street, running from east to west, about a mile in length".
+        Smith's dictionary is more careful about the houses shown to visitors: "little confidence can be placed in
+        any of these traditions".""",
+        f"{EASTON}, entries \"Paul\" and \"Street\"; Josephus, The Wars of the Jews (Whiston's translation, "
+        f"1737), Book II, chapter 20; {SMITH}, entry \"Damascus\".", EA, JW, SM),
+    _pt("""Saul's teacher was the most respected in Jerusalem. Smith's dictionary identifies him as "the very
+        celebrated Jewish doctor Gamaliel, grandson of Hillel". Easton thinks Saul was sent to him "when about
+        thirteen years of age probably". Smith's sees the irony: "He who was to resist so stoutly the usurpations
+        of the law had for his teacher one of the most eminent of all the doctors of the law." Whatever kept Saul
+        from seeing who Jesus was, it was not a lack of schooling.""",
+        f"{SMITH}, entries \"Gamaliel\" and \"Paul\"; {EASTON}, entry \"Paul\".", SM, EA),
+    _pt("""Paul says the veil lies over the reading of Moses, and that reading went on every week. James says so at
+        the council in Jerusalem: Moses "is read in the synagogues on every Sabbath" (Acts 15:21). Edersheim adds
+        the detail: "every Sabbath at least seven persons were called up to read", each a few verses, with an
+        interpreter beside the reader to put the Hebrew into the language people spoke. He also says that the
+        scrolls were kept in an ark at the front of the synagogue, and that a veil hung before it in imitation of
+        the veil in the Temple. He warns that the exact custom in the first century cannot be fixed, and he does
+        not connect that veil with Paul's words. This page only notes that it was there.""",
+        f"{SKETCHES}, chapter 17.", SK),
+    _pt("""When did Moses wear the veil? The King James Bible reads as if he wore it while he spoke to the people.
+        Easton corrects that: "When Moses spoke to them he was without the veil; only when he ceased speaking he
+        put on the veil". The Berean reads the same way: "When Moses had finished speaking with them, he put a
+        veil over his face." So the people saw the shining face while the words were being given, and the veil
+        came afterwards. That fits what Paul says it was for: "to keep the Israelites from gazing at the end of
+        what was fading away".""", f"{EASTON}, entry \"Veil\".", EA),
+    _pt("""Matthew Henry said outright what this page has been slow to say. "Paul, being a Pharisee, was proud of
+        his spiritual eyesight." And then: "Now Paul was thus struck with bodily blindness to make him sensible of
+        his spiritual blindness". He noticed how it was done. People who are being turned round, he says, are
+        struck blind as Paul was, "not by darkness, but by light". And he tied the scales to the work Paul was
+        given. Opening eyes was "what Saul was sent among the Gentiles to do, by the preaching of the gospel, and
+        therefore must first experience it in himself".""", f"{HENRY}, on Acts 9 and Acts 22.", H6),
+    _pt("""A. T. Robertson, writing in 1915, read Paul's later letter straight back into the Damascus road: "The
+        god of this world could blind him no longer." He was moved by what came next: "There is infinite pathos in
+        the picture of the blind Saul led by the hand". Augustine needed one sentence for the whole event: "That
+        voice from heaven prostrated the persecutor, and raised up the preacher; killed Saul, and quickened
+        Paul.\"""",
+        f"{ISBE}, article \"Paul, the Apostle\"; Augustine, Homilies on the First Epistle of John, Homily VIII "
+        "(printed with his Homilies on the Gospel of John).", "isbe_1915_vol4.txt", AU),
+    _pt("""Were there real scales? Luke says "something like scales". The 1915 encyclopedia says there is nothing
+        in the text which "compels us to think of literal scales", and its medical writer thought the blindness
+        "was doubtless a temporary paralysis of the retinal cells from the bright light". Did Paul's eyes ever
+        fully recover? The Bible does not say. Some have guessed that his thorn in the flesh was poor sight, and
+        Easton reports the guess: "it has been alleged that his malady was defect of sight, consequent on the
+        dazzling light which shone around him at his conversion". Matthew Henry, nearly two centuries earlier,
+        makes no such link. It remains a guess.""",
+        f"{ISBE}, articles \"Scales\" and \"Blindness\"; {EASTON}, entry \"Thorn in the flesh\"; {HENRY}, on "
+        "Galatians 4 and 6.", "isbe_1915_vol4.txt", "isbe_1915_vol1.txt", EA),
+    _pt("""What is the veil? Augustine: "By the veil he means the covering over of prophecy, so that it was not
+        understood." Matthew Henry said that the Old Testament under the veil was "beauty veiled, gold in the
+        mine, a pearl in the shell". Nothing was wrong with what lay under the cover. And when a person turns to
+        God, Henry says, "the veil of ignorance is taken away; the blindness of the mind, and the hardness of the
+        heart, are cured". He puts blindness and hardness together because Paul's Greek does. The word in 2
+        Corinthians 3:14, Romans 11:7 and Ephesians 4:18 is the one that comes from turning to stone, and the
+        King James translators gave it as blinded and blindness. Henry: "Blindness and hardness are expressive of
+        the same senselessness and stupidity of spirit.\"""",
+        f"{AUG}, Tractate IX; {HENRY}, on Exodus 34, 2 Corinthians 3 and Romans 11.", AU, H1, H6),
+    _pt("""One more scene in Acts is easy to miss. On Cyprus, years later, a sorcerer named Elymas tried to turn a
+        Roman governor away from the faith, and Paul told him he would be blind "for a time". Luke writes that
+        Elymas "groped about, seeking someone to lead him by the hand". They are nearly the words he had used of
+        Saul at the gate of Damascus. Matthew Henry says of Elymas: "he shut his eyes, the eyes of his mind,
+        against the light of the gospel". Paul had once been led that way himself.""",
+        f"Acts 13:6-12; {HENRY}, on Acts 13.", H6),
+]
+
+SALVE_FOR_YOUR_EYES["place_and_time"] = [
+    _pt("""Laodicea stood inland from Ephesus, in the valley of the river Lycus. Two other churches were close by,
+        and Ramsay gives the distances: "Hierapolis being about six miles north, and Colossae eleven miles east,
+        from Laodicea". Laodicea and Hierapolis, he says, "are in full view of one another on opposite sides of
+        the glen". Paul's letter to Colossae, written years before, names all three (Colossians 4:13-16). Ramsay
+        also worked out the road a messenger from Patmos would take with the seven letters: landing at Ephesus,
+        north to Smyrna and Pergamum, then round by Thyatira, Sardis and Philadelphia "and Laodicea, and so back
+        to Ephesus". Laodicea was the last stop. Of the seven cities, Ramsay wrote in 1904, "two only are at the
+        present day absolutely deserted and uninhabited, Sardis and Laodicea".""",
+        f"{RAMSAY}, chapters 14, 15 and 31.", RA),
+    _pt("""It was a rich town, and Ramsay says what it was rich from. It was a banking town: "Cicero brought with
+        him in 51 B.C. orders to be cashed in Laodicea, as the city of banking and exchange." It was a clothing
+        town. The valley produced "a valuable sort of wool, soft in texture and glossy black in colour". And it
+        had a school of medicine, with the names of its chief physicians stamped on the town's coins. Now put
+        those three beside the three things Christ tells the church to buy from Him: gold, white garments, and
+        salve for the eyes. Ramsay does: "in its own gold it would find its wealth, in its own manufactures it
+        would make its garments, in its own famous medical school it would seek its cure; it did not feel its
+        need, but was content with what it had.\"""", f"{RAMSAY}, chapters 4 and 29.", RA),
+    _pt("""Ramsay hears the town itself in the church's boast. In A.D. 60 a great earthquake struck. Rome usually
+        sent money after such a disaster. Laodicea, Ramsay says, recovered "without any of that help which the
+        Imperial government was generally ready to bestow". So when the church says, in his wording of the verse,
+        "I have grown rich, and have need of nothing", it is saying what the town had already said. Ramsay's
+        verdict follows: "It has never seen its real condition: it is poor and blind and naked.\"""",
+        f"{RAMSAY}, chapter 30.", RA),
+    _pt("""What was the salve? Ramsay says the usual word gives the wrong idea: "It was not an ointment, but a
+        kollyrium, which had the form of small cylinders compounded of various ingredients, including some
+        mineral elements". The little cylinder was ground to powder and smeared on the eye. The physician Galen
+        describes an eye medicine made from what he calls the Phrygian stone, and Aristotle speaks of Phrygian
+        powder. Laodicea was the great medical town of Phrygia, and Ramsay concludes: "There can be no doubt that
+        this Phrygian powder came through Laodicea into general use among the Greeks." That last step is his own.
+        He is careful to say that the only medicine the ancient writers call Laodicean by name was an ointment
+        for the ears. Levy's book on blindness adds why such medicines mattered so much. The ancient world had no
+        spectacles: "That the ancients had no knowledge of glasses for assisting impaired sight, we may conclude
+        from their universal silence on this matter".""",
+        f"{RAMSAY}, chapters 29 and 30; W. Hanks Levy, Blindness and the Blind (1872), appendix.", RA,
+        "levy_blindness_and_the_blind_1872.txt"),
+    _pt("""Then Ramsay turns the town's pride round. "The Laodicean Church must also learn that it is blind, but
+        yet not incurably blind." Its own doctors cannot help: "the physicians of its famous medical school can do
+        nothing for it". Matthew Henry, two hundred years earlier and knowing nothing of the eye powder, saw the
+        same thing in the words alone: "they were blind, and yet they thought they saw". They were being told the
+        truth, he says, "by one who knew them better than they knew themselves".""",
+        f"{RAMSAY}, chapter 30; {HENRY}, on Revelation 3.", RA, H6),
+    _pt("""How can the Lord's own servant be the blind one? Delitzsch answers that in Isaiah 42 the same blind
+        people are both pitied and blamed. They are "the blind whom Jehovah will lead into the light of liberty",
+        and yet "it is their own fault that they do not see". Matthew Henry says why it is worse in them than in
+        anyone else: "Blindness and deafness in spiritual things are worse in those that profess themselves to be
+        God's servants and messengers than in others." And he describes it in words that fit Peter's nearsighted
+        believer just as well: "they perish, not through ignorance, but mere carelessness". The two men part
+        company at Isaiah 43:8. Delitzsch takes the blind people who have eyes to be Israel, called into court as
+        God's witnesses, and this page follows him. Henry takes them to be the idol-worshiping nations.""",
+        f"{DELITZSCH}, volume 2, on Isaiah 42:18-19 and 43:8; {HENRY}, on Isaiah 42 and 43.", D2, H4),
+    _pt("""Matthew Henry read Peter's nearsighted man closely. He can see what is near: "This present evil world he
+        can see, and dotes upon, but has no discerning at all of the world to come". And the fault runs both ways.
+        Such people, Henry says, "are as unable to look backward as forward". They have forgotten where they were
+        brought from, and they cannot make out where they are going.""", f"{HENRY}, on 2 Peter 1.", H6),
+    _pt("""Is "I stand at the door and knock" said to Laodicea? Readers have differed. Matthew Henry takes the
+        closing verses as "great and gracious encouragement to this sinful people". Ramsay thought the letter to
+        Laodicea ends at the salve, and that the words about love, the door and the throne close all seven
+        letters together. After so sharp a rebuke, he says, "it seems hardly consistent" to rank Laodicea among
+        those whom Christ says He loves. This page reads the verses as Henry did: the rebuke and the knock are
+        for the same people.""", f"{HENRY}, on Revelation 3; {RAMSAY}, chapter 31.", H6, RA),
+    _pt("""Long before anyone studied the ruins of Laodicea, Augustine had used the picture in a sentence about
+        Christmas. Preaching on the Word made flesh, he said of Christ: "by His very nativity he made an eye-salve
+        to cleanse the eyes of our heart, and to enable us to see His majesty by means of His humility". He was
+        speaking on John 1:14 and not on Revelation. But it joins this page to the first study in the series. In
+        Augustine's picture the salve is Christ's own coming.""", f"{AUG}, Tractate II.", AU),
+]
+
+EYES_OPENED["place_and_time"] = [
+    _pt("""Luke says Emmaus was about seven miles from Jerusalem. Matthew Henry reckons it "about two hours' walk".
+        Nobody is sure where it stood. Smith's dictionary: "The site of Emmaus remains yet to be identified."
+        Easton points to a village "lying over 7 miles north-west of Jerusalem" and then admits, "Its site,
+        however has been much disputed." Edersheim preferred another village nearby. All the likely places lie
+        west or north-west of the city. Wherever it was, the two walked the road twice that day, out in the
+        afternoon and back the same night: some fourteen miles.""",
+        f"{HENRY}, on Luke 24; {SMITH}, entry \"Emmaus\"; {EASTON}, entry \"Emmaus\"; {EDER}, Book V, chapter "
+        "XVII.", H5, SM, EA),
+    _pt("""Why were they leaving? Luke does not say. Matthew Henry had a guess, and gave it as one: "I suspect that
+        they were going homewards to Galilee, with an intention not to enquire more after this Jesus". Edersheim
+        sets the start in "the early afternoon of that spring-day". He finds the cause of their sadness where
+        Jesus does: "Their sorrow arose from their folly in looking only at the things seen, and this, from their
+        slowness to believe what the prophets had spoken.\"""",
+        f"{HENRY}, on Luke 24; {EDER}, Book V, chapter XVII.", H5, ED),
+    _pt("""Why were their eyes kept from knowing Him? Henry thought it was "a restraint upon the organ": the eyes
+        worked, and were held. And he gives a reason. It was so "that it might appear that his word, and the
+        influence of it, did not depend upon his bodily presence". Edersheim draws the same lesson from the whole
+        walk. They learned "that it needed not His seen Bodily Presence, if only He opened up to the heart and
+        mind all the Scriptures concerning Himself". Of the moment at the table he writes: "it was, as if an
+        unfelt Hand had been taken from their eyelids, as if suddenly the film had been cleared from their
+        sight".""", f"{HENRY}, on Luke 24; {EDER}, Book V, chapter XVII.", H5, ED),
+    _pt("""Matthew Henry saw the two openings that Luke's one verb joins. "In his discourse with the two disciples
+        he took the veil from off the text, by opening the scriptures; here he took the veil from off the heart,
+        by opening the mind." A book can be open and its reader still shut. Henry again: "If he that gives the
+        revelation do not give the understanding, we are in the dark still." And he noticed how well it had worked
+        on the road, before they knew who was speaking: "They found the preaching powerful, even when they knew
+        not the preacher.\"""", f"{HENRY}, on Luke 24.", H5),
+    _pt("""At Nazareth Jesus was doing what a man of the town might be asked to do on any Sabbath. Edersheim
+        describes the service. The attendant brought the scroll from the ark, seven men read in turn from the
+        Law, and then one read from the Prophets. "The reader stood; the preacher sat." That is why Luke notes
+        that Jesus stood up to read and sat down to speak. Matthew Henry took the sight He promised that day to be
+        sight for the soul, and reached for two names from the Old Testament to say so. A person far from God, he
+        wrote, is "not only in bondage, but in blindness, like Samson and Zedekiah". Both of those men lost their
+        eyes at the hands of their enemies, and each has a study on this site.""",
+        f"{SKETCHES}, chapter 16; {EDER}, Book III, chapter X; {HENRY}, on Luke 4.", SK, H5),
+    _pt("""Is the promise of Isaiah 35 about real eyes? Delitzsch says yes: "The bodily defects mentioned here
+        there is no reason for regarding as figurative representations of spiritual defects." But he calls the
+        healing of the body "merely the outer side" of what the coming of God does. Matthew Henry, on Isaiah 42,
+        explains why a light is not enough for people who cannot see it: "By his Spirit in the word he presents
+        the object; by his Spirit in the heart he prepared the organ." There must be something to see, and an eye
+        to see it with.""", f"{DELITZSCH}, volume 2, on Isaiah 35:5; {HENRY}, on Isaiah 42.", D2, H4),
+    _pt("""Paul's mirror was not glass. Smith's dictionary says the mirrors of that world "were made of a mixed
+        metal, chiefly copper, wrought with admirable skill, and susceptible of a bright lustre". Polished metal
+        gives a face back dimly, and that is Paul's point. Strong's dictionary gives his word for dim as "an
+        obscure saying", a riddle. Matthew Henry, living in the age of the telescope, pictured one of those: "Now
+        we can only discern things at a great distance, as through a telescope". Either way the end is the same.
+        Henry: "It is at best but twilight while we are in this world; there it will be perfect and eternal day."
+        One more thing. The Greek word Paul uses for knowing fully on that day is the word Luke uses at Emmaus,
+        when they recognized Him.""",
+        f"{SMITH}, entry \"Mirror\"; Strong's Greek dictionary (1894), number 135; {HENRY}, on 1 Corinthians 13; "
+        "MorphGNT, Luke 24:31 and 1 Corinthians 13:12.", SM, "strongs-greek-dictionary.js", H6),
+    _pt("""On the words this site is named for, Matthew Henry is as plain as Paul: "Faith is for this world, and
+        sight is reserved for the other world". Augustine asked and answered: "For what is faith, but believing
+        what you see not?" Then he gave the promise: "If you abide in that which is believed, you shall attain to
+        that which is seen." He also left one sentence that could stand over this whole series, about why a man
+        could not take in God: "man had the eyes of the body sound, but the eyes of the heart sick". And in his
+        Confessions he turned it the other way round, remembering old Jacob giving his last blessing: "blind
+        through great age, with illumined heart".""",
+        f"{HENRY}, on 2 Corinthians 5; {AUG}, Tractates XIV and XL; Augustine, The Confessions (Pusey's "
+        "translation, 1838), Book X.", H6, AU, CONF),
+]
+
+# ---- where else on the site each page's verses are read
+BLIND_GUIDES["see_also"] = [('picture/blind-guides.html', 'The verses on blind guides, read one group at a time'), ('spiritual/a-great-light.html', 'A great light: the first study in this series')]
+ARE_WE_BLIND_TOO["see_also"] = [('stories/man-born-blind.html', 'The man born blind: the whole of John 9'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
+THE_VEIL["see_also"] = [('stories/saul-on-the-damascus-road.html', 'Saul on the road to Damascus'), ('stories/elymas.html', 'Elymas the sorcerer'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
+SALVE_FOR_YOUR_EYES["see_also"] = [('picture/gods-people-called-blind.html', "The verses where God's own people are called blind, read one group at a time")]
+EYES_OPENED["see_also"] = [('picture/eyes-opened.html', 'The verses that promise the eyes of the blind will be opened'), ('stories/answer-to-john.html', "Jesus's answer to John the Baptist"), ('walk-by-faith.html', 'We walk by faith, not by sight'), ('spiritual/a-great-light.html', 'A great light: the first study in this series')]
