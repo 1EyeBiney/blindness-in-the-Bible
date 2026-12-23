@@ -4,6 +4,11 @@ These five pages went up on 22 December 2026 as first drafts for Brian to read, 
 site shows an Under construction note, keeps the page out of search engines, and marks it in the section list.
 Take the "draft" key off a page when Brian has approved it.
 
+Brian's note on 22 December 2026, after reading the first drafts: they read like seminary, and he wants Bible
+study. So a page here is written in short paragraphs and everyday words, explains its terms, keeps Greek to a
+sentence, and may carry a "plain" part that takes a hard passage one picture at a time. Blind guides was redone
+that way first.
+
 The bones are the same as every study page (see src/pages.py). `around` and `says` come from the text and its
 near context. `notice` is a reading, worded as one. `place_and_time` quotes the reference shelf word for word,
 with the source named on every paragraph; tests/test_site.py checks every quoted phrase against the Bible text
@@ -17,76 +22,134 @@ def _t(text: str) -> str:
     return " ".join(text.split())
 
 
+def _ps(*texts: str) -> list[str]:
+    """Several short paragraphs under one heading."""
+    return [_t(x) for x in texts]
+
+
 BLIND_GUIDES = {
     "slug": "blind-guides", "section": "spiritual", "title": "Blind guides", "draft": True,
     "question": _t("""Jesus called the most respected Bible teachers of His day blind guides. Not one of them had
                    anything wrong with his eyes. What did He see that they could not?"""),
-    "passages": [("Matthew", 15, 1, 14), ("Matthew", 23, 16, 26), ("Luke", 6, 39, 42), ("Isaiah", 56, 10, 11),
-                 ("Romans", 2, 17, 21)],
-    "around": _t("""Twice in Matthew's Gospel Jesus calls the scribes and Pharisees blind, and the two scenes are far
-                 apart. The first is in Galilee. Some Pharisees and scribes have come all the way from Jerusalem, and
-                 they have a complaint: His disciples do not wash their hands before they eat. Mark explains that
-                 this was a matter of holding to the tradition of the elders (Mark 7:3). Jesus calls it "your
-                 tradition", and He sets it against the command of God. The second scene is in Jerusalem, in the
-                 last week before the cross. Jesus is speaking to the crowds and to His disciples about the men who
-                 "sit in Moses' seat" (Matthew 23:2), and He says woe to them seven times. Luke gives the same
-                 picture as a short parable told to His own disciples. Isaiah had used it of Israel's leaders some
-                 seven hundred years before, and Paul uses it once more in his letter to Rome."""),
-    "says": _t("""In Galilee Jesus answers the complaint with a question of His own: "why do you break the command
-               of God for the sake of your tradition?" He gives one case. God said to honor father and mother. The
-               tradition let a man call his money "a gift devoted to God", and then he did not have to help his
-               parents with it. "Thus you nullify the word of God for the sake of your tradition." He quotes Isaiah
-               at them: these people honor Me with their lips, but their hearts are far from Me. Afterwards the
-               disciples come to Him worried. Does He know the Pharisees were offended? His answer is the first
-               time the phrase is heard: "Disregard them! They are blind guides. If a blind man leads a blind man,
-               both will fall into a pit." In the Temple, months later, He says blind five times in eleven verses:
-               blind guides, blind fools, blind men, blind guides again, and at last "Blind Pharisee!" Each time He
-               names something they have the wrong way round. They taught that an oath sworn by the Temple could be
-               broken and an oath sworn by the gold of the Temple could not. So He asks, "Which is greater: the
-               gold, or the temple that makes it sacred?" They counted out a tenth of their garden herbs, "mint,
-               dill, and cumin", and let go of "justice, mercy, and faithfulness". He does not tell them to stop
-               counting herbs. He says, "You should have practiced the latter, without neglecting the former."
-               Then the picture nobody forgets: "You strain out a gnat but swallow a camel." They clean the outside
-               of the cup and leave the inside as it is. In Luke the saying comes as a question, "Can a blind man
-               lead a blind man?", and the speck and the beam follow at once: a man offers to take a speck out of
-               his brother's eye and cannot see the beam in his own. Isaiah says that Israel's watchmen are blind,
-               "shepherds with no discernment", every one of them after his own gain. And Paul writes to the man
-               who is "convinced that you are a guide for the blind, a light for those in darkness": you, then,
-               who teach others, do you not teach yourself?"""),
-    "notice": _t("""Look at what the blindness is in each charge. It is never that they do not know the Scriptures.
-                 They knew them better than anyone in the country. It is a matter of size. They cannot tell the
-                 large thing from the small: the Temple from its gold, the altar from the gift lying on it, mercy
-                 from mint, a camel from a gnat, the inside of the cup from the outside. Everything Jesus points to
-                 was in plain view, and they had studied all of it. The Greek word for blind in these verses is
-                 typhlos, said toof-LOSS. Strong's dictionary gives its root sense as opaque, as if smoky, and
-                 says it is used of blindness of the body and of the mind alike. It comes from a verb that means
-                 to wrap in smoke, and that verb has a second use in the New Testament: to be puffed up with
-                 conceit. So in Greek, blindness and a high opinion of oneself are neighbors, and smoke is what
-                 they share. The word for guide is hodegos, said hod-ayg-OSS, made from the words for road and
-                 for leading. It is the one who goes in front on the road, and Strong's adds that it was used of
-                 a teacher. Notice too who falls. Jesus does not say that the blind guide falls into the pit. He
-                 says both fall. What He is warning about is the people who follow. Luke makes the same point with
-                 the sentence he sets between the blind guide and the beam: "everyone who is fully trained will be
-                 like his teacher." A student ends up where his teacher is. And notice the eye in Luke's parable.
-                 The man with the beam is not accused of looking at nothing. He is busy looking at his brother's
-                 eye. Jesus says he will "see clearly" only when he has dealt with his own."""),
+    "passages": [("Luke", 6, 39, 42), ("Matthew", 15, 1, 20), ("Matthew", 23, 16, 28)],
+    "around": _ps(
+        """Most people know the saying about the speck and the beam, even people who have never opened a Bible.
+        Fewer know what Jesus said just before it. It was another picture: a blind man leading a blind man. He
+        used that picture more than once, and always about the same people, the Pharisees and the scribes.""",
+        """Who were they? The scribes were the trained teachers of the Law of Moses. The Pharisees were a strict
+        group who set out to keep that Law down to the smallest detail, and who had added many rules of their own
+        to make sure of it. Ordinary people looked up to them. If you had asked who the most godly men in the
+        country were, these are the men most people would have named.""",
+        """This page follows Jesus through three scenes. In the first He is teaching His own disciples. In the
+        second some Pharisees come to Him in Galilee with a complaint. In the third He is in the Temple in
+        Jerusalem, a few days before the cross, warning the crowd."""),
+    "says": _ps(
+        """Start with the one everybody knows. Jesus asks His disciples, "Why do you look at the speck in your
+        brother's eye but fail to notice the beam in your own eye?" A speck is a bit of dust or a splinter. A beam
+        is a timber that holds up a roof. The picture is meant to be funny: a man with a plank in his eye, leaning
+        in to help his friend with a bit of dust. Then it stops being funny. "You hypocrite! First take the beam
+        out of your own eye, and then you will see clearly to remove the speck from your brother's eye." Notice
+        who He is talking to. It is not the Pharisees. It is His own followers. Anyone can become this man.""",
+        """Now Galilee. Some Pharisees and scribes come all the way from Jerusalem with a complaint: "Why do Your
+        disciples break the tradition of the elders? They do not wash their hands before they eat." This was not
+        about germs. It was a religious washing, done a set way before every meal. And it was not in the Law of
+        Moses. It was a tradition, a rule that teachers had added. Jesus calls it "your tradition", and He
+        answers with a question of His own: "why do you break the command of God for the sake of your
+        tradition?\"""",
+        """He gives them an example. God said, "Honor your father and mother". That includes looking after them
+        when they are old. But the teachers allowed a way round it. A man could declare that his money was "a
+        gift devoted to God". After that he did not have to use it to help his parents. It sounded holy. It
+        looked generous toward God. And his mother and father went without. Jesus says, "Thus you nullify the
+        word of God for the sake of your tradition." Then He quotes the prophet Isaiah: "These people honor Me
+        with their lips, but their hearts are far from Me.\"""",
+        """Then He calls the crowd over and answers the hand washing itself. "A man is not defiled by what enters
+        his mouth, but by what comes out of it." Defiled means made unclean before God. Peter asks Him to
+        explain, and He does, very plainly. Food goes into the stomach and passes out of the body. But "the
+        things that come out of the mouth come from the heart, and these things defile a man". He lists them:
+        evil thoughts, murder, adultery, theft, lies, slander. "These are what defile a man, but eating with
+        unwashed hands does not defile him." A person can have spotless hands and a filthy heart. Jesus says the
+        hands were never the problem.""",
+        """In the middle of this the disciples come to Him worried. Did He know the Pharisees were offended? His
+        answer is where the phrase is first heard: "Disregard them! They are blind guides. If a blind man leads a
+        blind man, both will fall into a pit.\"""",
+        """The third scene is in the Temple, in the last week. This time Jesus is not answering a complaint. He is
+        warning the crowd, and He says the word blind five times in a few minutes: blind guides, blind fools,
+        blind men, blind guides again, and at last "Blind Pharisee!" The wording is hard for us, because He is
+        talking about customs we no longer have. The next part takes it one picture at a time."""),
+    "plain": {
+        "title": "Matthew 23 in plain words",
+        "items": [
+            ("The promises, verses 16 to 22", _t(
+                """The teachers had rules about which promises a person had to keep. If you swore by the Temple,
+                they said, it did not count. If you swore by the gold of the Temple, it did. Swear by the altar
+                and you were free. Swear by the gift lying on the altar and you were bound. It worked a little
+                like a child crossing his fingers behind his back. A person who knew the rules could make a
+                promise that sounded solemn and then walk away from it. Jesus asks the obvious question: "Which
+                is greater: the gold, or the temple that makes it sacred?" The gold only matters because of the
+                Temple, and the Temple only matters because of God. So every promise is made in front of Him,
+                and every one counts.""")),
+            ("The herbs, verse 23", _t(
+                """The Law told Israel to give God a tenth of the harvest. That tenth is called a tithe. The
+                Pharisees were so careful about it that they counted out a tenth of the herbs from the kitchen
+                garden: "mint, dill, and cumin". Picture a man sorting seeds into ten little piles. Jesus does
+                not tell him to stop. He says, "You should have practiced the latter, without neglecting the
+                former." What He minds is what was left undone while the counting went on: "justice, mercy, and
+                faithfulness". He calls those the weightier things. They are also the things that cannot be put
+                in a pile and counted.""")),
+            ("The gnat and the camel, verse 24", _t(
+                """Under the Law some animals were unclean and not to be eaten. A gnat is tiny. A camel is the
+                biggest animal most of them had ever seen. Both were on the list. Careful people strained their
+                wine so as not to swallow a gnat by accident. Jesus says, "You strain out a gnat but swallow a
+                camel." It is another joke with an edge: a man squinting into his cup for an insect, with a camel
+                going down his throat.""")),
+            ("The cup, verses 25 and 26", _t(
+                """"You clean the outside of the cup and dish, but inside they are full of greed and
+                self-indulgence." Nobody washes dishes that way. The inside is the part you drink from. Jesus
+                says to start there: "First clean the inside of the cup and dish, so that the outside may become
+                clean as well.\"""")),
+            ("The tombs, verses 27 and 28", _t(
+                """A whitewashed tomb is freshly painted and bright in the sun, and it is still a grave. "On the
+                outside you appear to be righteous," He says, "but on the inside you are full of hypocrisy and
+                wickedness." That is the plainest sentence in the chapter. Everything before it has been saying
+                the same thing.""")),
+        ],
+    },
+    "notice": _ps(
+        """Put the three scenes together and one thing runs through all of them. The Pharisees were experts at the
+        outside. Clean hands. A gift announced for God. Herbs counted out. A polished cup. A white tomb. Every one
+        of those can be seen, and every one of them looked good. Jesus says so Himself: "All their deeds are done
+        for men to see" (Matthew 23:5). And each time He points to something that does not show: the heart, the
+        inside of the cup, the parents at home who went without, justice and mercy.""",
+        """So what did He see that they could not? He saw the inside. And they could not see themselves. That is
+        why the beam belongs on this page. The man in that picture is not looking at nothing. He is looking hard,
+        at somebody else. The Bible had said it long before: "man sees the outward appearance, but the LORD sees
+        the heart" (1 Samuel 16:7).""",
+        """It is worth noticing what Jesus does not accuse them of. He never says they did not know their Bibles.
+        They knew them better than anyone. He never says that washing or tithing was wrong. Their blindness was
+        that the outside had become the whole thing.""",
+        """One small thing about the word. Strong's dictionary says the Greek word for blind in these verses comes
+        from a word for smoke, and that a close relative of it means puffed up with pride. In that language,
+        being blind and being full of yourself were neighbors.""",
+        """Now the pit. Jesus does not say that the blind guide falls into it. He says, "both will fall into a
+        pit." His warning is for the people walking behind. In Luke He gives the reason in the very next
+        sentence: "everyone who is fully trained will be like his teacher." A student does not end up somewhere
+        better than the teacher went. He ends up in the same place. So this study ends with two questions. Who
+        am I following? And who is following me?"""),
     "assumes": _t("""The saying takes it for granted that one blind man could not safely lead another along a road
-                  with an open pit in it. On the roads of Galilee in those days, with no long cane and no trained
-                  dog, that was a fair thing to assume, and everyone who heard it would have agreed. But look at
-                  what the saying leaves alone. It does not say that a blind person cannot learn the road, or
-                  cannot teach, or should not be followed in anything. The Bible shows blind people being led by
-                  the hand again and again and blames no one for it: the man at Bethsaida (Mark 8:23), Saul going
-                  into Damascus (Acts 9:8), Samson in Gaza (Judges 16:26). God says He will do it Himself: "I will
-                  lead the blind by a way they did not know" (Isaiah 42:16). The fault Jesus finds is not that
-                  these men cannot see. It is that they cannot see and have taken the front of the line."""),
-    "who": _t("""Count who is called blind on this page. The scribes and Pharisees, five times in one speech, the
-              men who sat in Moses' seat. The watchmen of Israel in Isaiah's day, whose whole work was to look out
-              and give warning. The teacher in Romans who is sure he is a light for people in the dark. And in
-              Luke's parable, a disciple of Jesus who has started correcting his brother. Every one of them can
-              see. Every one of them is a leader or a teacher, or wants to be. No blind person is called a blind
-              guide anywhere in the Bible. And notice who is not blamed here: the people who were being led.
-              Jesus's anger is for the guides. In the same chapter He says of the crowds of Jerusalem that He had
-              longed to gather them as a hen gathers her chicks under her wings (Matthew 23:37)."""),
+                  with an open pit in it. On the roads of that day, with no long cane and no guide dog, most
+                  people would have agreed. But notice what the saying leaves alone. It does not say that a blind
+                  person cannot learn a road, or teach, or lead in anything. The Bible shows blind people being
+                  led by the hand again and again and blames nobody for it: the man at Bethsaida (Mark 8:23), Saul
+                  going into Damascus (Acts 9:8), Samson in Gaza (Judges 16:26). God says He will do it Himself:
+                  "I will lead the blind by a way they did not know" (Isaiah 42:16). The fault Jesus finds is not
+                  that these men cannot see. It is that they cannot see, will not admit it, and have taken the
+                  front of the line."""),
+    "who": _t("""Count who is called blind on this page. The scribes and Pharisees, five times in one speech. And in
+              the picture of the beam, a follower of Jesus who has started correcting his brother. Every one of
+              them can see. Every one of them is a teacher or a leader, or wants to be. No blind person is called
+              a blind guide anywhere in the Bible. And notice who is not blamed: the people being led. In that
+              same chapter Jesus says He had longed to gather the people of Jerusalem "as a hen gathers her chicks
+              under her wings" (Matthew 23:37)."""),
     "brian": [],
     "place_and_time": [],
 }
@@ -404,57 +467,37 @@ def _pt(text: str, source: str, *files: str) -> dict:
 BLIND_GUIDES["place_and_time"] = [
     _pt("""The complaint about unwashed hands comes straight after Jesus fed five thousand people. Edersheim sets
         the two side by side: "So this was all which these Pharisees and Scribes could see in the miracle of
-        Christ's feeding the Multitude - that it had not been done according to Law!" The washing had nothing to
-        do with dirt. It was a rite. Water was poured over both hands, and the hands were held up so that it ran
-        down to the wrist. The rabbis themselves admitted it was "not a Law of Moses, but a tradition of the
-        elders". And the rule was new. Edersheim says it "dates from the time just before, and was finally carried
-        into force in the very days of Christ". The rule held against His disciples was hardly older than He
-        was.""", f"{EDER}, Book III, chapter XXXI.", ED),
-    _pt("""How far did people trust these men? Josephus, the Jewish historian of that century, counts the
-        Pharisees at only "above six thousand" in Herod's day, and yet he says "the Pharisees have the multitude
-        on their side". Edersheim, drawing on the rabbis' own writings, says: "Each Scribe outweighed all the
-        common people, who must accordingly pay him every honour." Their sayings were to be believed "even if they
-        were to declare that to be at the right hand which was at the left". That is the weight behind the
-        disciples' worried question, and behind the answer Jesus gave them.""",
-        "Josephus, The Antiquities of the Jews (Whiston's translation, 1737), Book XIII, chapter 10, and Book "
-        f"XVII, chapter 2; {EDER}, Book I, chapter VIII.", JA, ED),
-    _pt("""Mark's account of the scene in Galilee gives the word the Pharisees used: Corban, a gift. The old books
-        do not agree about how the vow worked. Easton's dictionary says that anything the word was spoken over
-        "was irrevocably dedicated to the temple". Edersheim says it did not have to go to the Temple at all. For
-        the person named, the thing was simply to be treated "as if it were Qorban, laid on the altar, and put
-        entirely out of their reach". Smith's dictionary puts the result plainly: "A person might thus exempt
-        himself from any inconvenient obligation under plea of corban." On either account a man could say one
-        word, and his father and mother could get nothing from him.""",
-        f"{EASTON}, entry \"Corban\"; {EDER}, Book III, chapter XXXI; {SMITH}, entry \"Corban\".", EA, ED, SM),
+        Christ's feeding the Multitude - that it had not been done according to Law!" The washing was a rite.
+        Water was poured over both hands, and the hands were held up so that it ran down to the wrist. The rabbis
+        themselves admitted it was "not a Law of Moses, but a tradition of the elders". And Edersheim says the
+        rule was new, hardly older than Jesus Himself.""", f"{EDER}, Book III, chapter XXXI.", ED),
+    _pt("""How far did people trust these men? Josephus, the Jewish historian of that century, says "the Pharisees
+        have the multitude on their side". Edersheim, drawing on the rabbis' own writings, says: "Each Scribe
+        outweighed all the common people, who must accordingly pay him every honour." That is the weight behind
+        the disciples' worried question.""",
+        f"Josephus, The Antiquities of the Jews (Whiston's translation, 1737), Book XIII, chapter 10; {EDER}, "
+        "Book I, chapter VIII.", JA, ED),
+    _pt("""Mark's account gives the word the Pharisees used for the gift: Corban. The old books differ on the
+        details of how the vow worked. Smith's dictionary gives the result: "A person might thus exempt himself
+        from any inconvenient obligation under plea of corban." A man could say one word, and his father and
+        mother could get nothing from him.""",
+        f"{SMITH}, entry \"Corban\"; see also {EASTON}, entry \"Corban\", and {EDER}, Book III, chapter XXXI.", SM),
     _pt("""Jesus did not invent the small things He named. Easton's dictionary says that mint was a garden herb,
         and that tithing it kept the Law of Moses. Of the gnat it says: "The custom of filtering wine for this
-        purpose was common among the Jews." People really did strain their wine, so as not to swallow an unclean
-        insect by accident. And Edersheim tells us what made a man a Pharisee in the first place. The members were
-        "bound by these two vows", he says: one about tithing and one about purity. Those are the two things Jesus
-        takes up one after the other in Matthew 23, the tithe of mint and the washing of the cup. He was calling
-        them blind in the very things that made them Pharisees.""",
+        purpose was common among the Jews." And Edersheim tells us what made a man a Pharisee in the first place.
+        The members were "bound by these two vows", he says: one about tithing and one about staying clean. Those
+        are the two things Jesus takes up in Matthew 23, the tithe of mint and the washing of the cup. He was
+        calling them blind in the very things that made them Pharisees.""",
         f"{EASTON}, entries \"Mint\" and \"Gnat\"; {SKETCHES}, chapter 14.", EA, SK),
     _pt("""Matthew Henry answered this page's question in one sentence, at the place where Jesus calls them
         hypocrites: "The eye of man can perceive open profaneness, but it is only the eye of Christ that can
         discern hypocrisy". On the words Blind Pharisee he wrote: "They thought themselves the seers of the land,
         but (John ix. 39) Christ calls them blind." And he said what kind of blindness it was: "Self-ignorance is
-        the most shameful and hurtful ignorance". He also noticed why blind guides is said twice in Matthew 23.
-        The first time it is "for their corrupt teaching". The second time, at the gnat and the camel, it is
-        "for their corrupt living".""", f"{HENRY}, on Matthew 15 and Matthew 23.", H5),
-    _pt("""Isaiah's word for a watchman comes from a Hebrew verb that Strong's dictionary gives as "to lean
-        forward, i.e. to peer into the distance". A watchman is the one man in the town whose whole work is to
-        see. Delitzsch says of Isaiah 56:10, "the watchmen of the nation are blind, in direct opposition to both
-        their title and their calling". He takes them to be the prophets of the time of the exile. Matthew Henry
-        asks, "If the seers see not, who shall see for us?" He thought the verse might also look ahead to the
-        chief priests and scribes of Jesus's day, "who should have discerned the signs of the times" and told the
-        people that the Messiah was near.""",
-        f"Strong's Hebrew dictionary (1894), number 6822; {DELITZSCH}, volume 2, on Isaiah 56:10; {HENRY}, on "
-        "Isaiah 56.", "strongs-hebrew-dictionary.js", D2, H4),
-    _pt("""Not every Pharisee was a blind guide, and the old books say so. Smith's dictionary warns that "it would
-        be a great mistake to suppose that the Pharisees were wealthy and luxurious", and adds that there were
-        "many individuals among them who were upright and pure". It names "Nicodemus, Gamaliel, Joseph of
-        Arimathea and Paul". Matthew Henry saw that the cure was open to every one of them: "Though they were
-        blind, if they had owned it, and come to Christ for eye-salve, they might have seen".""",
+        the most shameful and hurtful ignorance".""", f"{HENRY}, on Matthew 15 and Matthew 23.", H5),
+    _pt("""Not every Pharisee was a blind guide, and the old books say so. Smith's dictionary says there were "many
+        individuals among them who were upright and pure", and it names "Nicodemus, Gamaliel, Joseph of Arimathea
+        and Paul". Matthew Henry saw that the cure was open to every one of them: "Though they were blind, if
+        they had owned it, and come to Christ for eye-salve, they might have seen".""",
         f"{SMITH}, entry \"Pharisees\"; {HENRY}, on Matthew 15.", SM, H5),
 ]
 

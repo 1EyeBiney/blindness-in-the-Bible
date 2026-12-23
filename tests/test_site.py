@@ -694,8 +694,11 @@ def test_spiritual_series_drafts_are_marked_and_every_quotation_is_real(tmp_path
             assert not p.get("brian") and "Open for Brian" in h, p["slug"]
         for href, _ in p["see_also"]:
             assert (tmp_path / href).is_file() and f'href="../{href}"' in h, href
-        for field in ("question", "around", "says", "notice", "assumes", "who"):
-            t = norm(p[field])
+        parts = {k: p[k] if isinstance(p[k], str) else " ".join(p[k])
+                 for k in ("question", "around", "says", "notice", "assumes", "who")}
+        parts.update({head: text for head, text in p.get("plain", {}).get("items", [])})
+        for field, text in parts.items():
+            t = norm(text)
             assert t.count('"') % 2 == 0, (p["slug"], field)
             for q in re.findall(r'"([^"]+)"', t):
                 if q in king_james:

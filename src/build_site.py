@@ -693,14 +693,21 @@ def context_page(page: dict, bible: dict, root: str, back: tuple[str, str]) -> s
     if page.get("draft"):            # up for Brian to read before it is finished (22 December 2026)
         parts.append(f'<p class="slot" role="note"><b>Under construction.</b> {e(DRAFT_NOTE)}</p>')
     parts.append(listen_html(page.get("listen"), root, law=True))
-    parts.append(f"<h2>What leads up to it</h2><p>{e(page['around'])}</p>" + pics.get("around", ""))
-    parts.append(f"<h2>What it says</h2><p>{e(page['says'])}</p>" + pics.get("says", ""))
+
+    def ps(x) -> str:                # a part of the page is one paragraph, or a list of short ones
+        return "".join(f"<p>{e(t)}</p>" for t in ([x] if isinstance(x, str) else x))
+
+    parts.append(f"<h2>What leads up to it</h2>{ps(page['around'])}" + pics.get("around", ""))
+    parts.append(f"<h2>What it says</h2>{ps(page['says'])}" + pics.get("says", ""))
+    if page.get("plain"):            # a hard passage taken one picture at a time, in everyday words
+        parts.append(f"<h2>{e(page['plain']['title'])}</h2>")
+        parts.extend(f"<h3>{e(head)}</h3><p>{e(text)}</p>" for head, text in page["plain"]["items"])
     if page.get("notice"):
-        parts.append(f"<h2>What it may tell us</h2><p>{e(page['notice'])}</p>")
+        parts.append(f"<h2>What it may tell us</h2>{ps(page['notice'])}")
     if page.get("assumes"):
-        parts.append(f"<h2>What the picture assumes about the blind</h2><p>{e(page['assumes'])}</p>")
+        parts.append(f"<h2>What the picture assumes about the blind</h2>{ps(page['assumes'])}")
     if page.get("who"):
-        parts.append(f"<h2>Who is called blind</h2><p>{e(page['who'])}</p>")
+        parts.append(f"<h2>Who is called blind</h2>{ps(page['who'])}")
     parts.append(word_html(page, bible, root) + pics.get("word", ""))
     parts.append(slot_html(page))
     if page.get("place_and_time"):
