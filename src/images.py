@@ -446,7 +446,7 @@ SPIRITUAL_PICTURES = {
                     "two or three miles down the shore. Jerusalem is behind you at six o'clock, about eighty miles "
                     "off in a straight line, three days or more on foot. Bethsaida is at two o'clock, about two "
                     "hours away. The mountain where Jesus healed the blind and fed the four thousand is at five "
-                    "o'clock, across the water. Tyre and Sidon, where He went next, are at eleven and twelve "
+                    "o'clock, across the water, where Edersheim places it. Tyre and Sidon, where He went next, are at eleven and twelve "
                     "o'clock, on the coast."},
     ],
     "spiritual/are-we-blind-too": [

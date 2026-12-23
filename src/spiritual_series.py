@@ -35,7 +35,7 @@ BLIND_GUIDES = {
     "around": _ps(
         """Most people know the saying about the speck and the beam, even people who have never opened a Bible.
         Fewer know what Jesus said just before it. It was another picture: a blind man leading a blind man. He
-        used that picture more than once, and always about the same people, the Pharisees and the scribes.""",
+        used that picture more than once. In Matthew He says plainly who He means: the Pharisees and the scribes.""",
         """Who were they? The scribes were the trained teachers of the Law of Moses. The Pharisees were a strict
         group who set out to keep that Law down to the smallest detail, and who had added many rules of their own
         to make sure of it. Ordinary people looked up to them. If you had asked who the most godly men in the
@@ -58,7 +58,7 @@ BLIND_GUIDES = {
         where a blind beggar named Bartimaeus called out to Him (episode 2). He rode into Jerusalem and cleared
         the traders out of the Temple courts, and Matthew adds one line: "The blind and the lame came to Him at
         the temple, and He healed them." That is the other half of episode 5. Soon after, in those same courts, He
-        spoke the words of Matthew 23. It is the last time Matthew shows Him speaking to the crowds. When He
+        spoke the words of Matthew 23. It is the last time Matthew shows Him teaching the crowds. When He
         finished He walked out of the Temple, and within days He was on the cross."""),
     "says": _ps(
         """Start with the one everybody knows. Jesus asks His disciples, "Why do you look at the speck in your
@@ -82,8 +82,7 @@ BLIND_GUIDES = {
         """Then He calls the crowd over and answers the hand washing itself. "A man is not defiled by what enters
         his mouth, but by what comes out of it." Defiled means made unclean before God. Peter asks Him to
         explain, and He does, very plainly. Food goes into the stomach and passes out of the body. But "the
-        things that come out of the mouth come from the heart, and these things defile a man". He lists them:
-        evil thoughts, murder, adultery, theft, lies, slander. "These are what defile a man, but eating with
+        things that come out of the mouth come from the heart, and these things defile a man". He lists them: evil thoughts, murder, adultery, sexual immorality, theft, false testimony and slander. "These are what defile a man, but eating with
         unwashed hands does not defile him." A person can have spotless hands and a filthy heart. Jesus says the
         hands were never the problem.""",
         """In the middle of this the disciples come to Him worried. Did He know the Pharisees were offended? His
@@ -141,8 +140,8 @@ BLIND_GUIDES = {
         why the beam belongs on this page. The man in that picture is not looking at nothing. He is looking hard,
         at somebody else. The Bible had said it long before: "man sees the outward appearance, but the LORD sees
         the heart" (1 Samuel 16:7).""",
-        """It is worth noticing what Jesus does not accuse them of. He never says they did not know their Bibles.
-        They knew them better than anyone. He never says that washing or tithing was wrong. Their blindness was
+        """It is worth noticing what Jesus does not accuse them of in these three scenes. He does not say they lacked
+        learning. Studying the Law was their life's work. He does not say that washing or tithing was wrong. Their blindness was
         that the outside had become the whole thing.""",
         """One small thing about the word. Strong's dictionary says the Greek word for blind in these verses comes
         from a word for smoke, and that a close relative of it means puffed up with pride. In that language,
@@ -495,8 +494,8 @@ BLIND_GUIDES["place_and_time"] = [
         the two side by side: "So this was all which these Pharisees and Scribes could see in the miracle of
         Christ's feeding the Multitude - that it had not been done according to Law!" The washing was a rite.
         Water was poured over both hands, and the hands were held up so that it ran down to the wrist. The rabbis
-        themselves admitted it was "not a Law of Moses, but a tradition of the elders". And Edersheim says the
-        rule was new, hardly older than Jesus Himself.""", f"{EDER}, Book III, chapter XXXI.", ED),
+        themselves admitted it was "not a Law of Moses, but a tradition of the elders". And Edersheim says that
+        in the days of Jesus the rule was \"quite new\".""", f"{EDER}, Book III, chapter XXXI.", ED),
     _pt("""How far did people trust these men? Josephus, the Jewish historian of that century, says "the Pharisees
         have the multitude on their side". Edersheim, drawing on the rabbis' own writings, says: "Each Scribe
         outweighed all the common people, who must accordingly pay him every honour." That is the weight behind
