@@ -63,8 +63,8 @@ BLIND_GUIDES = {
     "says": _ps(
         """Start with the one everybody knows. Jesus asks His disciples, "Why do you look at the speck in your
         brother's eye but fail to notice the beam in your own eye?" A speck is a bit of dust or a splinter. A beam
-        is a timber that holds up a roof. The picture is meant to be funny: a man with a plank in his eye, leaning
-        in to help his friend with a bit of dust. Then it stops being funny. "You hypocrite! First take the beam
+        is a timber that holds up a roof. Picture it: a man with a plank in his eye, leaning in to help his friend with a bit of dust.
+        Then comes the hard word. "You hypocrite! First take the beam
         out of your own eye, and then you will see clearly to remove the speck from your brother's eye." Notice
         who He is talking to. It is not the Pharisees. It is His own followers. Anyone can become this man.""",
         """Now Galilee. Some Pharisees and scribes come all the way from Jerusalem with a complaint: "Why do Your
@@ -116,8 +116,8 @@ BLIND_GUIDES = {
                 """Under the Law some animals were unclean and not to be eaten. A gnat is tiny. A camel is the
                 biggest animal most of them had ever seen. Both were on the list. Careful people strained their
                 wine so as not to swallow a gnat by accident. Jesus says, "You strain out a gnat but swallow a
-                camel." It is another joke with an edge: a man squinting into his cup for an insect, with a camel
-                going down his throat.""")),
+                camel." The picture is a man squinting into his cup for an insect, with a camel going down his
+        throat.""")),
             ("The cup, verses 25 and 26", _t(
                 """"You clean the outside of the cup and dish, but inside they are full of greed and
                 self-indulgence." Nobody washes dishes that way. The inside is the part you drink from. Jesus
