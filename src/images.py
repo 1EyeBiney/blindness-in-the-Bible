@@ -442,12 +442,13 @@ SPIRITUAL_PICTURES = {
                 "running south from it to Jerusalem.",
          "caption": "The map, in words. Galilee is the north of the country and Jerusalem is in the south. Stand at "
                     "Capernaum, on the north-west shore of the Sea of Galilee, and face north, with north at twelve "
-                    "o'clock. The plain of Gennesaret, where the complaint about unwashed hands was made, begins "
-                    "two or three miles down the shore. Jerusalem is behind you at six o'clock, about eighty miles "
-                    "off in a straight line, three days or more on foot. Bethsaida is at two o'clock, about two "
-                    "hours away. The mountain where Jesus healed the blind and fed the four thousand is at five "
-                    "o'clock, across the water, where Edersheim places it. Tyre and Sidon, where He went next, are at eleven and twelve "
-                    "o'clock, on the coast."},
+                    "o'clock. The plain of Gennesaret, where the boat had landed, begins two or three miles down "
+                    "the shore. The Gospels do not name the spot where the complaint about unwashed hands was made. "
+                    "Jerusalem is behind you at six o'clock, about eighty miles off in a straight line, three days "
+                    "or more on foot. Tyre and Sidon, where Jesus went after the complaint, are at eleven and "
+                    "twelve o'clock, on the coast. The mountain where He then healed the blind and fed the four "
+                    "thousand is at five o'clock, across the water, where Edersheim places it. Bethsaida, where "
+                    "Mark has Him go after that, is at two o'clock, about two hours away."},
     ],
     "spiritual/are-we-blind-too": [
         {"slot": "banner", "source": "ep01_man_born_blind/11_pharisees.png", "name": "spiritual-are-we-blind-too-banner",

@@ -29,12 +29,12 @@ def _ps(*texts: str) -> list[str]:
 
 BLIND_GUIDES = {
     "slug": "blind-guides", "section": "spiritual", "title": "Blind guides", "draft": True,
-    "question": _t("""Jesus called the most respected Bible teachers of His day blind guides. Not one of them had
-                   anything wrong with his eyes. What did He see that they could not?"""),
+    "question": _t("""Jesus called the most respected Bible teachers of His day blind guides. As far as we are told, there was nothing wrong with their eyes. What did He see that they could not?"""),
     "passages": [("Luke", 6, 39, 42), ("Matthew", 15, 1, 20), ("Matthew", 23, 16, 28)],
     "around": _ps(
         """Most people know the saying about the speck and the beam, even people who have never opened a Bible.
-        Fewer know what Jesus said just before it. It was another picture: a blind man leading a blind man. He
+        Fewer know that in Luke, two sentences earlier, Jesus gives another picture: a blind man leading a blind
+        man. He
         used that picture more than once. In Matthew He says plainly who He means: the Pharisees and the scribes.""",
         """Who were they? The scribes were the trained teachers of the Law of Moses. The Pharisees were a strict
         group who set out to keep that Law down to the smallest detail, and who had added many rules of their own
@@ -42,28 +42,25 @@ BLIND_GUIDES = {
         country were, these are the men most people would have named.""",
         """This page follows Jesus through three scenes. In the first He is teaching His own disciples. The other
         two can be placed in His story, and both of them sit beside earlier episodes of Not By Sight.""",
-        """The scene in Galilee comes about a year before the cross. John tells us the Passover was near when
-        Jesus fed the five thousand, and it was at the next Passover that He died. Matthew sets the complaint
-        about hand washing straight after that meal. Jesus and the disciples had crossed the lake in the night
-        and landed at Gennesaret, a small plain on the north-west shore, close to Capernaum, the town He had made
-        His home. Galilee is the north of the country. The men with the complaint had come up from Jerusalem, in
-        the south, three days or more on foot.""",
-        """What happened next is in episodes 5 and 3. Jesus left for the coast near Tyre and Sidon, came back
+        """The scene in Galilee comes about a year before the cross. John tells us the Passover was near when Jesus fed the five thousand, and the next Passover John names is
+        the one at which He died. That night Jesus and the disciples crossed the lake and landed at Gennesaret, a
+        small plain on the north-west shore, close to Capernaum, the town He had made His home. He healed the sick
+        there. The complaint about hand washing is the next thing Matthew tells. Galilee is the north of the country. The men with the complaint had come from Jerusalem, in the south, three days or more on foot.""",
+        """What happened next is in episodes 5 and 3. Jesus left for the district of Tyre and Sidon, to the north-west, came back
         along the Sea of Galilee, and went up a mountain. Crowds brought Him the lame and the blind, and Matthew
         says they saw "the blind seeing". Then He fed four thousand. That is episode 5, The Blind in the Crowd.
-        Soon after, at Bethsaida, He took a blind man by the hand and led him out of the village. That is episode
+        Soon after, Mark tells us, at Bethsaida He took a blind man by the hand and led him out of the village. That is episode
         3. So around the time Jesus called men with good eyes blind guides, He was giving sight to people who had
         none.""",
         """The scene in the Temple comes a year later, in the last week. Jesus had come up the road from Jericho,
-        where a blind beggar named Bartimaeus called out to Him (episode 2). He rode into Jerusalem and cleared
+        where, as Mark tells it, a blind beggar named Bartimaeus called out to Him (episode 2). He rode into Jerusalem and cleared
         the traders out of the Temple courts, and Matthew adds one line: "The blind and the lame came to Him at
         the temple, and He healed them." That is the other half of episode 5. Soon after, in those same courts, He
         spoke the words of Matthew 23. It is the last time Matthew shows Him teaching the crowds. When He
         finished He walked out of the Temple, and within days He was on the cross."""),
     "says": _ps(
         """Start with the one everybody knows. Jesus asks His disciples, "Why do you look at the speck in your
-        brother's eye but fail to notice the beam in your own eye?" A speck is a bit of dust or a splinter. A beam
-        is a timber that holds up a roof. Picture it: a man with a plank in his eye, leaning in to help his friend with a bit of dust.
+        brother's eye but fail to notice the beam in your own eye?" A speck is a splinter or a bit of straw. A beam is a large building timber. Picture it: a man with a plank in his eye, leaning in to help his friend with a splinter.
         Then comes the hard word. "You hypocrite! First take the beam
         out of your own eye, and then you will see clearly to remove the speck from your brother's eye." Notice
         who He is talking to. It is not the Pharisees. It is His own followers. Anyone can become this man.""",
@@ -75,21 +72,19 @@ BLIND_GUIDES = {
         tradition?\"""",
         """He gives them an example. God said, "Honor your father and mother". That includes looking after them
         when they are old. But the teachers allowed a way round it. A man could declare that his money was "a
-        gift devoted to God". After that he did not have to use it to help his parents. It sounded holy. It
-        looked generous toward God. And his mother and father went without. Jesus says, "Thus you nullify the
+        gift devoted to God". After that he did not have to use it to help his parents. The words sounded holy. And his mother and father went without. Jesus says, "Thus you nullify the
         word of God for the sake of your tradition." Then He quotes the prophet Isaiah: "These people honor Me
         with their lips, but their hearts are far from Me.\"""",
         """Then He calls the crowd over and answers the hand washing itself. "A man is not defiled by what enters
         his mouth, but by what comes out of it." Defiled means made unclean before God. Peter asks Him to
         explain, and He does, very plainly. Food goes into the stomach and passes out of the body. But "the
         things that come out of the mouth come from the heart, and these things defile a man". He lists them: evil thoughts, murder, adultery, sexual immorality, theft, false testimony and slander. "These are what defile a man, but eating with
-        unwashed hands does not defile him." A person can have spotless hands and a filthy heart. Jesus says the
-        hands were never the problem.""",
-        """In the middle of this the disciples come to Him worried. Did He know the Pharisees were offended? His
+        unwashed hands does not defile him." A person can have spotless hands and a filthy heart. Jesus says unwashed hands are not what defiles a person.""",
+        """In the middle of this the disciples come to Him. Did He know the Pharisees were offended? His
         answer is where the phrase is first heard: "Disregard them! They are blind guides. If a blind man leads a
         blind man, both will fall into a pit.\"""",
-        """The third scene is in the Temple, in the last week. This time Jesus is not answering a complaint. He is
-        warning the crowd, and He says the word blind five times in a few minutes: blind guides, blind fools,
+        """The third scene is in the Temple, in the last week. This time Jesus is not answering a complaint. He is speaking in front of the crowd and His disciples, and He says the word blind five times, each time
+        straight to the scribes and Pharisees: blind guides, blind fools,
         blind men, blind guides again, and at last "Blind Pharisee!" The wording is hard for us, because He is
         talking about customs we no longer have. The next part takes it one picture at a time."""),
     "plain": {
@@ -102,8 +97,8 @@ BLIND_GUIDES = {
                 like a child crossing his fingers behind his back. A person who knew the rules could make a
                 promise that sounded solemn and then walk away from it. Jesus asks the obvious question: "Which
                 is greater: the gold, or the temple that makes it sacred?" The gold only matters because of the
-                Temple, and the Temple only matters because of God. So every promise is made in front of Him,
-                and every one counts.""")),
+                Temple, and the Temple only matters because of God. Jesus says that whoever swears by the Temple swears by the One who dwells in it. So every one of those
+        promises counts.""")),
             ("The herbs, verse 23", _t(
                 """The Law told Israel to give God a tenth of the harvest. That tenth is called a tithe. The
                 Pharisees were so careful about it that they counted out a tenth of the herbs from the kitchen
@@ -113,8 +108,8 @@ BLIND_GUIDES = {
                 faithfulness". He calls those the weightier things. They are also the things that cannot be put
                 in a pile and counted.""")),
             ("The gnat and the camel, verse 24", _t(
-                """Under the Law some animals were unclean and not to be eaten. A gnat is tiny. A camel is the
-                biggest animal most of them had ever seen. Both were on the list. Careful people strained their
+                """Under the Law some animals were unclean and not to be eaten. A gnat is tiny. A camel is very large. The Law names the camel as unclean, and the gnat came under its rule about flying
+        insects. Careful people strained their
                 wine so as not to swallow a gnat by accident. Jesus says, "You strain out a gnat but swallow a
                 camel." The picture is a man squinting into his cup for an insect, with a camel going down his
         throat.""")),
@@ -140,32 +135,28 @@ BLIND_GUIDES = {
         why the beam belongs on this page. The man in that picture is not looking at nothing. He is looking hard,
         at somebody else. The Bible had said it long before: "man sees the outward appearance, but the LORD sees
         the heart" (1 Samuel 16:7).""",
-        """It is worth noticing what Jesus does not accuse them of in these three scenes. He does not say they lacked
-        learning. Studying the Law was their life's work. He does not say that washing or tithing was wrong. Their blindness was
-        that the outside had become the whole thing.""",
-        """One small thing about the word. Strong's dictionary says the Greek word for blind in these verses comes
-        from a word for smoke, and that a close relative of it means puffed up with pride. In that language,
-        being blind and being full of yourself were neighbors.""",
-        """Now the pit. Jesus does not say that the blind guide falls into it. He says, "both will fall into a
-        pit." His warning is for the people walking behind. In Luke He gives the reason in the very next
+        """Notice that Jesus does not tell them to stop tithing. The small things were not wrong in themselves. Their
+        blindness was that the outside had become the whole thing.""",
+        """One small thing about the word. Strong's dictionary says the Greek word for blind in these verses comes from a word that means to wrap in
+        smoke, and that this same word was used for being puffed up with pride.""",
+        """Now the pit. Jesus does not say that only the guide falls into it. He says, "both will fall into a
+        pit." So the warning is for the people walking behind as well. In Luke He gives the reason in the very next
         sentence: "everyone who is fully trained will be like his teacher." A student does not end up somewhere
         better than the teacher went. He ends up in the same place. So this study ends with two questions. Who
         am I following? And who is following me?"""),
     "assumes": _t("""The saying takes it for granted that one blind man could not safely lead another along a road
-                  with an open pit in it. On the roads of that day, with no long cane and no guide dog, most
-                  people would have agreed. But notice what the saying leaves alone. It does not say that a blind
+                  with an open pit in it. On the roads of that day, with no long cane and no guide dog, that seems a fair thing to say. But notice what the saying leaves alone. It does not say that a blind
                   person cannot learn a road, or teach, or lead in anything. The Bible shows blind people being
                   led by the hand again and again and blames nobody for it: the man at Bethsaida (Mark 8:23), Saul
                   going into Damascus (Acts 9:8), Samson in Gaza (Judges 16:26). God says He will do it Himself:
                   "I will lead the blind by a way they did not know" (Isaiah 42:16). The fault Jesus finds is not
                   that these men cannot see. It is that they cannot see, will not admit it, and have taken the
                   front of the line."""),
-    "who": _t("""Count who is called blind on this page. The scribes and Pharisees, five times in one speech. And in
-              the picture of the beam, a follower of Jesus who has started correcting his brother. Every one of
-              them can see. Every one of them is a teacher or a leader, or wants to be. No blind person is called
-              a blind guide anywhere in the Bible. And notice who is not blamed: the people being led. In that
-              same chapter Jesus says He had longed to gather the people of Jerusalem "as a hen gathers her chicks
-              under her wings" (Matthew 23:37)."""),
+    "who": _t("""Count who is called blind on this page. The scribes and Pharisees, five times in one speech. The man with the beam is not called blind. Jesus calls him a hypocrite, the same word He uses for the
+        Pharisees, and tells him that once the beam is out, "you will see clearly". As far as we are told, there was
+        nothing wrong with the eyes of any of them. The scribes and Pharisees were teachers and leaders. No blind person is called
+              a blind guide anywhere in the Bible. And the people being led? They fall into the pit too. Yet in that same chapter Jesus says how often He had
+        longed to gather the people of Jerusalem "as a hen gathers her chicks under her wings", and then adds, "but you were unwilling!" (Matthew 23:37)."""),
     # Brian's words, from his notes of 22 December 2026. He approved this wording and may add to it.
     "brian": [_t("""I used to notice what people looked like. I can't now, and I couldn't care less. What I notice
                  is how someone treats me and how they talk to me. I am far less distracted by appearances than I
@@ -487,19 +478,21 @@ BLIND_GUIDES["place_and_time"] = [
     _pt("""Where was this? Matthew says the boat landed at Gennesaret. Smith's dictionary describes it as a "fertile
         crescent-shaped plain on the western shore of the lake", beginning "two or three miles south of
         Capernaum". Easton says the country was divided into three provinces, Judea, Samaria and Galilee, and
-        that Galilee "comprehended the whole northern section of the country". So the men with the complaint had
-        come from the capital in the south to a lakeside plain in the far north.""",
-        f"{SMITH}, entry \"Gennesaret\"; {EASTON}, entry \"Galilee\".", SM, EA),
-    _pt("""The complaint about unwashed hands comes straight after Jesus fed five thousand people. Edersheim sets
-        the two side by side: "So this was all which these Pharisees and Scribes could see in the miracle of
+        that Galilee "comprehended the whole northern section of the country". The Gospels do not name the spot where the complaint was made. Edersheim's suggestion is that the Pharisees
+        met Jesus on the road from the plain to Capernaum, and that He finished explaining in the house there.
+        Wherever it was, the men with the complaint had come from the capital in the south to the lakeside in the
+        far north.""",
+        f"{SMITH}, entry \"Gennesaret\"; {EASTON}, entry \"Galilee\"; {EDER}, Book III, chapter XXXI.", SM, EA, ED),
+    _pt("""In Matthew and Mark the complaint about unwashed hands follows soon after Jesus fed five thousand people.
+        Mark says the Pharisees had seen some of the disciples eating with unwashed hands. Edersheim thought they
+        also had the great meal in mind: "So this was all which these Pharisees and Scribes could see in the miracle of
         Christ's feeding the Multitude - that it had not been done according to Law!" The washing was a rite.
         Water was poured over both hands, and the hands were held up so that it ran down to the wrist. The rabbis
         themselves admitted it was "not a Law of Moses, but a tradition of the elders". And Edersheim says that
         in the days of Jesus the rule was \"quite new\".""", f"{EDER}, Book III, chapter XXXI.", ED),
     _pt("""How far did people trust these men? Josephus, the Jewish historian of that century, says "the Pharisees
         have the multitude on their side". Edersheim, drawing on the rabbis' own writings, says: "Each Scribe
-        outweighed all the common people, who must accordingly pay him every honour." That is the weight behind
-        the disciples' worried question.""",
+        outweighed all the common people, who must accordingly pay him every honour." That is the weight behind the disciples' question.""",
         f"Josephus, The Antiquities of the Jews (Whiston's translation, 1737), Book XIII, chapter 10; {EDER}, "
         "Book I, chapter VIII.", JA, ED),
     _pt("""Mark's account gives the word the Pharisees used for the gift: Corban. The old books differ on the
@@ -510,9 +503,7 @@ BLIND_GUIDES["place_and_time"] = [
     _pt("""Jesus did not invent the small things He named. Easton's dictionary says that mint was a garden herb,
         and that tithing it kept the Law of Moses. Of the gnat it says: "The custom of filtering wine for this
         purpose was common among the Jews." And Edersheim tells us what made a man a Pharisee in the first place.
-        The members were "bound by these two vows", he says: one about tithing and one about staying clean. Those
-        are the two things Jesus takes up in Matthew 23, the tithe of mint and the washing of the cup. He was
-        calling them blind in the very things that made them Pharisees.""",
+        The members were "bound by these two vows", he says: one about tithing and one about staying clean. Both of them come up in Matthew 23: the tithe of mint, and the cleaning of the cup.""",
         f"{EASTON}, entries \"Mint\" and \"Gnat\"; {SKETCHES}, chapter 14.", EA, SK),
     _pt("""Matthew Henry answered this page's question in one sentence, at the place where Jesus calls them
         hypocrites: "The eye of man can perceive open profaneness, but it is only the eye of Christ that can
@@ -520,8 +511,7 @@ BLIND_GUIDES["place_and_time"] = [
         but (John ix. 39) Christ calls them blind." And he said what kind of blindness it was: "Self-ignorance is
         the most shameful and hurtful ignorance".""", f"{HENRY}, on Matthew 15 and Matthew 23.", H5),
     _pt("""Not every Pharisee was a blind guide, and the old books say so. Smith's dictionary says there were "many
-        individuals among them who were upright and pure", and it names "Nicodemus, Gamaliel, Joseph of Arimathea
-        and Paul". Matthew Henry saw that the cure was open to every one of them: "Though they were blind, if
+        individuals among them who were upright and pure", and among them it names Nicodemus, Gamaliel and Paul. Matthew Henry says they could have been cured if they had admitted it, and that they would not hear of it: "Though they were blind, if
         they had owned it, and come to Christ for eye-salve, they might have seen".""",
         f"{SMITH}, entry \"Pharisees\"; {HENRY}, on Matthew 15.", SM, H5),
 ]
