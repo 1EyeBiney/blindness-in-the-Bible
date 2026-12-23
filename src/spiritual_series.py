@@ -40,9 +40,26 @@ BLIND_GUIDES = {
         group who set out to keep that Law down to the smallest detail, and who had added many rules of their own
         to make sure of it. Ordinary people looked up to them. If you had asked who the most godly men in the
         country were, these are the men most people would have named.""",
-        """This page follows Jesus through three scenes. In the first He is teaching His own disciples. In the
-        second some Pharisees come to Him in Galilee with a complaint. In the third He is in the Temple in
-        Jerusalem, a few days before the cross, warning the crowd."""),
+        """This page follows Jesus through three scenes. In the first He is teaching His own disciples. The other
+        two can be placed in His story, and both of them sit beside earlier episodes of Not By Sight.""",
+        """The scene in Galilee comes about a year before the cross. John tells us the Passover was near when
+        Jesus fed the five thousand, and it was at the next Passover that He died. Matthew sets the complaint
+        about hand washing straight after that meal. Jesus and the disciples had crossed the lake in the night
+        and landed at Gennesaret, a small plain on the north-west shore, close to Capernaum, the town He had made
+        His home. Galilee is the north of the country. The men with the complaint had come up from Jerusalem, in
+        the south, three days or more on foot.""",
+        """What happened next is in episodes 5 and 3. Jesus left for the coast near Tyre and Sidon, came back
+        along the Sea of Galilee, and went up a mountain. Crowds brought Him the lame and the blind, and Matthew
+        says they saw "the blind seeing". Then He fed four thousand. That is episode 5, The Blind in the Crowd.
+        Soon after, at Bethsaida, He took a blind man by the hand and led him out of the village. That is episode
+        3. So around the time Jesus called men with good eyes blind guides, He was giving sight to people who had
+        none.""",
+        """The scene in the Temple comes a year later, in the last week. Jesus had come up the road from Jericho,
+        where a blind beggar named Bartimaeus called out to Him (episode 2). He rode into Jerusalem and cleared
+        the traders out of the Temple courts, and Matthew adds one line: "The blind and the lame came to Him at
+        the temple, and He healed them." That is the other half of episode 5. Soon after, in those same courts, He
+        spoke the words of Matthew 23. It is the last time Matthew shows Him speaking to the crowds. When He
+        finished He walked out of the Temple, and within days He was on the cross."""),
     "says": _ps(
         """Start with the one everybody knows. Jesus asks His disciples, "Why do you look at the speck in your
         brother's eye but fail to notice the beam in your own eye?" A speck is a bit of dust or a splinter. A beam
@@ -150,7 +167,10 @@ BLIND_GUIDES = {
               a blind guide anywhere in the Bible. And notice who is not blamed: the people being led. In that
               same chapter Jesus says He had longed to gather the people of Jerusalem "as a hen gathers her chicks
               under her wings" (Matthew 23:37)."""),
-    "brian": [],
+    # Brian's words, from his notes of 22 December 2026. He approved this wording and may add to it.
+    "brian": [_t("""I used to notice what people looked like. I can't now, and I couldn't care less. What I notice
+                 is how someone treats me and how they talk to me. I am far less distracted by appearances than I
+                 was. That is not a virtue. It is just what happens when the outside is taken away.""")],
     "place_and_time": [],
 }
 
@@ -465,6 +485,12 @@ def _pt(text: str, source: str, *files: str) -> dict:
 
 
 BLIND_GUIDES["place_and_time"] = [
+    _pt("""Where was this? Matthew says the boat landed at Gennesaret. Smith's dictionary describes it as a "fertile
+        crescent-shaped plain on the western shore of the lake", beginning "two or three miles south of
+        Capernaum". Easton says the country was divided into three provinces, Judea, Samaria and Galilee, and
+        that Galilee "comprehended the whole northern section of the country". So the men with the complaint had
+        come from the capital in the south to a lakeside plain in the far north.""",
+        f"{SMITH}, entry \"Gennesaret\"; {EASTON}, entry \"Galilee\".", SM, EA),
     _pt("""The complaint about unwashed hands comes straight after Jesus fed five thousand people. Edersheim sets
         the two side by side: "So this was all which these Pharisees and Scribes could see in the miracle of
         Christ's feeding the Multitude - that it had not been done according to Law!" The washing was a rite.
@@ -763,7 +789,14 @@ EYES_OPENED["place_and_time"] = [
 ]
 
 # ---- where else on the site each page's verses are read
-BLIND_GUIDES["see_also"] = [('picture/blind-guides.html', 'The verses on blind guides, read one group at a time'), ('spiritual/a-great-light.html', 'A great light: the first study in this series')]
+BLIND_GUIDES["see_also"] = [
+    ("picture/blind-guides.html", "The verses on blind guides, read one group at a time"),
+    ("stories/crowds-by-the-sea.html", "The crowds on the mountain: the blind given sight in the same chapter (episode 5)"),
+    ("stories/bethsaida.html", "The blind man at Bethsaida (episode 3)"),
+    ("stories/bartimaeus.html", "Bartimaeus at Jericho, on the road up to the last week (episode 2)"),
+    ("stories/the-temple.html", "The blind and the lame in the temple, days before Matthew 23 (episode 5)"),
+    ("spiritual/a-great-light.html", "A great light: the first study in this series"),
+]
 ARE_WE_BLIND_TOO["see_also"] = [('stories/man-born-blind.html', 'The man born blind: the whole of John 9'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
 THE_VEIL["see_also"] = [('stories/saul-on-the-damascus-road.html', 'Saul on the road to Damascus'), ('stories/elymas.html', 'Elymas the sorcerer'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
 SALVE_FOR_YOUR_EYES["see_also"] = [('picture/gods-people-called-blind.html', "The verses where God's own people are called blind, read one group at a time")]

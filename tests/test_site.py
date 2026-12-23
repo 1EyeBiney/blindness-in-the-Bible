@@ -691,7 +691,7 @@ def test_spiritual_series_drafts_are_marked_and_every_quotation_is_real(tmp_path
         h = (tmp_path / "spiritual" / f"{p['slug']}.html").read_text(encoding="utf-8")
         if p.get("draft"):
             assert "<b>Under construction.</b>" in h and '<meta name="robots" content="noindex">' in h, p["slug"]
-            assert not p.get("brian") and "Open for Brian" in h, p["slug"]
+            assert p.get("brian") or "Open for Brian" in h, p["slug"]     # his words go on only when he has approved them
         for href, _ in p["see_also"]:
             assert (tmp_path / href).is_file() and f'href="../{href}"' in h, href
         parts = {k: p[k] if isinstance(p[k], str) else " ".join(p[k])

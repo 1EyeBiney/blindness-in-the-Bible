@@ -437,6 +437,17 @@ SPIRITUAL_PICTURES = {
                 "walk away up the street together. In the foreground a worn mat lies empty in a patch of sunlight.",
          "caption": "They are blind guides. If a blind man leads a blind man, both will fall into a pit. From "
                     "Matthew 15:14." + IMAGINED},
+        {"slot": "map", "source": "maps/ep18.png", "name": "map-ep18",
+         "alt": "The series map, with Capernaum marked in gold on the Sea of Galilee in the north, and a line "
+                "running south from it to Jerusalem.",
+         "caption": "The map, in words. Galilee is the north of the country and Jerusalem is in the south. Stand at "
+                    "Capernaum, on the north-west shore of the Sea of Galilee, and face north, with north at twelve "
+                    "o'clock. The plain of Gennesaret, where the complaint about unwashed hands was made, begins "
+                    "two or three miles down the shore. Jerusalem is behind you at six o'clock, about eighty miles "
+                    "off in a straight line, three days or more on foot. Bethsaida is at two o'clock, about two "
+                    "hours away. The mountain where Jesus healed the blind and fed the four thousand is at five "
+                    "o'clock, across the water. Tyre and Sidon, where He went next, are at eleven and twelve "
+                    "o'clock, on the coast."},
     ],
     "spiritual/are-we-blind-too": [
         {"slot": "banner", "source": "ep01_man_born_blind/11_pharisees.png", "name": "spiritual-are-we-blind-too-banner",

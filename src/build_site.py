@@ -678,8 +678,7 @@ def word_html(page: dict, bible: dict, root: str) -> str:
     return "\n".join(parts)
 
 
-DRAFT_NOTE = ("This page is a first draft. It has been put up so that Brian can read it, and it will change. "
-              "His own thoughts are still to be added.")
+DRAFT_NOTE = "This page is a first draft. It has been put up so that Brian can read it, and it will change."
 
 
 def context_page(page: dict, bible: dict, root: str, back: tuple[str, str]) -> str:
@@ -691,7 +690,8 @@ def context_page(page: dict, bible: dict, root: str, back: tuple[str, str]) -> s
         parts.append(f'<p class="lede">{e(page["question"])}</p>')
     parts.append(f'<p class="lede">{e("; ".join(passage_label(p) for p in page["passages"]))}.</p>')
     if page.get("draft"):            # up for Brian to read before it is finished (22 December 2026)
-        parts.append(f'<p class="slot" role="note"><b>Under construction.</b> {e(DRAFT_NOTE)}</p>')
+        more = "" if page.get("brian") else " His own thoughts are still to be added."
+        parts.append(f'<p class="slot" role="note"><b>Under construction.</b> {e(DRAFT_NOTE + more)}</p>')
     parts.append(listen_html(page.get("listen"), root, law=True))
 
     def ps(x) -> str:                # a part of the page is one paragraph, or a list of short ones

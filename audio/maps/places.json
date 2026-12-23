@@ -617,6 +617,25 @@
         "- The east, where the Magi came from: 3 o'clock, across the Jordan and the desert"
       ],
       "description": "Episode 17, A great light. Bethlehem is in gold, the city of David, on a ridge in the hill country of Judah. Stand at Bethlehem and face north; north is twelve o'clock. Jerusalem is straight ahead at twelve, about five miles off, less than two hours on foot. A line runs on from Jerusalem to Nazareth, also at twelve o'clock but far beyond, the road Mary and Joseph came down; Edersheim reckons it at three days at the very least. The line ends at Capernaum on the shore of the Sea of Galilee, a little to the right of twelve and farther still. That is the old country of Zebulun and Naphtali, the land Isaiah named, where Jesus made His home thirty years later. At three o'clock, across the Jordan and the desert and off the edge of this map, is the east, where the Magi came from."
+    },
+    "ep18": {
+      "title": "Blind guides",
+      "focus": "capernaum",
+      "visited": [],
+      "route": [
+        "jerusalem"
+      ],
+      "labels": {"jerusalem": [-26, -38, "rm"], "nazareth": [-30, 4, "rm"]},
+      "panel": [
+        "In gold: Capernaum, on the Sea of Galilee, and the road up from Jerusalem.",
+        "The complaint about unwashed hands was made at Gennesaret, a small plain two or three miles down the shore.",
+        "Facing north from Capernaum, north at twelve o'clock:",
+        "- Jerusalem: 6 o'clock, about 80 miles, three days and more on foot",
+        "- Bethsaida: 2 o'clock, about two hours",
+        "- The mountain by the lake: 5 o'clock, across the water",
+        "- Tyre and Sidon: 11 and 12 o'clock, on the coast, beyond the hills"
+      ],
+      "description": "Episode 18, Blind guides. Capernaum is in gold, on the north-west shore of the Sea of Galilee, in the north of the country. Jesus had made it His home. The plain of Gennesaret, where the Pharisees and scribes found Him, begins two or three miles down the shore to the south-west. Stand at Capernaum and face north; north is twelve o'clock. Jerusalem is behind you at six o'clock, about eighty miles off in a straight line and three days or more on foot. A line on the map runs from Jerusalem up to Capernaum: that is the road the men with the complaint had walked. Bethsaida is at two o'clock, about two hours away round the top of the lake. The mountain where Jesus healed the blind and fed the four thousand is at five o'clock, across the water on the far shore, by Edersheim's placing. Tyre and Sidon, where Jesus went next, are at eleven and twelve o'clock on the coast of the Great Sea, a day and a half to two days away and off toward the edge of this map. Nazareth, where He grew up, is at eight o'clock, about a day's walk."
     }
   }
 }
