@@ -190,68 +190,185 @@ BLIND_GUIDES = {
 
 ARE_WE_BLIND_TOO = {
     "slug": "are-we-blind-too", "section": "spiritual", "title": "Are we blind too?", "draft": True,
-    "question": _t("""Some Pharisees asked Jesus, "Are we blind too?" Can a person with good eyes refuse to see?
-                   And what does the Bible mean when it says that God closed their eyes?"""),
-    "passages": [("John", 9, 35, 41), ("Isaiah", 6, 8, 10), ("Matthew", 13, 10, 17), ("John", 12, 37, 43)],
-    "around": _t("""The question is asked at the very end of the longest story about a blind man in the Bible. Jesus
-                 had given sight to a man blind from birth, and He had done it on a Sabbath. The Pharisees questioned
-                 the man twice and his parents once. When he would not say what they wanted, they threw him out.
-                 Jesus heard of it and went and found him. The man had never seen the One who healed him. Now he
-                 saw Him, believed, and worshiped. Some Pharisees were standing near enough to hear what Jesus said
-                 next. Behind His words is a much older scene. "In the year that King Uzziah died", more than seven
-                 hundred years earlier, Isaiah saw the Lord seated on a throne in the Temple, heard Him ask who
-                 would go, and said, "Here am I. Send me!" The message he was given is one of the hardest in the
-                 Bible, and the New Testament comes back to it again and again."""),
-    "says": _t("""Jesus says, "For judgment I have come into this world, so that the blind may see and those who see
-               may become blind." The first half had just happened in front of them. The Pharisees hear the second
-               half and ask, "Are we blind too?" His answer turns the word over: "If you were blind," He
-               says, "you would not be guilty of sin. But since you claim you can see, your guilt remains." Now Isaiah. He is sent to
-               say to the people, "Be ever hearing, but never understanding; be ever seeing, but never perceiving."
-               And then he is given an order: make their hearts calloused, deafen their ears "and close their
-               eyes", or they might see and hear and understand, "and turn and be healed". Isaiah does not
-               argue. He asks, "How long, O Lord?" (Isaiah 6:11). Jesus quotes these words when the disciples ask
-               why He teaches the crowds in parables: "Though seeing, they do not see". Then He turns to the
-               twelve: "But blessed are your eyes because they see". John quotes the same words at the end of
-               Jesus's public work. He had done so many signs in front of them, and still they did not believe,
-               and John writes, "For this reason they were unable to believe." He gives Isaiah's line as "He has
-               blinded their eyes and hardened their hearts". The next thing John says is easy to miss:
-               "Nevertheless, many of the leaders believed in Him." They kept quiet about it, "for fear that they
-               would be put out of the synagogue", which is the very thing that had been done to the man born
-               blind. Mark and Luke quote Isaiah's words too (Mark 4:12; Luke 8:10), and Paul quotes them in the
-               last chapter of Acts, to the leaders of the Jews in Rome (Acts 28:25-27). All four Gospels and
-               Acts: few verses of the Old Testament are quoted in so many places."""),
-    "notice": _t("""Set three wordings of the one verse side by side. In Isaiah the prophet is told to do it: close
-                 their eyes. In Matthew, where Jesus quotes it, the people have done it to themselves: "they have
-                 closed their eyes". In John, God has done it: "He has blinded their eyes". It is the same verse
-                 each time, and the hand that shuts the eyes is the preacher's, then the people's own, then God's.
-                 The Bible does not choose one and drop the others, and this page will not either. The Greek words
-                 are worth a moment. John's word for blinded is typhloo, to make blind. His word for hardened is
-                 poroo, said po-RO-o, which Strong's defines as to petrify, to turn to stone. Matthew's word for the
-                 calloused heart is pachyno, to thicken or fatten, and the Hebrew word in Isaiah means fat. The
-                 picture is of a heart with a layer grown over it. And Matthew's word for closing the eyes is
-                 kammyo, to shut down. It is what a person does with his own eyelids. Now look at the order of
-                 things in John 9. Nobody in that chapter loses any sight he had. The Pharisees had every piece of
-                 evidence a person could ask for: a man they had known for years as a beggar, his parents, his own
-                 account given twice. The more they were shown, the angrier they became. The man himself kept to
-                 what he knew: "I was blind, but now I see!" What separates him from them at the end is not what
-                 each could see. It is what each was willing to say about himself. He said he had been blind. They claimed they could see. That is where Jesus puts the guilt."""),
-    "assumes": _t("""John 9:41 is one of the plainest things the Bible says about blindness and blame, and it is
-                  easy to read straight past it. If they were blind, He says, they "would not be guilty of sin". Jesus takes
-                  real blindness as the very picture of a thing nobody can be blamed for. The chapter began with
-                  the disciples asking whose sin it was that the man was born blind, and Jesus saying "Neither this
-                  man nor his parents sinned" (John 9:3). It ends with Him saying the same thing another way. A
-                  person who cannot see is not at fault for what he cannot see. The picture assumes one thing more,
-                  that a blind person knows he is blind. The man in this story never pretended otherwise. That is
-                  the one thing the Pharisees would not say."""),
-    "who": _t("""Count who is called blind on this page. Some of the Pharisees, by Jesus: "those who see" who
-              become blind. The people of Judah in Isaiah's day. The crowds beside the Sea of Galilee who listened
-              to the parables. The people of Jerusalem who watched the signs. All of them could see, and that is
-              the whole point of the charge: "Though seeing, they do not see". The one person in these passages who
-              really had been blind is never called blind in this second sense. By the end of his story he sees
-              twice over. And notice the group John adds at the last moment, the leaders who believed and said
-              nothing. They are not called blind. They saw perfectly well, and kept quiet about it, "for they
-              loved praise from men more than praise from God"."""),
-    "brian": [],
+    # Reworked on 24 December 2026 on Brian's direction: lean into the calloused heart, the sower, the disciples'
+    # own hard hearts and how they kept asking, God sending "again and again", and the door left open. Plain words.
+    "question": _t("""Some Pharisees asked Jesus, "Are we blind too?" The Bible speaks of a calloused heart. What is
+                   that, how does a person come by one, and is there a way back?"""),
+    "passages": [("John", 9, 35, 41), ("Isaiah", 6, 8, 13), ("Matthew", 13, 1, 23), ("Mark", 8, 14, 21),
+                 ("John", 12, 35, 43)],
+    "around": _ps(
+        """The question on this page is asked at the end of John chapter 9. That chapter was our first episode, The
+        Man Born Blind. Jesus gave sight to a man who had been blind from birth, and He did it on a Sabbath. He was brought before the Pharisees, and later called in a second time. His parents were questioned in between. At the end, John says, "they threw him out". Jesus heard
+        of it and went and found him. Some Pharisees were near enough to hear what He said next.""",
+        """John tells this after the Feast of Tabernacles (John 7) and before the Feast of Dedication, where he
+        notes that it was winter (John 10:22). The cross came at the next Passover.""",
+        """To follow His answer, this page goes to four other scenes. One idea runs through all of them: a heart
+        that has grown hard.""",
+        """The oldest scene is in Isaiah chapter 6. "In the year that King Uzziah died", more than seven hundred
+        years before Jesus, Isaiah saw the Lord seated on a throne. He heard Him ask who would go, and he said,
+        "Here am I. Send me!" The message he was given is about a calloused heart. The New Testament quotes it
+        in all four Gospels and in Acts.""",
+        """The second scene is beside the Sea of Galilee, in the north of the country. In Matthew it follows a
+        clash. A man who was blind and could not speak was brought to Jesus, and He healed him. That man is in
+        episode 4. The crowds asked, "Could this be the Son of David?" The Pharisees said His power came from the
+        prince of demons. Matthew goes on with His reply, a demand for a sign, and a visit from His mother and brothers, and then writes, "That same day Jesus
+        went out of the house and sat by the sea." So many people came that He got into a boat and taught from
+        it, with the crowd standing on the shore. Matthew says, "He told them many things in parables". A
+        parable is a short story from everyday life with a meaning under it.""",
+        """The third scene is in a boat on that same lake, later on. By then Jesus had fed the five thousand, and after that the four thousand. The feeding of the four thousand is in episode 5, The Blind in the Crowd.
+        The disciples had been there both times. Now they were crossing the lake with one loaf of bread in the
+        boat. When they landed at Bethsaida, some people brought a blind man to Jesus. That is episode 3.""",
+        """The last scene is in Jerusalem, in the final week. Jesus had ridden into the city with the crowd
+        shouting "Hosanna!" John chapter 12 gives what He said to the crowd there. Then John stops to sum up how
+        the people had answered all that He had done in front of them."""),
+    "says": _ps(
+        """Start with the question. Jesus says, "For judgment I have come into this world, so that the blind may
+        see and those who see may become blind." The first half had just happened. Some Pharisees hear the second
+        half and ask, "Are we blind too?" He answers, "If you were blind," and then, "you would not be guilty of
+        sin. But since you claim you can see, your guilt remains.\"""",
+        """Now Isaiah. He is sent to tell the people, "Be ever hearing, but never understanding; be ever seeing,
+        but never perceiving." Then comes the order: "Make the hearts of this people calloused; deafen their ears
+        and close their eyes." Otherwise, the Lord says, they might see and hear and understand, "and turn and be
+        healed". Isaiah does not argue. He asks, "How long, O Lord?" The answer is hard: until the cities lie
+        ruined and the land is left empty. But the chapter's last line is about what will be left. A tree that is
+        cut down leaves a stump, and "so the holy seed will be a stump in the land".""",
+        """Beside the lake, Jesus tells a story about a farmer sowing seed. The seed lands in four places. "Some
+        seed fell along the path, and the birds came and devoured it." Some fell on rocky ground. It came up
+        quickly and then withered in the sun "because they had no root". Some fell among thorns, and the thorns
+        choked it. And some "fell on good soil and produced a crop". He ends with one line: "He who has ears, let
+        him hear.\"""",
+        """The disciples come to Him and ask, "Why do You speak to the people in parables?" His answer is not an
+        easy one. He tells them the knowledge "has been given to you, but not to them". Then He says, "This is why
+        I speak to them in parables", and the reason He gives is in words from Isaiah: "Though seeing, they do not
+        see; though hearing, they do not hear or understand." He quotes the prophet directly: "For this people's
+        heart has grown callous; they hardly hear with their ears, and they have closed their eyes." Then He says to them: "But blessed are your eyes because they see".""",
+        """Then He explains the story to them. The seed is the message. The path is the person who "hears the
+        message of the kingdom but does not understand it". Then, He says, "the evil one comes and snatches away
+        what was sown in his heart". The rocky ground is the person who takes the word with joy and lasts only a
+        short time. The thorns are the worries of this life and the pull of wealth. The good soil is "the one who
+        hears the word and understands it".""",
+        """Mark adds two things about that day. Jesus spoke to the crowd in parables "to the extent that they could
+        understand". And "privately He explained everything to His own disciples". How did that begin? Mark
+        says that as soon as Jesus was alone with them, "they asked Him about the parable".""",
+        """Now the boat. The disciples have forgotten to bring bread. Jesus warns them about "the leaven of the
+        Pharisees and of Herod". Leaven is yeast. They start talking about having no bread. He asks them, "Do you
+        still not see or understand? Do you have such hard hearts?" And then, "Having eyes, do you not see? And
+        having ears, do you not hear?" He asks how many baskets were left over after the five thousand. "Twelve,"
+        they say. And after the four thousand? "Seven." Then: "Do you still not understand?" Mark had already said it outright once before, on the night Jesus walked on the water: "their hearts had been hardened".""",
+        """Last, Jerusalem. Jesus tells the crowd, "Walk while you have the Light, so that darkness will not
+        overtake you." And again, "While you have the Light, believe in the Light". Then John writes, "He went
+        away and was hidden from them." John sums up: "Although Jesus had performed so many signs in their
+        presence, they still did not believe in Him." He says, "For this reason they were unable to believe." And
+        he gives Isaiah's words this way: "He has blinded their eyes and hardened their hearts". Then John adds
+        one more thing: "Nevertheless, many of the leaders believed in Him." They kept quiet about it, "for fear
+        that they would be put out of the synagogue". John 9 says that same threat was already in force when
+        the man born blind was questioned."""),
+    "plain": {
+        "title": "A calloused heart, one step at a time",
+        "items": [
+            ("What a callus is", _t(
+                """A callus is a patch of skin that has grown thick and hard. It comes where something rubs the
+                same spot over and over, the way a shovel handle rubs the palm of a hand. It builds up slowly, and the spot feels less and less. The Bible's words for the
+                heart in these verses are just as plain. Strong's dictionary gives the Hebrew word in Isaiah as to make oily or gross, and the Greek word in Matthew as to thicken. The Greek word in Mark and in
+                John, the one translated hardened, it gives as to petrify. It says the word seems to come from the name of a kind of stone.""")),
+            ("How it grows: John 9", _t(
+                """Watch it happen in one chapter. First the Pharisees hear the man himself. At that point John
+                says, "there was division among them". Some of them were asking how a sinner could do such
+                signs. Then the parents are sent for, and they say that this is their son and that he was born
+                blind. Then the man is called "a second time". By the end he is told, "You were born in utter
+                sin, and you are instructing us?" Nobody in that chapter loses any eyesight he had. They had the man in front of them twice, and his parents once. With each round, the answer the man got was harder.""")),
+            ("Who does the hardening?", _t(
+                """The same verse of Isaiah is worded three ways in the Bible. In Isaiah the prophet is told to
+                do it: "close their eyes". In Matthew, where Jesus quotes it, the people have done it: "they have
+                closed their eyes". In John it reads, "He has blinded their eyes", and the old books quoted on this page take that to mean God. The Bible keeps all
+                three, and so does this page. The story of Pharaoh in Egypt is told in more than one way too. Before Moses goes back to Egypt, God says, "I will harden his heart" (Exodus 4:21). Twice in Exodus 8 we read that Pharaoh "hardened his heart". In the next chapter we read, "the LORD hardened Pharaoh's heart". And later in that chapter Pharaoh "sinned again and hardened his heart".""")),
+            ("Again and again", _t(
+                """The Bible has its own phrase for how God deals with a people who will not listen. "Again and
+                again the LORD, the God of their fathers, sent word to His people through His messengers because
+                He had compassion on them". Through Isaiah He says, "All day long I have held out My hands to an
+                obstinate people". John's summing up starts in the same place: "so many signs". And in the Temple,
+                in the speech we read last time, Jesus says to Jerusalem, "how often I have longed to gather your
+                children together" (Matthew 23:37). The Bible does not hide how that long patience ended in the
+                days of the kings. They mocked the messengers until His anger "was stirred up beyond
+                remedy".""")),
+            ("The withdrawing", _t(
+                """What does it mean that God blinded their eyes? One way to read it is to look at what John has
+                just described. Jesus says, "Walk while you have the Light". Then, John says, "He went away and
+                was hidden from them." In that scene nobody is struck blind. The Light goes away. Luke tells of a moment earlier that week. As Jesus rode toward Jerusalem and saw the city, "He wept over it" and
+                said, "If only you had known on this day what would bring you peace! But now it is hidden from
+                your eyes.\"""")),
+            ("Is there a way back?", _t(
+                """Each of these hard passages has something after the hard part. Isaiah's chapter ends with a stump and a holy
+                seed. John's summing up has the word "Nevertheless" in it: "Nevertheless, many of the leaders
+                believed in Him." Later, in that same city, Acts says "a great number of priests became obedient
+                to the faith". Mark calls the disciples' hearts hardened, and yet Jesus later sent the eleven out to make disciples of all nations. Through Ezekiel God makes a promise to His people in exile: "I will
+                remove your heart of stone and give you a heart of flesh." And the letter to the Hebrews gives a warning with a time in it. "Today, if you hear His voice, do not harden your hearts". The time it names is today.""")),
+        ],
+    },
+    "notice": _ps(
+        """Listen for two little phrases in John 9. The men questioning the man born blind tell him, "We know that
+        this man is a sinner." He answers, "Whether He is a sinner I do not know. There is one thing I do know: I
+        was blind, but now I see!" Later, when Jesus finds him, the man asks a question: "Who is He, Sir?" And
+        then, "Tell me so that I may believe in Him." He does not know, he says so, and he asks to be told. And he is told.""",
+        """Now put the disciples beside the Pharisees. Mark uses the same Greek word, hardened, for the hearts of the disciples that John uses in "hardened their hearts". And Jesus asks the disciples about eyes that do not see and ears that do not hear. That is the language of the prophets (Jeremiah 5:21), and close to Isaiah's message. So a hard heart is not
+        something only His enemies had.""",
+        """What is different about the disciples? In these passages, they keep coming back and asking. After the
+        sower, "they asked Him about the parable". After another story they say, "Explain to us the parable of
+        the weeds in the field." After the hand washing in our last episode, Peter says, "Explain this parable to
+        us." More than once Jesus asks them, "Do you still not understand?" But they asked, and He explained.""",
+        """That changes how the parables look. Everyone on the shore heard the same story. Mark says Jesus spoke
+        to them "to the extent that they could understand". The explanation was given in private, and Mark tells
+        us who was there: Jesus was alone "with the Twelve and those around Him", and they asked. A parable does not force its meaning on anyone. It can be asked about. Jesus's own words about this are hard, and in Mark they are harder than in Matthew (Mark 4:11-12). This page does not explain that away.""",
+        """Think about the path in the story. It is fair to picture ground that feet have packed hard, with the seed lying on top where the birds can take it. It is the same seed that grows in the good soil. Jesus does not use the word calloused for the
+        path. But in the same conversation He quotes Isaiah's line about a heart grown callous, and He says the
+        path is the hearer who does not understand.""",
+        """Why is a person like this so hard to help? Early in His work, some Pharisees complained about the
+        company Jesus kept, and He answered, "It is not the healthy who need a doctor, but the sick." A man who
+        is sure he is well does not send for the doctor. Read John 9:41 again with that in mind. The guilt is
+        tied to the claim: "since you claim you can see". The man born blind made no such claim.""",
+        """So the page comes round to something simple. In these passages the people who say they do not know,
+        and ask, are the ones who are told. Jesus put it as a promise: "Ask, and it will be given to you; seek,
+        and you will find; knock, and the door will be opened to you.\""""),
+    "assumes": _t("""John 9:41 has something to say about blindness and blame. If they were
+                  blind, Jesus says, they "would not be guilty of sin". As this page reads it, He takes real blindness as the picture of a thing nobody can be blamed for. The chapter began the same way. The disciples asked whose sin
+                  it was that the man was born blind, and Jesus said, "Neither this man nor his parents sinned,
+                  but this happened so that the works of God would be displayed in him." The picture takes one
+                  more thing for granted: that a blind person knows he is blind. The man in this story did not
+                  pretend otherwise."""),
+    "who": _t("""Count who is called blind on this page, or asked whether they are. Some of the Pharisees in
+              Jerusalem: "those who see", who "become blind". The people of Judah in Isaiah's day. The crowds
+              beside the lake. The crowds in Jerusalem who had watched the signs. And, in the boat, the disciples: "Having eyes, do you not see?" The charge is made against people who can see: "Though
+              seeing, they do not see". The one person in these passages who had been blind is not called blind
+              in this second sense. And notice the group John adds near the end, the leaders who believed and
+              said nothing. John does not call them blind. He says "they loved praise from men more than praise
+              from God"."""),
+    # Brian's words, drafted with him on screen on 24 December 2026 from what he told me that day. He asked for
+    # them to go on the page for his review ("yes, make those changes and push to the site so I can review
+    # there"). In the episode they are split in two: the first three paragraphs near the opening, the rest at
+    # the close, where the Narrator reads the hymn verse before his last two paragraphs.
+    "brian": [
+        _t(""""Are we blind too?" I have asked that about myself. And the honest answer is yes, I was. It was back
+           when my eyes worked fine."""),
+        _t("""When I could see, there were times in my life that were full of darkness. That was my own doing. I
+           knew what was right and I chose not to do it."""),
+        _t("""It did not feel like a calloused heart. But I was not still. I was not quiet. And I heard His words to
+           me far less often than I do now."""),
+        _t("""I was not in that dark place when I lost my sight. That life was about ten years behind me. But
+           something changed when I went blind. I became more willing to listen. I was less calloused."""),
+        _t("""I do not believe my blindness was a punishment. I believe God uses it. It was not the only way He
+           reached me, but it has brought me closer to Him. I am not saying God does this to people. I am saying
+           what He did with mine."""),
+        _t("""I ask for help now. I ask where things are. I say "I don't know" more than I used to. I think that
+           is where it starts."""),
+        _t("""I see the same thing all the time in people who are losing their vision. The ones who are willing to
+           listen, learn and ask questions do a lot better than the ones in denial about it."""),
+        _t("""The disciples had hard hearts too. Mark says so. But they kept coming back and asking. The ones who
+           asked got answers."""),
+        _t("""There is a line in Amazing Grace that everyone knows: "Was blind, but now I see." The man in John 9
+           said almost the same words. I change two words when I sing it. I sing, "Am blind, and now I
+           see.\""""),
+        _t("""Both are true of me. I am blind. And I see more than I did when my eyes worked."""),
+    ],
     "place_and_time": [],
 }
 
@@ -540,13 +657,12 @@ BLIND_GUIDES["place_and_time"] = [
 ]
 
 ARE_WE_BLIND_TOO["place_and_time"] = [
-    _pt("""Uzziah had been king of Judah for fifty-two years. Delitzsch, writing in the 1800s, puts his death in
-        758 B.C. Uzziah himself ended badly. Matthew Henry: "King Uzziah died under a cloud, for he was shut up as
-        a leper till the day of his death." It was in that year that Isaiah saw the Lord. John's Gospel says
-        whose glory it was, and Delitzsch remarks on it: "John, in his Gospel, is bold enough to say that it was
-        Jesus whose glory Isaiah saw". Henry counted how often the New Testament comes back to the words Isaiah
-        was given: "These verses are quoted in part, or referred to, six times, in the New Testament". He does
-        not list the six. Five are plain: Matthew 13, Mark 4, Luke 8, John 12 and Acts 28.""",
+    _pt("""Isaiah dates his vision by the death of a king. Delitzsch, writing in the 1800s, says "Uzziah reigned
+        fifty-two years" and puts his death in 758 B.C. John's Gospel says whose glory Isaiah saw that day, and
+        Delitzsch remarks on it: "John, in his Gospel, is bold enough to say that it was Jesus whose glory Isaiah
+        saw". Matthew Henry counted how often the New Testament comes back to the words Isaiah was given: "These
+        verses are quoted in part, or referred to, six times, in the New Testament". He does not list the six.
+        Five are plain: Matthew 13, Mark 4, Luke 8, John 12 and Acts 28.""",
         f"{DELITZSCH}, volume 1, on Isaiah 6:1; {HENRY}, on Isaiah 6.", D1, H4),
     _pt("""Delitzsch translates the order given to Isaiah very plainly: "Make ye the heart of this people greasy,
         and their ears heavy, and their eyes sticky". The last verb, he says, means "to smear thickly, or paste
@@ -555,48 +671,55 @@ ARE_WE_BLIND_TOO["place_and_time"] = [
         touched Isaiah's own lips with a burning coal and taken his guilt away. Now, Delitzsch writes, he was sent
         "that he as prophet might not absolve, but harden his people by his word".""",
         f"{DELITZSCH}, volume 1, on Isaiah 6:9-10.", D1),
-    _pt(""""For this reason they were unable to believe." Augustine preached on that sentence about four hundred
-        years after John wrote it, and he did not pretend it was easy. His first answer was short: "But if I am
+    _pt("""Why did Jesus turn to teaching the crowds in parables that day? Edersheim says of that day beside the lake: "It appears,
+        therefore, to have been the first time that this mode of popular teaching was adopted by him." Before
+        that, he says, "All his former teaching had been plain". What had changed was the people listening: "The
+        hearers had now ranged themselves into two parties." He could not accept that Jesus told stories in order
+        to hide what might have saved people: "it seems impossible to believe, that Jesus had adopted a special
+        mode of teaching for the purpose of concealing the truth". He grants that hardening was the effect. The cause, he says, was already in the hearers, and so "their own hardening merged into the judgment of hardening". Edersheim does not rest this on the clash in Matthew 12. He holds that the lake parables came before the enmity of the Pharisees was "fully developed".""",
+        f"{EDER}, Book III, chapter XXIII.", ED),
+    _pt("""Matthew Henry has a sentence for it: "A parable is a shell that keeps good fruit for the
+        diligent, but keeps it from the slothful." Smith's dictionary says the same at more length. Of parables
+        it says, "They withdraw the light from those who love darkness." But also: "They leave something even with
+        the careless which may be interpreted and understood afterward." And of those who want the truth it says,
+        "These ask the meaning of the parable, and will not rest until the teacher has explained it." On the path
+        in the story of the sower, Henry notes that farmers had footpaths through their fields, "and the seed
+        that fell on them never entered".""",
+        f"{HENRY}, on Matthew 13; {SMITH}, entry \"Parable\".", H5, SM),
+    _pt("""Matthew Henry did not soften what Jesus said to the twelve in the boat. He calls it a reproof "given
+        with some warmth", and he fills out the question about their hearts in his own words: hardened "so as
+        that nothing will make any impression upon them". He adds that they did remember the baskets when they
+        were asked, "and could tell" the numbers.""",
+        f"{HENRY}, on Mark 8.", H5),
+    _pt(""""For this reason they were unable to believe." Augustine preached on that sentence more than three hundred years after John wrote it, and he did not pretend it was easy. His first answer was short: "But if I am
         asked why they could not, I reply at once, because they would not". His second was about what it means
         for God to blind anyone: "For God thus blinds and hardens, simply by letting alone and withdrawing His
-        aid". Then he stopped. "This is too high for my stature, and too strong for my strength", he said, and
+        aid". Then he said he could go no further. "This is too high for my stature, and too strong for my strength", he said, and
         "God forbid that I should not be still more ready to learn than to teach.\"""",
         f"{AUG}, Tractate LIII.", AU),
-    _pt("""Matthew Henry began the same way: "This is a hard saying, who can explain it?" His answer has two steps,
-        and he gives it on Isaiah 6: "those that were wilfully blind should be judicially blinded". First they
-        would not see. Then they could not. He points to Pharaoh, who hardened his own heart for a good while
-        before the Bible says that God hardened it. Delitzsch says much the same, that the two are one thing seen
-        from two sides. But both men notice that the sentence falls on a nation and not on any one person.
-        Delitzsch says it "did not preclude the possibility of the salvation of individuals". Henry says it kept
-        "a door of hope open to particular persons; for each one might say, Why may not I be of that
-        remnant?\"""",
+    _pt("""Matthew Henry began the same way: "This is a hard saying, who can explain it?" On Isaiah 6 he gives an
+        answer in two steps: "those that were wilfully blind should be judicially blinded". First they would not
+        see. Then they could not. On Matthew 13 he says it is just for God to deny His grace "to those who have
+        long and often refused the proposals of it", and he points to Egypt: "Pharaoh, for a good while, hardened
+        his own heart". But the old books also notice that the sentence in Isaiah falls on a nation and not on
+        any one person. Delitzsch says it "did not preclude the possibility of the salvation of individuals".
+        Henry says the remnant in the chapter's last verse was enough to keep "a door of hope open to particular persons; for each one might say, Why may not I be
+        of that remnant?\"""",
         f"{HENRY}, on John 12, Isaiah 6 and Matthew 13; {DELITZSCH}, volume 1, on Isaiah 6:10.", H5, H4, D1),
-    _pt("""The man born blind paid for his answers. John says, "they threw him out". His parents had been afraid of
-        exactly that. Edersheim describes what such a ban could mean. In a lighter form, "as if he were a leper,
-        people would keep at a distance of four cubits from him". In the heaviest: "Henceforth he was like one
-        dead." No one was to study with him or deal with him, and "he was not even to be shown the road". None of
-        the old books says which kind was laid on this man. Edersheim says only that the Pharisees cast him out
-        "with bitter reproaches". Augustine put the end of the story in six words: "They cast out, but Christ
-        received." And Edersheim noticed what the man's new eyes were first used for: "the first time he saw his
-        Deliverer, it was to worship Him".""",
+    _pt("""The man born blind paid for his answers. John says, "they threw him out". Edersheim describes what a ban
+        from the synagogue could mean. In one form, "as if he were a leper, people would keep at a distance
+        of four cubits from him". In the final and heaviest form: "Henceforth he was like one dead." None of the old books says outright which kind was laid on this man. Augustine had already said it in six words, when he came to the parents' fear: "They cast out, but Christ received." And Edersheim noticed what happened the first time the man saw Jesus: "the first time he
+        saw his Deliverer, it was to worship Him".""",
         f"{EDER}, Book IV, chapter IX; {AUG}, Tractate XLIV.", ED, AU),
-    _pt("""Edersheim draws the line that this whole page turns on. Of the Pharisees he says: "It was not the
-        calamity of blindness; but it was a blindness in which they were guilty, and for which they were
-        responsible". Matthew Henry heard the pride in their question and wrote it out as they might have said
-        it: "What we? The rabbin, the doctors, the learned in the laws, the graduates in the schools, are we blind
-        too?" Then he gave his own verdict: "No patients are so hardly managed as those in a frenzy who say that
-        they are well, and nothing ails them." Augustine had used the same picture thirteen hundred years before
-        him. They would not go to the physician, so they stayed as they were: "ye seek not the physician, ye
-        remain in your blindness".""",
+    _pt("""Edersheim draws the line that this page turns on. Of the Pharisees he says: "It was not the calamity of
+        blindness; but it was a blindness in which they were guilty, and for which they were responsible".
+        Matthew Henry wrote out their question as they might have said it: "What we? The rabbin, the doctors, the
+        learned in the laws, the graduates in the schools, are we blind too?" Then he gave his own verdict: "as
+        those are most blind who will not see, so their blindness is most dangerous who fancy they do see. No
+        patients are so hardly managed as those in a frenzy who say that they are well, and nothing ails them."
+        Augustine had used the same picture about thirteen hundred years before him. They would not go to the
+        physician, so they stayed as they were: "ye seek not the physician, ye remain in your blindness".""",
         f"{EDER}, Book IV, chapter IX; {HENRY}, on John 9; {AUG}, Tractate XLIV.", ED, H5, AU),
-    _pt("""The parables were something new. Edersheim says of that day beside the lake: "It appears, therefore, to
-        have been the first time that this mode of popular teaching was adopted by him." He could not accept that
-        Jesus told stories in order to hide what might have saved people: "it seems impossible to believe, that
-        Jesus had adopted a special mode of teaching for the purpose of concealing the truth". The cause, he
-        says, was already in the hearers. They had turned away from plain teaching, and so "their own hardening
-        merged into the judgment of hardening". Smith's dictionary says of the parables: "They withdraw the light
-        from those who love darkness.\"""",
-        f"{EDER}, Book III, chapter XXIII; {SMITH}, entry \"Parable\".", ED, SM),
 ]
 
 THE_VEIL["place_and_time"] = [
@@ -809,7 +932,7 @@ BLIND_GUIDES["see_also"] = [
     ("stories/the-temple.html", "The blind and the lame in the temple, just before the teaching that ends in Matthew 23 (episode 5)"),
     ("spiritual/a-great-light.html", "A great light: the first study in this series"),
 ]
-ARE_WE_BLIND_TOO["see_also"] = [('stories/man-born-blind.html', 'The man born blind: the whole of John 9'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
+ARE_WE_BLIND_TOO["see_also"] = [('stories/man-born-blind.html', 'The man born blind: the whole of John 9'), ('stories/blind-and-mute-man.html', "A man who was blind and mute, earlier in Matthew's account"), ('stories/bethsaida.html', 'The blind man at Bethsaida, where the boat landed'), ('spiritual/blind-guides.html', 'Blind guides: the study before this one'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
 THE_VEIL["see_also"] = [('stories/saul-on-the-damascus-road.html', 'Saul on the road to Damascus'), ('stories/elymas.html', 'Elymas the sorcerer'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
 SALVE_FOR_YOUR_EYES["see_also"] = [('picture/gods-people-called-blind.html', "The verses where God's own people are called blind, read one group at a time")]
 EYES_OPENED["see_also"] = [('picture/eyes-opened.html', 'The verses that promise the eyes of the blind will be opened'), ('stories/answer-to-john.html', "Jesus's answer to John the Baptist"), ('walk-by-faith.html', 'We walk by faith, not by sight'), ('spiritual/a-great-light.html', 'A great light: the first study in this series')]
