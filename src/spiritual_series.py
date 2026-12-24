@@ -53,8 +53,7 @@ BLIND_GUIDES = {
         3. So around the time Jesus called men with good eyes blind guides, He was giving sight to people who had
         none.""",
         """The scene in the Temple comes a year later, in the last week. Jesus had come up the road from Jericho,
-        where, as Mark tells it, a blind beggar named Bartimaeus called out to Him (episode 2). He rode into Jerusalem and cleared
-        the traders out of the Temple courts, and Matthew adds one line: "The blind and the lame came to Him at
+        where, as Mark tells it, a blind beggar named Bartimaeus called out to Him (episode 2). He rode into Jerusalem and drove out those who were buying and selling in the Temple courts, and Matthew adds one line: "The blind and the lame came to Him at
         the temple, and He healed them." That is the other half of episode 5. Soon after, in those same courts, He
         spoke the words of Matthew 23. It is the last time Matthew shows Him teaching the crowds. When He
         finished He walked out of the Temple, and within days He was on the cross."""),
@@ -97,8 +96,7 @@ BLIND_GUIDES = {
                 like a child crossing his fingers behind his back. A person who knew the rules could make a
                 promise that sounded solemn and then walk away from it. Jesus asks the obvious question: "Which
                 is greater: the gold, or the temple that makes it sacred?" The gold only matters because of the
-                Temple, and the Temple only matters because of God. Jesus says that whoever swears by the Temple swears by the One who dwells in it. So every one of those
-        promises counts.""")),
+                Temple, and the Temple only matters because of God. Jesus says that whoever swears by the Temple swears by the One who dwells in it. So none of those promises is a small one.""")),
             ("The herbs, verse 23", _t(
                 """The Law told Israel to give God a tenth of the harvest. That tenth is called a tithe. The
                 Pharisees were so careful about it that they counted out a tenth of the herbs from the kitchen
@@ -507,8 +505,7 @@ BLIND_GUIDES["place_and_time"] = [
         Mark says the Pharisees had seen some of the disciples eating with unwashed hands. Edersheim thought they
         also had the great meal in mind: "So this was all which these Pharisees and Scribes could see in the miracle of
         Christ's feeding the Multitude - that it had not been done according to Law!" The washing was a rite.
-        Water was poured over both hands, and the hands were held up so that it ran down to the wrist. The rabbis
-        themselves admitted it was "not a Law of Moses, but a tradition of the elders". And Edersheim says that
+        Water was poured over both hands, and the hands were held up so that it ran down to the wrist. It was openly admitted, he says, to be "not a Law of Moses, but a tradition of the elders". And Edersheim says that
         in the days of Jesus the rule was \"quite new\".""", f"{EDER}, Book III, chapter XXXI.", ED),
     _pt("""How far did people trust these men? Josephus, the Jewish historian of that century, says "the Pharisees
         have the multitude on their side". Edersheim, drawing on the rabbis' own writings, says: "Each Scribe
