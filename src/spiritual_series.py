@@ -189,7 +189,7 @@ BLIND_GUIDES = {
 }
 
 ARE_WE_BLIND_TOO = {
-    "slug": "are-we-blind-too", "section": "spiritual", "title": "Are we blind too?", "draft": True,
+    "slug": "are-we-blind-too", "section": "spiritual", "title": "Are we blind too?",
     # Reworked on 24 December 2026 on Brian's direction: lean into the calloused heart, the sower, the disciples'
     # own hard hearts and how they kept asking, God sending "again and again", and the door left open. Plain words.
     "question": _t("""Some Pharisees asked Jesus, "Are we blind too?" The Bible speaks of a calloused heart. What is
@@ -365,7 +365,7 @@ ARE_WE_BLIND_TOO = {
         _t("""The disciples had hard hearts too. Mark says so. But they kept coming back and asking. The ones who
            asked got answers."""),
         _t("""There is a line in Amazing Grace that everyone knows: "Was blind, but now I see." The man in John 9
-           said almost the same words. I change two words when I sing it. I sing, "Am blind, and now I
+           said almost the same words. I change three words when I sing it. I sing, "Am blind, and still I
            see.\""""),
         _t("""Both are true of me. I am blind. And I see more than I did when my eyes worked."""),
     ],

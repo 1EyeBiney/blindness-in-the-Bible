@@ -13,6 +13,12 @@ FEED = "feed.xml"
 SITE = "https://blindnessinthebible.com/"
 
 ENTRIES = [
+    ("2026-12-24", "A new study: Are we blind too?",
+     "The third study on spiritual blindness is finished. Some Pharisees asked Jesus, \"Are we blind too?\" The page "
+     "follows the Bible's picture of a calloused heart through Isaiah, the parable of the sower, the disciples in the "
+     "boat and the last week in Jerusalem, and asks whether there is a way back. Brian writes about dark years when "
+     "he could see, and about a line he changes when he sings Amazing Grace. The episode comes in the new year.",
+     "spiritual/are-we-blind-too.html"),
     ("2026-12-24", "Episode 18: Blind guides",
      "The second episode on spiritual blindness. Jesus called the most respected Bible teachers of His day blind "
      "guides, and there was nothing wrong with their eyes. The speck and the beam, the complaint about unwashed "
