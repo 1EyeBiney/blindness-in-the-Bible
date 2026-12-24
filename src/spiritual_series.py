@@ -803,7 +803,7 @@ BLIND_GUIDES["see_also"] = [
     ("stories/crowds-by-the-sea.html", "The crowds on the mountain: the blind given sight in the same chapter (episode 5)"),
     ("stories/bethsaida.html", "The blind man at Bethsaida (episode 3)"),
     ("stories/bartimaeus.html", "Bartimaeus at Jericho, on the road up to the last week (episode 2)"),
-    ("stories/the-temple.html", "The blind and the lame in the temple, days before Matthew 23 (episode 5)"),
+    ("stories/the-temple.html", "The blind and the lame in the temple, just before the teaching that ends in Matthew 23 (episode 5)"),
     ("spiritual/a-great-light.html", "A great light: the first study in this series"),
 ]
 ARE_WE_BLIND_TOO["see_also"] = [('stories/man-born-blind.html', 'The man born blind: the whole of John 9'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
