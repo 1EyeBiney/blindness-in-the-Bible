@@ -157,10 +157,30 @@ BLIND_GUIDES = {
         nothing wrong with the eyes of any of them. The scribes and Pharisees were teachers and leaders. No blind person is called
               a blind guide anywhere in the Bible. And the people being led? They fall into the pit too. Yet in that same chapter Jesus says how often He had
         longed to gather the people of Jerusalem "as a hen gathers her chicks under her wings", and then adds, "but you were unwilling!" (Matthew 23:37)."""),
-    # Brian's words, from his notes of 22 December 2026. He approved this wording and may add to it.
-    "brian": [_t("""I used to notice what people looked like. I can't now, and I couldn't care less. What I notice
-                 is how someone treats me and how they talk to me. I am far less distracted by appearances than I
-                 was. That is not a virtue. It is just what happens when the outside is taken away.""")],
+    # Brian's words. First paragraph from his notes of 22 December 2026; the rest drafted with him on screen on
+    # 23 December 2026 from what he told me, and approved by him that day ("yes, put it on there with the footing line").
+    "brian": [
+        _t("""I used to notice what people looked like. I can't now, and I couldn't care less. What I notice is how
+           someone treats me and how they talk to me. I am far less distracted by appearances than I was. That is
+           not a virtue. It is just what happens when the outside is taken away."""),
+        _t("""People put a lot of work into how they look. All of that is lost on me. What is left is how they speak
+           and what they do, and I think I read people better for it."""),
+        _t("""I also know what it is to be judged by the outside. Many people assume that being blind affects my
+           mind, or what I am able to do. I get overlooked a lot. At a restaurant the server will turn to my wife
+           and ask, "What will he have?\""""),
+        _t("""Now, about a blind man leading a blind man. I have done it many times. I worked at a rehab center for
+           the blind, with people who were just learning to get around on their own. When I lead another blind
+           person I change how I use my cane. I sweep the whole path, wide enough for both of us, and not just my
+           own side. I can lead because I know I do not see, so I check the ground for two. That is how I try to
+           make this podcast. I am not always sure of my footing, so I check constantly."""),
+        _t("""When someone guides me, I take their arm and tell them to relax and walk normally. I do not worry
+           much about how they do it. But I know this: wherever they end up, I end up."""),
+        _t("""That is true for you too. Everyone has hold of somebody's arm."""),
+        _t("""Jesus never called a blind person a blind guide. He kept that name for men who were sure they could
+           see. Not seeing was never the danger. Being sure you see is."""),
+        _t("""I do not see the road, and I do not need to. I have hold of the arm of the One who said, "I am the
+           light of the world.\""""),
+    ],
     "place_and_time": [],
 }
 
