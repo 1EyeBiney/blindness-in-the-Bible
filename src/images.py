@@ -430,13 +430,32 @@ SPIRITUAL_PICTURES = {
                     "across the Jordan and the desert."},
     ],
     # The five pages that follow went up as drafts on 22 December 2026, each with one banner from a painting
-    # already made for an earlier episode. Their own pictures come when each episode is made.
+    # already made for an earlier episode. Their own pictures come when each episode is made (Blind guides has
+    # its four since 24 December 2026).
     "spiritual/blind-guides": [
         {"slot": "banner", "source": "ep01_man_born_blind/15_blind_guides.png", "name": "spiritual-blind-guides-banner",
          "alt": "A narrow stone street in an old city. A group of men in striped prayer shawls, seen from behind, "
                 "walk away up the street together. In the foreground a worn mat lies empty in a patch of sunlight.",
          "caption": "They are blind guides. If a blind man leads a blind man, both will fall into a pit. From "
-                    "Matthew 15:14." + IMAGINED},
+                    "Matthew 15:14. The pictures on this page are paintings made for the episodes. They are "
+                    "imagined, not records."},
+        {"slot": "around", "source": "ep18_blind_guides/01_the_speck_and_the_beam.jpg", "name": "spiritual-blind-guides-speck-and-beam",
+         "alt": "A work yard among stone houses. A huge squared timber lies across two trestles. On the bench in "
+                "front of it are a mallet, a chisel and one thin splinter of wood. Two men stand talking far off.",
+         "caption": "The speck and the beam: a splinter, and a timber big enough to hold up a roof." + IMAGINED},
+        {"slot": "says", "source": "ep18_blind_guides/03_washing_the_hands.jpg", "name": "spiritual-blind-guides-washing-hands",
+         "alt": "Two cupped hands held over a stone basin in a sunlit courtyard, while another hand pours water "
+                "over them from a clay jug.",
+         "caption": "The tradition of the elders: water poured over the hands before a meal." + IMAGINED},
+        {"slot": "word", "source": "ep18_blind_guides/11_the_gnat_and_the_camel.jpg", "name": "spiritual-blind-guides-gnat-and-camel",
+         "alt": "A hand pours red wine from a jug through a cloth stretched over a clay pot, which another hand "
+                "holds steady. Behind them a loaded camel stands in a stone archway.",
+         "caption": "You strain out a gnat but swallow a camel. From Matthew 23:24." + IMAGINED},
+        {"slot": "place", "source": "ep18_blind_guides/06_teaching_in_the_temple_courts.jpg", "name": "spiritual-blind-guides-temple-courts",
+         "alt": "A wide paved court ringed with tall columns. A man seen from behind stands speaking, one arm "
+                "raised, to a large crowd seated on the pavement. Men in prayer shawls stand watching at the left, "
+                "and the Temple rises at the far end.",
+         "caption": "The Temple courts in the last week, where Matthew 23 was spoken." + IMAGINED},
         {"slot": "map", "source": "maps/ep18.png", "name": "map-ep18",
          "alt": "The series map, with Capernaum marked in gold on the Sea of Galilee in the north, and a line "
                 "running south from it to Jerusalem.",

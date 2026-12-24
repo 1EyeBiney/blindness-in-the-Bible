@@ -13,6 +13,13 @@ FEED = "feed.xml"
 SITE = "https://blindnessinthebible.com/"
 
 ENTRIES = [
+    ("2026-12-24", "Episode 18: Blind guides",
+     "The second episode on spiritual blindness. Jesus called the most respected Bible teachers of His day blind "
+     "guides, and there was nothing wrong with their eyes. The speck and the beam, the complaint about unwashed "
+     "hands, and Matthew 23 taken one picture at a time, with Brian on what it is to be judged by the outside and "
+     "on leading other blind people. The Blind guides page is no longer a draft: it has the player, the study, "
+     "four pictures from the episode and the map.",
+     "spiritual/blind-guides.html"),
     ("2026-12-15", "Episode 17: A great light, and a new series",
      "A Christmas episode, and the first of a series on the people the Bible calls blind, who could all see. Isaiah's "
      "great light over Galilee, the shepherds, Simeon, the Magi, and the scribes who knew the answer and stayed home, "

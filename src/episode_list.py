@@ -99,6 +99,16 @@ EPISODES = [
      "overcome, Charles Spurgeon on Galilee, Jesus in the Temple saying I am the light of the world, and the count of "
      "who was in the dark. Brian on the one thing he wishes he could see every Christmas. It closes with Silent "
      "Night, sung."),
+    (18, "Blind guides", "Luke 6, Matthew 15 and Matthew 23", ["spiritual/blind-guides"],
+     "The second of six on the people the Bible calls blind, who could all see. Jesus asks His own disciples "
+     "whether a blind man can lead a blind man, and gives them the speck and the beam. In Galilee, Pharisees and "
+     "scribes come from Jerusalem to complain about unwashed hands, and He tells the disciples: disregard them, "
+     "they are blind guides. Then the Temple courts in the last week, where He says the word blind five times. The "
+     "episode takes that hard passage one picture at a time: promises that did not count, a tenth of the mint and "
+     "dill and cumin, the gnat and the camel, the cup, and the whitewashed tombs. Where each scene falls in the "
+     "story of Jesus, a map in words, the old books on the hand washing and Corban, Matthew Henry, and First "
+     "Samuel 16:7. Brian, who has led other blind people many times, on being judged by the outside, on how he "
+     "leads, and on whose arm he has hold of. It closes with the hymn Holy, Holy, Holy."),
 ]
 
 # The trailer: a short taste of the episodes, on the home page and at the top of the Episodes page.

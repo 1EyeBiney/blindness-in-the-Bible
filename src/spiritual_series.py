@@ -28,7 +28,13 @@ def _ps(*texts: str) -> list[str]:
 
 
 BLIND_GUIDES = {
-    "slug": "blind-guides", "section": "spiritual", "title": "Blind guides", "draft": True,
+    "slug": "blind-guides", "section": "spiritual", "title": "Blind guides",
+    # The draft mark came off on 24 December 2026, when episode 18 was made from this page and went on the site.
+    "listen": {"youtube": "tyFh8noKYXQ", "mp3": "not_by_sight_18_blind_guides.mp3", "minutes": 28,
+               "title": "Not By Sight, Episode 18: Blind guides",
+               "inside": "the three passages read word for word, where each scene falls in the story of Jesus, "
+                         "Matthew 23 taken one picture at a time, the old books, and Brian's own thoughts, with "
+                         "music. It closes with the hymn Holy, Holy, Holy, played without the words"},
     "question": _t("""Jesus called the most respected Bible teachers of His day blind guides. As far as we are told, there was nothing wrong with their eyes. What did He see that they could not?"""),
     "passages": [("Luke", 6, 39, 42), ("Matthew", 15, 1, 20), ("Matthew", 23, 16, 28)],
     "around": _ps(

@@ -24,8 +24,9 @@ SECTIONS = {
                                          "it often: about three dozen verses. In not one of them is the person "
                                          "being called blind a blind person. This series asks who is. Each page "
                                          "here matches an episode of Not By Sight. The first is the Christmas "
-                                         "study, A great light. The next five are up as first drafts, marked under "
-                                         "construction, while Brian reads them. Their episodes come later. "
+                                         "study, A great light, and the second is Blind guides. The next four are "
+                                         "up as first drafts, marked under construction, while Brian reads them. "
+                                         "Their episodes come later. "
                                          "The verses themselves are read, group by group, under Blindness as a "
                                          "picture."),
 }

@@ -1,0 +1,1074 @@
+{
+ "_comment": "Shot list for episode 18, Blind guides, the second of the spiritual blindness series. 18 new paintings (prompts below, generated in this order in Gemini; Brian downloads them in order) go in shots/images/ep18_blind_guides/. Everything else is shared from earlier episodes and the site, and the episode map (maps/ep18.png). Nobody's face is shown: people are seen from behind, far off, or as hands only. Title card lettered over the site's blind guides picture, hymn card over picture 18, close card over the road at sunrise. The last five shots run by the clock (at_mix_seconds) under the hymn.",
+ "style": "Painterly oil-sketch look, visible brushwork, warm natural light, the land and buildings of first-century Judea and Galilee unless the prompt says otherwise. No faces shown close up: people are seen from behind or at a distance. No text or lettering anywhere. Calm and reverent, never frightening or graphic. 16:9.",
+ "extra_captions": [
+  [
+   1595.5,
+   1646.5,
+   "[The hymn Holy, Holy, Holy plays, instruments only]"
+  ]
+ ],
+ "shots": [
+  {
+   "from": "001",
+   "image": "site_batch2/11_blind_guides.jpg",
+   "card": "They are blind guides.",
+   "prompt": "",
+   "description": "A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully."
+  },
+  {
+   "from": "002",
+   "image": "ep01_man_born_blind/11_pharisees.png",
+   "card": "Matthew 15: Jesus, about the Pharisees",
+   "prompt": "",
+   "description": "Teachers seated in rows in a pillared stone hall, from episode 1."
+  },
+  {
+   "from": "002",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "The man who makes this podcast is blind",
+   "prompt": "",
+   "description": "Brian's picture: a white cane resting against a church pew.",
+   "at_phrase": "The man who makes this podcast is blind"
+  },
+  {
+   "from": "003",
+   "image": "ep01_man_born_blind/00_brian_navy.png",
+   "card": "Brian, on the years when he could see",
+   "prompt": "",
+   "description": "A photograph treated to match the paintings: Brian as a young sailor in Navy whites, from the years when he could see."
+  },
+  {
+   "from": "003",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "What is left is how they speak and what they do",
+   "prompt": "",
+   "description": "Brian's picture: a white cane resting against a church pew.",
+   "at_phrase": "People put a lot of work into how they look"
+  },
+  {
+   "from": "004",
+   "image": "ep18_blind_guides/title_card.jpg",
+   "card": "Not By Sight\nEpisode 18: Blind guides",
+   "prompt": "",
+   "description": "Title card: Not By Sight, Episode 18: Blind guides, lettered over a line of people following one man toward a washed-out gully."
+  },
+  {
+   "from": "005",
+   "image": "site_batch2/18_picture_front.jpg",
+   "card": "Our series: blindness as a picture",
+   "prompt": "",
+   "description": "The series picture: a clay lamp burning on a window ledge, the first line of dawn beyond."
+  },
+  {
+   "from": "005",
+   "image": "site_batch2/12_eyes_that_cannot_see.jpg",
+   "card": "People called blind whose eyes work perfectly well",
+   "prompt": "",
+   "description": "People picking their way along a ruined street, each with a hand on the broken walls.",
+   "at_phrase": "The Bible often calls people blind"
+  },
+  {
+   "from": "005",
+   "image": "site_batch2/13_gods_people_called_blind.jpg",
+   "card": "About three dozen verses, and not one is a blind person",
+   "prompt": "",
+   "description": "A long line of people walking hand in hand down a valley at dusk.",
+   "at_phrase": "About three dozen verses"
+  },
+  {
+   "from": "005",
+   "image": "site_batch2/18_picture_front.jpg",
+   "card": "In this series we ask who is",
+   "prompt": "",
+   "description": "The series picture: a clay lamp burning on a window ledge, the first line of dawn beyond.",
+   "at_phrase": "In this series we ask who is"
+  },
+  {
+   "from": "006",
+   "image": "ep06_the_answer_to_john/14_about_john.jpg",
+   "card": "Luke 6: to His disciples, a great crowd listening",
+   "prompt": "",
+   "description": "A figure in a plain robe, seen from behind, speaks to a crowd on a hillside, from episode 6."
+  },
+  {
+   "from": "007",
+   "image": "site_batch2/11_blind_guides.jpg",
+   "card": "Can a blind man lead a blind man?",
+   "prompt": "",
+   "description": "A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully."
+  },
+  {
+   "from": "007",
+   "image": "ep18_blind_guides/15_the_student_and_the_teacher.jpg",
+   "card": "A disciple is not above his teacher",
+   "prompt": "A narrow footpath climbing through olive trees in the hill country in evening light: an older teacher in a long robe walking ahead with a scroll under his arm, and a young student a few steps behind, following exactly in his footsteps. Both are seen from behind, their shadows long on the path.",
+   "description": "A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.",
+   "at_phrase": "A disciple is not above his teacher"
+  },
+  {
+   "from": "007",
+   "image": "ep18_blind_guides/01_the_speck_and_the_beam.jpg",
+   "card": "The speck and the beam",
+   "prompt": "A carpenter's yard in a Galilean village in warm afternoon light: a huge rough-hewn roof timber lying across two trestles, filling the middle of the picture, and on the workbench in front of it a single tiny splinter of wood lying beside a mallet and a chisel. Two men stand talking at the far side of the yard, small and seen from behind. The contrast between the great beam and the tiny splinter is the subject.",
+   "description": "A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.",
+   "at_phrase": "Why do you look at the speck"
+  },
+  {
+   "from": "008",
+   "image": "ep18_blind_guides/01_the_speck_and_the_beam.jpg",
+   "card": "A splinter, and a timber for building",
+   "prompt": "",
+   "description": "A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet."
+  },
+  {
+   "from": "008",
+   "image": "ep06_the_answer_to_john/14_about_john.jpg",
+   "card": "First: He is talking to His own followers",
+   "prompt": "",
+   "description": "A figure in a plain robe, seen from behind, speaks to a crowd on a hillside, from episode 6.",
+   "at_phrase": "Notice three things"
+  },
+  {
+   "from": "008",
+   "image": "ep18_blind_guides/01_the_speck_and_the_beam.jpg",
+   "card": "Second: He calls the man a hypocrite, not blind",
+   "prompt": "",
+   "description": "A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.",
+   "at_phrase": "Second, what He calls the man"
+  },
+  {
+   "from": "008",
+   "image": "site_batch2/11_blind_guides.jpg",
+   "card": "Third: just before it, a blind man leading a blind man",
+   "prompt": "",
+   "description": "A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.",
+   "at_phrase": "And third, what comes just before it"
+  },
+  {
+   "from": "008",
+   "image": "ep18_blind_guides/15_the_student_and_the_teacher.jpg",
+   "card": "Hold on to the verse about the student and the teacher",
+   "prompt": "",
+   "description": "A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.",
+   "at_phrase": "Hold on to the verse between them"
+  },
+  {
+   "from": "009",
+   "image": "ep03_bethsaida/06_shore_and_nets.png",
+   "card": "Galilee, about a year before the cross",
+   "prompt": "",
+   "description": "Boats drawn up on a gravel shore of the Sea of Galilee, nets spread to dry, from episode 3."
+  },
+  {
+   "from": "009",
+   "image": "ep05_the_blind_in_the_crowd/08_camp_on_the_hill.png",
+   "card": "The Passover was near when He fed the five thousand",
+   "prompt": "",
+   "description": "Thousands of people camped on an open hillside above the lake at dusk, from episode 5.",
+   "at_phrase": "John tells us the Passover was near"
+  },
+  {
+   "from": "009",
+   "image": "ep03_bethsaida/05_boat.png",
+   "card": "He sent the disciples ahead by boat",
+   "prompt": "",
+   "description": "A fishing boat on open water with a dozen men aboard, from episode 3.",
+   "at_phrase": "After that meal Jesus sent the disciples ahead"
+  },
+  {
+   "from": "009",
+   "image": "ep03_bethsaida/08_boat_is_in.png",
+   "card": "They landed at Gennesaret",
+   "prompt": "",
+   "description": "People hurry down to a boat that has just landed, one man guiding a friend by the arm, from episode 3.",
+   "at_phrase": "When they had crossed over"
+  },
+  {
+   "from": "009",
+   "image": "ep18_blind_guides/02_visitors_from_jerusalem.jpg",
+   "card": "Visitors arrived",
+   "prompt": "A dusty road along the shore of the Sea of Galilee in morning light: a small group of five men in fine long robes and striped prayer shawls, seen from behind, walking toward a fishing town of dark stone houses ahead, a servant leading a loaded donkey behind them. Fishermen beside their boats on the shore have turned to watch them pass.",
+   "description": "A road along the Sea of Galilee: five men in fine robes and prayer shawls, seen from behind, walk toward a fishing town, a servant leading a loaded donkey behind them, fishermen turning to watch.",
+   "at_phrase": "The next thing Matthew tells"
+  },
+  {
+   "from": "009",
+   "image": "maps/ep18.png",
+   "card": "Where this is",
+   "prompt": "",
+   "description": "The episode map: Capernaum in gold on the Sea of Galilee, the plain of Gennesaret just down the shore, a line running south to Jerusalem about eighty miles away, Tyre and Sidon on the coast to the north-west.",
+   "at_phrase": "Where this is."
+  },
+  {
+   "from": "009",
+   "image": "ep17_a_great_light/11_herods_hall.jpg",
+   "card": "The scribes: trained teachers of the Law of Moses",
+   "prompt": "",
+   "description": "A crowd of older men in long robes and prayer shawls in a stone hall, seen from behind, one holding an open scroll: the scribes, from episode 17.",
+   "at_phrase": "They were Pharisees and scribes."
+  },
+  {
+   "from": "009",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "The Pharisees: a strict group, with many added rules",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.",
+   "at_phrase": "The Pharisees were a strict group"
+  },
+  {
+   "from": "009",
+   "image": "ep07_the_stumbling_block/11_josephus_in_rome.jpg",
+   "card": "Josephus: the Pharisees had the multitude on their side",
+   "prompt": "",
+   "description": "A room in a Roman house in the first century: a man in a plain tunic sits writing at a low table. Josephus, from episode 7.",
+   "at_phrase": "Josephus, a Jewish historian"
+  },
+  {
+   "from": "009",
+   "image": "ep18_blind_guides/03_washing_the_hands.jpg",
+   "card": "A religious washing of the hands before eating",
+   "prompt": "Close view of two hands held up over a stone basin while water is poured over them from a small two-handled clay jug held by another person's hand, the water running down to the wrists. Only hands, wrists and sleeves are shown. A tall stone water jar stands beside the basin in a shaded courtyard.",
+   "description": "Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.",
+   "at_phrase": "One of those traditions was a washing"
+  },
+  {
+   "from": "009",
+   "image": "ep18_blind_guides/04_eating_with_unwashed_hands.jpg",
+   "card": "Some of the disciples were eating with unwashed hands",
+   "prompt": "A group of fishermen in plain worn tunics sitting on the ground in the shade of a boat pulled up on a gravel shore, seen from behind, breaking flat bread and sharing dried fish from a cloth with their bare work-roughened hands. At a distance behind them a few men in fine robes and prayer shawls stand watching.",
+   "description": "Fishermen in worn tunics sit on the ground in the shade of a boat, seen from behind, sharing bread and dried fish with their bare hands; a few men in fine robes stand at a distance, watching.",
+   "at_phrase": "Mark tells us what the visitors had seen"
+  },
+  {
+   "from": "010",
+   "image": "ep18_blind_guides/02_visitors_from_jerusalem.jpg",
+   "card": "Matthew 15:1-9",
+   "prompt": "",
+   "description": "A road along the Sea of Galilee: five men in fine robes and prayer shawls, seen from behind, walk toward a fishing town, a servant leading a loaded donkey behind them, fishermen turning to watch."
+  },
+  {
+   "from": "010",
+   "image": "ep18_blind_guides/03_washing_the_hands.jpg",
+   "card": "Why do you break the command of God?",
+   "prompt": "",
+   "description": "Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.",
+   "at_phrase": "Jesus replied"
+  },
+  {
+   "from": "010",
+   "image": "ep01_man_born_blind/12_parents.png",
+   "card": "Honor your father and mother",
+   "prompt": "",
+   "description": "An older couple stand close together in a doorway, heads lowered, from episode 1.",
+   "at_phrase": "For God said"
+  },
+  {
+   "from": "010",
+   "image": "ep18_blind_guides/05_the_gift_set_aside.jpg",
+   "card": "A gift devoted to God",
+   "prompt": "Inside a poor one-room stone house: an old man and an old woman, seen from behind, sitting at a bare wooden table with an empty bowl and a small heel of bread. Through the open doorway beyond them, out in the bright street, a well-dressed man is walking away carrying a heavy purse, toward a great temple far off on a hill.",
+   "description": "Inside a poor stone house an old man and an old woman, seen from behind, sit at a bare table with an empty bowl; through the open door a well-dressed man walks away up the street carrying a heavy purse.",
+   "at_phrase": "But you say that if anyone says"
+  },
+  {
+   "from": "010",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "Isaiah: their hearts are far from Me",
+   "prompt": "",
+   "description": "The open scroll in warm light.",
+   "at_phrase": "You hypocrites! Isaiah prophesied"
+  },
+  {
+   "from": "011",
+   "image": "ep18_blind_guides/03_washing_the_hands.jpg",
+   "card": "They ask about tradition. He asks about the command of God.",
+   "prompt": "",
+   "description": "Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown."
+  },
+  {
+   "from": "011",
+   "image": "ep01_man_born_blind/12_parents.png",
+   "card": "God said, honor your father and mother",
+   "prompt": "",
+   "description": "An older couple stand close together in a doorway, heads lowered, from episode 1.",
+   "at_phrase": "God said, honor your father and mother"
+  },
+  {
+   "from": "011",
+   "image": "ep18_blind_guides/05_the_gift_set_aside.jpg",
+   "card": "Corban",
+   "prompt": "",
+   "description": "Inside a poor stone house an old man and an old woman, seen from behind, sit at a bare table with an empty bowl; through the open door a well-dressed man walks away up the street carrying a heavy purse.",
+   "at_phrase": "Mark gives the word they used for it"
+  },
+  {
+   "from": "011",
+   "image": "ep01_man_born_blind/12_parents.png",
+   "card": "His mother and father went without",
+   "prompt": "",
+   "description": "An older couple stand close together in a doorway, heads lowered, from episode 1.",
+   "at_phrase": "The words sounded holy"
+  },
+  {
+   "from": "011",
+   "image": "ep07_the_stumbling_block/10_henry_study.jpg",
+   "card": "Matthew Henry",
+   "prompt": "",
+   "description": "A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.",
+   "at_phrase": "Matthew Henry, writing three hundred years ago"
+  },
+  {
+   "from": "012",
+   "image": "ep18_blind_guides/01_the_speck_and_the_beam.jpg",
+   "card": "Motes in the disciples' eyes, a beam in their own",
+   "prompt": "",
+   "description": "A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet."
+  },
+  {
+   "from": "013",
+   "image": "ep06_the_answer_to_john/08_that_very_hour.jpg",
+   "card": "Jesus turns to the crowd. Verses 10 to 20.",
+   "prompt": "",
+   "description": "A crowd on a green hillside in Galilee around a figure in a plain robe, seen from behind, from episode 6."
+  },
+  {
+   "from": "014",
+   "image": "ep02_bartimaeus/05_two_disciples.png",
+   "card": "The Pharisees were offended",
+   "prompt": "",
+   "description": "Two disciples lean in to speak to Jesus as they walk, seen from behind, from episode 2.",
+   "at_phrase": "Then the disciples came to Him"
+  },
+  {
+   "from": "014",
+   "image": "site_batch2/11_blind_guides.jpg",
+   "card": "Disregard them! They are blind guides.",
+   "prompt": "",
+   "description": "A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.",
+   "at_phrase": "Disregard them!"
+  },
+  {
+   "from": "014",
+   "image": "ep18_blind_guides/04_eating_with_unwashed_hands.jpg",
+   "card": "Explain this parable to us",
+   "prompt": "",
+   "description": "Fishermen in worn tunics sit on the ground in the shade of a boat, seen from behind, sharing bread and dried fish with their bare hands; a few men in fine robes stand at a distance, watching.",
+   "at_phrase": "Peter said to Him"
+  },
+  {
+   "from": "014",
+   "image": "ep04_the_ones_who_followed/12_the_argument.png",
+   "card": "What comes out of the mouth comes from the heart",
+   "prompt": "",
+   "description": "Men in prayer shawls argue with raised hands in a town square, from episode 4.",
+   "at_phrase": "But the things that come out of the mouth"
+  },
+  {
+   "from": "014",
+   "image": "ep18_blind_guides/03_washing_the_hands.jpg",
+   "card": "Eating with unwashed hands does not defile him",
+   "prompt": "",
+   "description": "Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.",
+   "at_phrase": "These are what defile a man"
+  },
+  {
+   "from": "015",
+   "image": "ep18_blind_guides/04_eating_with_unwashed_hands.jpg",
+   "card": "Defiled: made unclean before God",
+   "prompt": "",
+   "description": "Fishermen in worn tunics sit on the ground in the shade of a boat, seen from behind, sharing bread and dried fish with their bare hands; a few men in fine robes stand at a distance, watching."
+  },
+  {
+   "from": "015",
+   "image": "ep04_the_ones_who_followed/12_the_argument.png",
+   "card": "Seven things that come out of the heart",
+   "prompt": "",
+   "description": "Men in prayer shawls argue with raised hands in a town square, from episode 4.",
+   "at_phrase": "What defiles a person comes out of the heart"
+  },
+  {
+   "from": "015",
+   "image": "ep18_blind_guides/03_washing_the_hands.jpg",
+   "card": "Clean hands do nothing about any of the seven",
+   "prompt": "",
+   "description": "Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.",
+   "at_phrase": "Clean hands do nothing"
+  },
+  {
+   "from": "015",
+   "image": "ep02_bartimaeus/05_two_disciples.png",
+   "card": "The disciples come with a report",
+   "prompt": "",
+   "description": "Two disciples lean in to speak to Jesus as they walk, seen from behind, from episode 2.",
+   "at_phrase": "And in the middle of it"
+  },
+  {
+   "from": "015",
+   "image": "site_batch2/11_blind_guides.jpg",
+   "card": "They are blind guides",
+   "prompt": "",
+   "description": "A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.",
+   "at_phrase": "Jesus answers with two pictures"
+  },
+  {
+   "from": "015",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "A note on the Greek: wrapped in smoke, puffed up with pride",
+   "prompt": "",
+   "description": "The open scroll in warm light.",
+   "at_phrase": "One note on the Greek"
+  },
+  {
+   "from": "015",
+   "image": "ep07_the_stumbling_block/10_henry_study.jpg",
+   "card": "Matthew Henry",
+   "prompt": "",
+   "description": "A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.",
+   "at_phrase": "Matthew Henry said of these men"
+  },
+  {
+   "from": "016",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "Proud and ignorant",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1."
+  },
+  {
+   "from": "017",
+   "image": "maps/ep18.png",
+   "card": "Tyre and Sidon, to the north-west",
+   "prompt": "",
+   "description": "The episode map: Capernaum in gold on the Sea of Galilee, the plain of Gennesaret just down the shore, a line running south to Jerusalem about eighty miles away, Tyre and Sidon on the coast to the north-west."
+  },
+  {
+   "from": "017",
+   "image": "ep05_the_blind_in_the_crowd/05_seated_on_the_mountain.png",
+   "card": "Back along the lake, up on a mountain",
+   "prompt": "",
+   "description": "A figure in a plain robe sits on a rock at the top of a hill, seen from behind, a long line of people climbing toward him, from episode 5.",
+   "at_phrase": "He came back along the Sea of Galilee"
+  },
+  {
+   "from": "017",
+   "image": "ep05_the_blind_in_the_crowd/06_laid_at_his_feet.png",
+   "card": "The people saw the blind seeing",
+   "prompt": "",
+   "description": "People set down a stretcher and help others to sit on the ground before the seated figure, from episode 5.",
+   "at_phrase": "Matthew says the people saw the blind seeing"
+  },
+  {
+   "from": "017",
+   "image": "ep05_the_blind_in_the_crowd/08_camp_on_the_hill.png",
+   "card": "Then He fed four thousand: episode 5",
+   "prompt": "",
+   "description": "Thousands of people camped on an open hillside above the lake at dusk, from episode 5.",
+   "at_phrase": "Then He fed four thousand"
+  },
+  {
+   "from": "017",
+   "image": "ep03_bethsaida/01_led_by_the_hand.png",
+   "card": "Bethsaida: episode 3",
+   "prompt": "",
+   "description": "Two men walk away from a lakeside village onto open ground, one leading the other by the hand, from episode 3.",
+   "at_phrase": "Soon after, Mark tells us"
+  },
+  {
+   "from": "017",
+   "image": "ep03_bethsaida/10_there_is_the_lake.png",
+   "card": "While He calls the teachers blind, He gives sight to the blind",
+   "prompt": "",
+   "description": "A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.",
+   "at_phrase": "So in the same stretch of the story"
+  },
+  {
+   "from": "017",
+   "image": "site_batch2/08_jerusalem.jpg",
+   "card": "A year on, and south: Jerusalem, the last week",
+   "prompt": "",
+   "description": "A stepped street in Jerusalem full of people, climbing toward the white and gold Temple; a man stoops to put a coin in a beggar's bowl.",
+   "at_phrase": "Now go forward about a year"
+  },
+  {
+   "from": "017",
+   "image": "ep02_bartimaeus/08_the_crowd_stops.png",
+   "card": "Jericho, and Bartimaeus: episode 2",
+   "prompt": "",
+   "description": "A crowd on the Jericho road stands still, turned toward one figure at its centre; at the edge a beggar begins to rise. From episode 2.",
+   "at_phrase": "Jesus has come up the road from Jericho"
+  },
+  {
+   "from": "017",
+   "image": "ep05_the_blind_in_the_crowd/11_temple_market.png",
+   "card": "Buying and selling in the Temple courts",
+   "prompt": "",
+   "description": "The outer court of the Temple as a market: money changers at small tables, cages of doves, sheep, from episode 5.",
+   "at_phrase": "He has ridden into the city"
+  },
+  {
+   "from": "018",
+   "image": "ep05_the_blind_in_the_crowd/12_they_come_in.png",
+   "card": "Matthew 21:14-15",
+   "prompt": "",
+   "description": "Tables overturned and coins scattered on the paving; through the gap come people led by the hand and on crutches, from episode 5."
+  },
+  {
+   "from": "018",
+   "image": "ep05_the_blind_in_the_crowd/13_children_shouting.png",
+   "card": "The chief priests and scribes were indignant",
+   "prompt": "",
+   "description": "Children in the Temple court, seen from behind with arms raised, shouting; at the far side a few robed elders watch, from episode 5.",
+   "at_phrase": "But the chief priests and scribes were indignant"
+  },
+  {
+   "from": "019",
+   "image": "ep01_man_born_blind/03_temple_court.png",
+   "card": "The Temple courts",
+   "prompt": "",
+   "description": "The Temple's outer court, crowded with pilgrims, from episode 1."
+  },
+  {
+   "from": "019",
+   "image": "ep18_blind_guides/06_teaching_in_the_temple_courts.jpg",
+   "card": "In the morning He came back and began to teach",
+   "prompt": "A wide colonnaded court of the Temple in Jerusalem in morning light: a figure in a plain robe, seen from behind, standing and speaking with one hand raised to a large crowd seated and standing on the paving before him. At one side, in the shade of the columns, a group of teachers in fine robes and prayer shawls stand apart, listening with their arms folded, seen from a distance.",
+   "description": "A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.",
+   "at_phrase": "In the morning, Matthew says"
+  },
+  {
+   "from": "019",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "One picture at a time. Listen for the word blind.",
+   "prompt": "",
+   "description": "The open scroll in warm light.",
+   "at_phrase": "The wording is hard for us"
+  },
+  {
+   "from": "019",
+   "image": "ep18_blind_guides/07_the_gold_of_the_temple.jpg",
+   "card": "First, promises. Matthew 23:16-22",
+   "prompt": "The front of the Temple sanctuary in Jerusalem seen from the court below: a towering white marble facade with great golden doors and gold plating blazing in the morning sun, a golden vine above the entrance, small figures of worshippers on the steps to show how large it is.",
+   "description": "The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.",
+   "at_phrase": "First, promises."
+  },
+  {
+   "from": "020",
+   "image": "ep18_blind_guides/08_the_gift_on_the_altar.jpg",
+   "card": "Which is greater: the gift, or the altar?",
+   "prompt": "The great stone altar of burnt offering in the Temple court in Jerusalem, built of rough unhewn stones with a long ramp leading up, a thin column of smoke rising from the fire on top. At the foot of the ramp a worshipper, seen from behind, hands a basket of offering to a priest in white linen, also seen from behind.",
+   "description": "The great altar in the Temple court, built of rough stones with a ramp, a thin column of smoke rising; at the foot of the ramp a worshipper, seen from behind, hands a basket to a priest in white.",
+   "at_phrase": "If anyone swears by the altar"
+  },
+  {
+   "from": "020",
+   "image": "ep18_blind_guides/07_the_gold_of_the_temple.jpg",
+   "card": "Whoever swears by the temple swears by the One who dwells in it",
+   "prompt": "",
+   "description": "The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.",
+   "at_phrase": "And he who swears by the temple"
+  },
+  {
+   "from": "020",
+   "image": "ep07_the_stumbling_block/15_he_knows.jpg",
+   "card": "Heaven is God's throne",
+   "prompt": "",
+   "description": "Night over quiet hill country, the sky thick with stars, a village asleep with one lamp burning, from episode 7.",
+   "at_phrase": "And he who swears by heaven"
+  },
+  {
+   "from": "021",
+   "image": "ep18_blind_guides/06_teaching_in_the_temple_courts.jpg",
+   "card": "Blind guides, blind fools, blind men",
+   "prompt": "",
+   "description": "A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms."
+  },
+  {
+   "from": "021",
+   "image": "ep18_blind_guides/07_the_gold_of_the_temple.jpg",
+   "card": "By the Temple: nothing. By its gold: bound.",
+   "prompt": "",
+   "description": "The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.",
+   "at_phrase": "The teachers had rules"
+  },
+  {
+   "from": "021",
+   "image": "ep18_blind_guides/08_the_gift_on_the_altar.jpg",
+   "card": "By the altar: nothing. By the gift on it: bound.",
+   "prompt": "",
+   "description": "The great altar in the Temple court, built of rough stones with a ramp, a thin column of smoke rising; at the foot of the ramp a worshipper, seen from behind, hands a basket to a priest in white.",
+   "at_phrase": "Swear by the altar, nothing."
+  },
+  {
+   "from": "021",
+   "image": "ep18_blind_guides/09_fingers_crossed.jpg",
+   "card": "Like a child crossing his fingers",
+   "prompt": "A small boy in a plain tunic standing in a sunlit village lane, seen from behind from the waist up, facing a friend whose face is hidden by the boy's shoulder. The boy holds one hand behind his back with two fingers crossed, and that hand is the centre of the picture. A stone wall behind, warm afternoon light.",
+   "description": "A small boy in a village lane, seen from behind, talks to a friend; behind his back, where the friend cannot see, two of his fingers are crossed.",
+   "at_phrase": "It worked a little like a child"
+  },
+  {
+   "from": "021",
+   "image": "ep18_blind_guides/07_the_gold_of_the_temple.jpg",
+   "card": "None of those promises is a small one",
+   "prompt": "",
+   "description": "The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.",
+   "at_phrase": "Jesus asks which is greater"
+  },
+  {
+   "from": "021",
+   "image": "ep18_blind_guides/10_mint_dill_and_cumin.jpg",
+   "card": "Next, the herbs. Verses 23 and 24.",
+   "prompt": "A wooden table in a courtyard in sunlight: fresh green mint leaves, feathery dill, and tiny brown cumin seeds, each kind carefully sorted into ten little piles in a neat row, and a pair of hands setting one pile of each aside into a small clay dish. Only the hands and sleeves are shown.",
+   "description": "A table in a sunlit courtyard: green mint leaves, feathery dill and tiny brown cumin seeds, each sorted into ten little piles in a row, and a pair of hands moving one pile of each into a clay dish.",
+   "at_phrase": "Next, the herbs."
+  },
+  {
+   "from": "022",
+   "image": "ep07_the_stumbling_block/06_wages_at_sunset.jpg",
+   "card": "Justice, mercy, and faithfulness",
+   "prompt": "",
+   "description": "A field at sunset after the harvest: a landowner, seen from behind, counts coins into a worker's hand, from episode 7.",
+   "at_phrase": "But you have disregarded the weightier matters"
+  },
+  {
+   "from": "022",
+   "image": "ep18_blind_guides/11_the_gnat_and_the_camel.jpg",
+   "card": "You strain out a gnat but swallow a camel",
+   "prompt": "A courtyard of a house in ancient Jerusalem: in the foreground a pair of hands pours red wine from a jug through a square of fine linen cloth stretched over a clay cup, straining it with great care. In the background, filling the whole gateway, stands a very large camel with a saddle. Only the hands and sleeves of the person are shown.",
+   "description": "A courtyard: in front, a pair of hands pours wine through a square of fine cloth stretched over a cup, straining it with great care; behind, filling the gateway, stands a large camel.",
+   "at_phrase": "You blind guides! You strain out a gnat"
+  },
+  {
+   "from": "023",
+   "image": "ep18_blind_guides/10_mint_dill_and_cumin.jpg",
+   "card": "A tenth of the harvest: the tithe",
+   "prompt": "",
+   "description": "A table in a sunlit courtyard: green mint leaves, feathery dill and tiny brown cumin seeds, each sorted into ten little piles in a row, and a pair of hands moving one pile of each into a clay dish."
+  },
+  {
+   "from": "023",
+   "image": "ep07_the_stumbling_block/06_wages_at_sunset.jpg",
+   "card": "Do justice and mercy, and keep tithing too",
+   "prompt": "",
+   "description": "A field at sunset after the harvest: a landowner, seen from behind, counts coins into a worker's hand, from episode 7.",
+   "at_phrase": "Jesus does not tell them to stop."
+  },
+  {
+   "from": "023",
+   "image": "ep18_blind_guides/11_the_gnat_and_the_camel.jpg",
+   "card": "The gnat and the camel",
+   "prompt": "",
+   "description": "A courtyard: in front, a pair of hands pours wine through a square of fine cloth stretched over a cup, straining it with great care; behind, filling the gateway, stands a large camel.",
+   "at_phrase": "Then the gnat and the camel."
+  },
+  {
+   "from": "023",
+   "image": "ep18_blind_guides/12_the_cup_and_the_dish.jpg",
+   "card": "Last, the cup and the tombs. Verses 25 to 28.",
+   "prompt": "A still life on a stone shelf beside a window: a bronze cup and a glazed pottery dish, their outsides polished and gleaming in the light, while the inside of the cup, tilted toward the viewer, is dark and crusted with old dregs and grime. A clean folded linen cloth lies beside them.",
+   "description": "A cup and a dish on a stone shelf by a window, polished and gleaming on the outside; the cup is tilted toward us, and inside it is dark and crusted with old dregs.",
+   "at_phrase": "Last, the cup and the tombs."
+  },
+  {
+   "from": "024",
+   "image": "ep18_blind_guides/13_whitewashed_tombs.jpg",
+   "card": "Like whitewashed tombs",
+   "prompt": "A hillside outside the walls of Jerusalem in bright spring sunshine: a row of rock-cut tombs and low domed grave markers freshly whitewashed, gleaming brilliant white against green grass and wild flowers, the city wall beyond. A man with a bucket and a brush, small and seen from behind, is whitewashing the last one. Peaceful and bright, not eerie.",
+   "description": "A hillside outside the walls of Jerusalem in spring sunshine: a row of rock-cut tombs freshly whitewashed, brilliant white against grass and wild flowers; a man with a bucket and brush, small and seen from behind, paints the last one.",
+   "at_phrase": "You are like whitewashed tombs"
+  },
+  {
+   "from": "024",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "On the outside you appear to be righteous",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.",
+   "at_phrase": "In the same way, on the outside"
+  },
+  {
+   "from": "025",
+   "image": "ep18_blind_guides/12_the_cup_and_the_dish.jpg",
+   "card": "Blind Pharisee: the fifth time",
+   "prompt": "",
+   "description": "A cup and a dish on a stone shelf by a window, polished and gleaming on the outside; the cup is tilted toward us, and inside it is dark and crusted with old dregs."
+  },
+  {
+   "from": "025",
+   "image": "ep18_blind_guides/13_whitewashed_tombs.jpg",
+   "card": "Whitewashed, beautiful on the outside",
+   "prompt": "",
+   "description": "A hillside outside the walls of Jerusalem in spring sunshine: a row of rock-cut tombs freshly whitewashed, brilliant white against grass and wild flowers; a man with a bucket and brush, small and seen from behind, paints the last one.",
+   "at_phrase": "Then the tombs, whitewashed"
+  },
+  {
+   "from": "025",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "On the outside you appear to be righteous",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.",
+   "at_phrase": "And then He says in plain words"
+  },
+  {
+   "from": "026",
+   "image": "ep18_blind_guides/03_washing_the_hands.jpg",
+   "card": "Put the scenes together",
+   "prompt": "",
+   "description": "Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown."
+  },
+  {
+   "from": "026",
+   "image": "ep18_blind_guides/10_mint_dill_and_cumin.jpg",
+   "card": "Every one is on the outside, where people notice",
+   "prompt": "",
+   "description": "A table in a sunlit courtyard: green mint leaves, feathery dill and tiny brown cumin seeds, each sorted into ten little piles in a row, and a pair of hands moving one pile of each into a clay dish.",
+   "at_phrase": "Herbs counted out."
+  },
+  {
+   "from": "026",
+   "image": "ep18_blind_guides/13_whitewashed_tombs.jpg",
+   "card": "A white tomb",
+   "prompt": "",
+   "description": "A hillside outside the walls of Jerusalem in spring sunshine: a row of rock-cut tombs freshly whitewashed, brilliant white against grass and wild flowers; a man with a bucket and brush, small and seen from behind, paints the last one.",
+   "at_phrase": "A white tomb."
+  },
+  {
+   "from": "026",
+   "image": "ep18_blind_guides/06_teaching_in_the_temple_courts.jpg",
+   "card": "All their deeds are done for men to see",
+   "prompt": "",
+   "description": "A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.",
+   "at_phrase": "Earlier in Matthew 23"
+  },
+  {
+   "from": "026",
+   "image": "ep01_man_born_blind/12_parents.png",
+   "card": "He points to what does not show",
+   "prompt": "",
+   "description": "An older couple stand close together in a doorway, heads lowered, from episode 1.",
+   "at_phrase": "And each time, He points"
+  },
+  {
+   "from": "026",
+   "image": "ep18_blind_guides/14_samuel_and_the_sons_of_jesse.jpg",
+   "card": "Samuel and the sons of Jesse. 1 Samuel 16:7",
+   "prompt": "A courtyard in ancient Bethlehem: an old prophet with long white hair, holding a ram's horn of oil, seen from behind, standing before a row of seven tall strong young men lined up in front of him, their old father beside them, all seen from a distance. Far off through the open gateway, on the hillside, a small boy tends a flock of sheep.",
+   "description": "A courtyard in Bethlehem: an old prophet with white hair and a horn of oil, seen from behind, stands before a row of seven tall young men and their father; far off through the gateway a boy tends sheep on the hill.",
+   "at_phrase": "The Bible had said it long before"
+  },
+  {
+   "from": "028",
+   "image": "ep18_blind_guides/12_the_cup_and_the_dish.jpg",
+   "card": "He saw the inside",
+   "prompt": "",
+   "description": "A cup and a dish on a stone shelf by a window, polished and gleaming on the outside; the cup is tilted toward us, and inside it is dark and crusted with old dregs."
+  },
+  {
+   "from": "028",
+   "image": "ep07_the_stumbling_block/10_henry_study.jpg",
+   "card": "Matthew Henry",
+   "prompt": "",
+   "description": "A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.",
+   "at_phrase": "Matthew Henry put it in one sentence."
+  },
+  {
+   "from": "030",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "They could not see themselves",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1."
+  },
+  {
+   "from": "032",
+   "image": "ep01_man_born_blind/11_pharisees.png",
+   "card": "Was every Pharisee like this? No.",
+   "prompt": "",
+   "description": "Teachers seated in rows in a pillared stone hall, from episode 1."
+  },
+  {
+   "from": "032",
+   "image": "ep07_the_stumbling_block/10_henry_study.jpg",
+   "card": "Matthew Henry: there had been a cure",
+   "prompt": "",
+   "description": "A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.",
+   "at_phrase": "And of the ones Jesus called blind guides"
+  },
+  {
+   "from": "033",
+   "image": "ep03_bethsaida/10_there_is_the_lake.png",
+   "card": "They might have seen",
+   "prompt": "",
+   "description": "A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3."
+  },
+  {
+   "from": "034",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "If they had owned it",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1."
+  },
+  {
+   "from": "035",
+   "image": "site_batch2/11_blind_guides.jpg",
+   "card": "Both will fall into a pit",
+   "prompt": "",
+   "description": "A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully."
+  },
+  {
+   "from": "035",
+   "image": "site_batch2/13_gods_people_called_blind.jpg",
+   "card": "The warning is for the people walking behind as well",
+   "prompt": "",
+   "description": "A long line of people walking hand in hand down a valley at dusk.",
+   "at_phrase": "So the warning is for the people walking behind"
+  },
+  {
+   "from": "035",
+   "image": "ep18_blind_guides/15_the_student_and_the_teacher.jpg",
+   "card": "Luke 6:40",
+   "prompt": "",
+   "description": "A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.",
+   "at_phrase": "And in Luke, between the blind man and the beam"
+  },
+  {
+   "from": "037",
+   "image": "ep18_blind_guides/15_the_student_and_the_teacher.jpg",
+   "card": "A student ends up where the teacher leads",
+   "prompt": "",
+   "description": "A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path."
+  },
+  {
+   "from": "037",
+   "image": "site_batch2/09_canes_and_guides.jpg",
+   "card": "Who am I following? And who is following me?",
+   "prompt": "",
+   "description": "A road between olive trees: an old man walks with a tall staff, and ahead of him a man leads a child by the hand.",
+   "at_phrase": "So this study leaves two questions."
+  },
+  {
+   "from": "038",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "The count: who was called blind?",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1."
+  },
+  {
+   "from": "038",
+   "image": "ep18_blind_guides/06_teaching_in_the_temple_courts.jpg",
+   "card": "The scribes and the Pharisees: blind five times in one speech",
+   "prompt": "",
+   "description": "A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.",
+   "at_phrase": "And the scribes and the Pharisees together"
+  },
+  {
+   "from": "038",
+   "image": "ep18_blind_guides/01_the_speck_and_the_beam.jpg",
+   "card": "The man with the beam: a hypocrite, not blind",
+   "prompt": "",
+   "description": "A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.",
+   "at_phrase": "The man with the beam is not called blind."
+  },
+  {
+   "from": "038",
+   "image": "ep05_the_blind_in_the_crowd/06_laid_at_his_feet.png",
+   "card": "And where are the blind people?",
+   "prompt": "",
+   "description": "People set down a stretcher and help others to sit on the ground before the seated figure, from episode 5.",
+   "at_phrase": "And where are the blind people"
+  },
+  {
+   "from": "038",
+   "image": "ep03_bethsaida/01_led_by_the_hand.png",
+   "card": "At Bethsaida",
+   "prompt": "",
+   "description": "Two men walk away from a lakeside village onto open ground, one leading the other by the hand, from episode 3.",
+   "at_phrase": "At Bethsaida."
+  },
+  {
+   "from": "038",
+   "image": "ep02_bartimaeus/01_roadside.png",
+   "card": "On the road at Jericho",
+   "prompt": "",
+   "description": "A man in a ragged cloak sits in the dust beside the road at the edge of Jericho, from episode 2.",
+   "at_phrase": "On the road at Jericho."
+  },
+  {
+   "from": "038",
+   "image": "ep05_the_blind_in_the_crowd/12_they_come_in.png",
+   "card": "In the Temple courts",
+   "prompt": "",
+   "description": "Tables overturned and coins scattered on the paving; through the gap come people led by the hand and on crutches, from episode 5.",
+   "at_phrase": "In the Temple courts."
+  },
+  {
+   "from": "038",
+   "image": "ep03_bethsaida/10_there_is_the_lake.png",
+   "card": "In these chapters, blind people are healed",
+   "prompt": "",
+   "description": "A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.",
+   "at_phrase": "In these chapters, blind people are healed."
+  },
+  {
+   "from": "039",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "Brian",
+   "prompt": "",
+   "description": "Brian's picture: a white cane resting against a church pew."
+  },
+  {
+   "from": "040",
+   "image": "ep18_blind_guides/16_what_will_he_have.jpg",
+   "card": "What will he have?",
+   "prompt": "A present-day family restaurant in the evening, warm lamp light: a middle-aged couple seated side by side at a table, seen from behind, a folded white cane resting on the table beside the man's water glass. A server holding a notepad stands at the table with body turned toward the woman; the server's head is out of the frame. Present-day clothes. No faces shown.",
+   "description": "A present-day restaurant: a couple seated side by side at a table, seen from behind, a folded white cane on the table by the man's glass; a server with a notepad stands turned toward the woman.",
+   "at_phrase": "At a restaurant the server"
+  },
+  {
+   "from": "040",
+   "image": "ep18_blind_guides/17_sweeping_the_whole_path.jpg",
+   "card": "A blind man leading a blind man: I have done it many times",
+   "prompt": "A wide corridor of a present-day training center with daylight from windows along one side: two men in present-day clothes walking away from the viewer. The man in front holds a long white cane out ahead of him, sweeping it in a wide arc across the whole width of the corridor; the second man walks half a step behind him, holding the first man's arm just above the elbow. Both are seen from behind.",
+   "description": "A wide, bright corridor in a present-day training center: two men walk away from us side by side; one holds a long white cane out to the floor ahead, and the other walks close at his shoulder, holding his arm.",
+   "at_phrase": "Now, about a blind man leading a blind man."
+  },
+  {
+   "from": "040",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "I am not always sure of my footing, so I check constantly",
+   "prompt": "",
+   "description": "Brian's picture: a white cane resting against a church pew.",
+   "at_phrase": "That is how I try to make this podcast."
+  },
+  {
+   "from": "040",
+   "image": "ep04_the_ones_who_followed/13_hand_on_his_arm.png",
+   "card": "Wherever they end up, I end up",
+   "prompt": "",
+   "description": "A close view of one person's hand resting on another man's forearm. Only hands and sleeves are shown. From episode 4.",
+   "at_phrase": "When someone guides me"
+  },
+  {
+   "from": "040",
+   "image": "site_batch2/09_canes_and_guides.jpg",
+   "card": "Everyone has hold of somebody's arm",
+   "prompt": "",
+   "description": "A road between olive trees: an old man walks with a tall staff, and ahead of him a man leads a child by the hand.",
+   "at_phrase": "That is true for you too."
+  },
+  {
+   "from": "040",
+   "image": "ep01_man_born_blind/15_blind_guides.png",
+   "card": "He kept that name for men who were sure they could see",
+   "prompt": "",
+   "description": "Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.",
+   "at_phrase": "Jesus never called a blind person a blind guide."
+  },
+  {
+   "from": "040",
+   "image": "site_batch1/16_home.jpg",
+   "card": "I do not see the road, and I do not need to",
+   "prompt": "",
+   "description": "A road climbing from a shadowed valley toward golden hills at sunrise, a single traveller walking up it.",
+   "at_phrase": "I do not see the road"
+  },
+  {
+   "from": "040",
+   "image": "ep17_a_great_light/03_a_great_light.jpg",
+   "card": "I am the light of the world",
+   "prompt": "",
+   "description": "People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light, from episode 17.",
+   "at_phrase": "I have hold of the arm of the One"
+  },
+  {
+   "from": "041",
+   "image": "ep18_blind_guides/hymn_card.jpg",
+   "card": "Holy, Holy, Holy\nWords by Reginald Heber, 1826",
+   "prompt": "",
+   "description": "Hymn card over a country church in England: Holy, Holy, Holy, words by Reginald Heber, 1826."
+  },
+  {
+   "from": "041",
+   "image": "ep07_the_stumbling_block/15_he_knows.jpg",
+   "card": "Though the darkness hide thee",
+   "prompt": "",
+   "description": "Night over quiet hill country, the sky thick with stars, a village asleep with one lamp burning, from episode 7.",
+   "at_phrase": "Holy, holy, holy, though the darkness hide thee."
+  },
+  {
+   "from": "041",
+   "image": "site_batch2/13_gods_people_called_blind.jpg",
+   "card": "The eye of sinful man: a line about everyone",
+   "prompt": "",
+   "description": "A long line of people walking hand in hand down a valley at dusk.",
+   "at_phrase": "The eye of sinful man. That is not"
+  },
+  {
+   "from": "042",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "Next time",
+   "prompt": "",
+   "description": "Brian's picture: a white cane resting against a church pew."
+  },
+  {
+   "from": "043",
+   "image": "ep01_man_born_blind/11_pharisees.png",
+   "card": "Next time: Are we blind too?",
+   "prompt": "",
+   "description": "Teachers seated in rows in a pillared stone hall, from episode 1."
+  },
+  {
+   "from": "043",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "Thank you for listening",
+   "prompt": "",
+   "description": "Brian's picture: a white cane resting against a church pew.",
+   "at_phrase": "Until then"
+  },
+  {
+   "from": "044",
+   "image": "site_batch2/18_picture_front.jpg",
+   "card": "This has been Not By Sight",
+   "prompt": "",
+   "description": "The series picture: a clay lamp burning on a window ledge, the first line of dawn beyond."
+  },
+  {
+   "from": "044",
+   "image": "ep18_blind_guides/hymn_card.jpg",
+   "card": "Holy, Holy, Holy\nWords by Reginald Heber, 1826",
+   "prompt": "",
+   "description": "Hymn card over a country church in England: Holy, Holy, Holy, words by Reginald Heber, 1826.",
+   "at_mix_seconds": 1597.0
+  },
+  {
+   "from": "044",
+   "image": "ep18_blind_guides/18_a_country_church_in_england.jpg",
+   "card": "Holy, Holy, Holy",
+   "prompt": "A small old stone parish church in the English countryside in the 1820s on a bright Sunday morning: a square tower, a yew tree and old gravestones in the churchyard, the door standing open, a few villagers in the dress of that time, small and seen from behind, walking up the path. Green hills beyond.",
+   "description": "A small old stone church in the English countryside in the 1820s on a bright Sunday morning: a square tower, a yew tree, old gravestones, the door open, a few villagers walking up the path, seen from behind.",
+   "at_mix_seconds": 1610.5
+  },
+  {
+   "from": "044",
+   "image": "ep18_blind_guides/14_samuel_and_the_sons_of_jesse.jpg",
+   "card": "Holy, Holy, Holy",
+   "prompt": "",
+   "description": "A courtyard in Bethlehem: an old prophet with white hair and a horn of oil, seen from behind, stands before a row of seven tall young men and their father; far off through the gateway a boy tends sheep on the hill.",
+   "at_mix_seconds": 1622.5
+  },
+  {
+   "from": "044",
+   "image": "ep03_bethsaida/10_there_is_the_lake.png",
+   "card": "Holy, Holy, Holy",
+   "prompt": "",
+   "description": "A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.",
+   "at_mix_seconds": 1634.5
+  },
+  {
+   "from": "044",
+   "image": "ep18_blind_guides/close_card.jpg",
+   "card": "For we walk by faith, not by sight.\n2 Corinthians 5:7\n\nblindnessinthebible.com",
+   "prompt": "",
+   "description": "Closing card: For we walk by faith, not by sight. 2 Corinthians 5:7. blindnessinthebible.com. Lettered over a road climbing toward the sunrise.",
+   "at_mix_seconds": 1646.5
+  }
+ ]
+}

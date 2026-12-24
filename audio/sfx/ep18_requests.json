@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "ep18/lake_shore_stony_light_wind",
+    "seconds": 22,
+    "variants": 2,
+    "influence": 0.5,
+    "loop": true,
+    "prompt": "The edge of a large calm lake in the early morning, small waves lapping gently on a shore of pebbles and stones, a light steady breeze, wide open and quiet, no birds close by, no boats, no footsteps, no voices, no music, no modern sounds, seamless ambient bed",
+    "use": "Under the Narrator's 'Now the second scene' in Galilee: three seconds alone, then low under the lines, out by the end of them."
+  },
+  {
+    "slug": "ep18/temple_court_crowd_murmur",
+    "seconds": 22,
+    "variants": 2,
+    "influence": 0.5,
+    "loop": true,
+    "prompt": "A very large open-air courtyard paved with stone in an ancient city, hundreds of people standing and moving about, a low steady murmur of many voices with no clear words, sandals on stone, robes, a faint echo from high walls and colonnades, daytime, no animals close by, no shouting, no music, no modern sounds, seamless ambient bed",
+    "use": "Under the Narrator's 'That was the other half of episode 5' in the Temple courts, and out before the Reader begins Matthew 23."
+  }
+]

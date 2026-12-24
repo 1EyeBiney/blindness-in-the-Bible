@@ -1,0 +1,452 @@
+{
+ "_comment": "Shot list for EP17a, the short Christmas Eve version of episode 17 for the church screen, 17 December 2026. No new pictures: every still is from the episode 17 set or the shared stills, with a new title card lettered over picture 6 (no episode number). It opens on the title card under the music and ends holding on the single flame, with no closing card.",
+ "style": "Painterly oil-sketch look, visible brushwork, warm natural light, the land and buildings of first-century Judea and Galilee unless the prompt says otherwise. No faces shown close up: people are seen from behind or at a distance. No text or lettering anywhere. Calm and reverent, never frightening or graphic. 16:9.",
+ "shots": [
+  {
+   "from": "001",
+   "image": "ep17a_a_great_light/title_card.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "Title card: A great light, Not By Sight, Isaiah 9:2 and John 8:12, lettered over the shepherds' fields at night."
+  },
+  {
+   "from": "001",
+   "image": "ep17_a_great_light/01_the_church_before_the_service.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "A small plain church on a winter afternoon before the service, seen from the back row: empty pews, a lectern, unlit candles on the windowsills, a wreath, nobody there."
+  },
+  {
+   "from": "001",
+   "image": "ep17_a_great_light/18_candles_on_christmas_eve.jpg",
+   "card": "I watched it many times",
+   "prompt": "",
+   "description": "A small church on Christmas Eve with the lights off, seen from the back: the congregation standing in the pews from behind, every person holding a small lit candle, hundreds of flames filling the dark room with gold light.",
+   "at_phrase": "I watched it many times"
+  },
+  {
+   "from": "001",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "I take part in it with you",
+   "prompt": "",
+   "description": "Brian's picture.",
+   "at_phrase": "I take part in it with you"
+  },
+  {
+   "from": "002",
+   "image": "site_batch2/18_picture_front.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "The series picture: a clay lamp burning on a windowsill, a dark land at dusk beyond it."
+  },
+  {
+   "from": "002",
+   "image": "ep03_bethsaida/06_shore_and_nets.png",
+   "card": "The country around the Sea of Galilee",
+   "prompt": "",
+   "description": "The shore of the Sea of Galilee, boats and nets, from episode 3.",
+   "at_phrase": "The country around the Sea of Galilee"
+  },
+  {
+   "from": "002",
+   "image": "ep17_a_great_light/02_marched_away_from_galilee.jpg",
+   "card": "When the armies of Assyria",
+   "prompt": "",
+   "description": "A long line of people with bundles walking away across a plain toward far northern mountains at dusk, soldiers with spears alongside, all seen from far behind.",
+   "at_phrase": "When the armies of Assyria"
+  },
+  {
+   "from": "003",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "A great light",
+   "prompt": "",
+   "description": "The scroll: Scripture being read."
+  },
+  {
+   "from": "003",
+   "image": "ep17_a_great_light/03_a_great_light.jpg",
+   "card": "The people walking in darkness",
+   "prompt": "",
+   "description": "People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.",
+   "at_phrase": "The people walking in darkness"
+  },
+  {
+   "from": "004",
+   "image": "ep17_a_great_light/02_marched_away_from_galilee.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "A long line of people with bundles walking away across a plain toward far northern mountains at dusk, soldiers with spears alongside, all seen from far behind."
+  },
+  {
+   "from": "004",
+   "image": "ep17_a_great_light/03_a_great_light.jpg",
+   "card": "The land that went into the dark early",
+   "prompt": "",
+   "description": "People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.",
+   "at_phrase": "The land that went into the dark early"
+  },
+  {
+   "from": "004",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "Now two words from that verse",
+   "prompt": "",
+   "description": "The scroll: Scripture being read.",
+   "at_phrase": "Now two words from that verse"
+  },
+  {
+   "from": "004",
+   "image": "ep14_the_voice_in_the_night/01_the_lamp_in_the_dark_house.jpg",
+   "card": "Start with the darkness.",
+   "prompt": "",
+   "description": "A dark stone room with one small lamp, from episode 14.",
+   "at_phrase": "Start with the darkness."
+  },
+  {
+   "from": "004",
+   "image": "site_batch2/18_picture_front.jpg",
+   "card": "The light is",
+   "prompt": "",
+   "description": "The series picture: a clay lamp burning on a windowsill, a dark land at dusk beyond it.",
+   "at_phrase": "The light is"
+  },
+  {
+   "from": "004",
+   "image": "site_batch2/13_gods_people_called_blind.jpg",
+   "card": "Now go back to one word on that list",
+   "prompt": "",
+   "description": "A long line of people walking hand in hand down a valley at dusk.",
+   "at_phrase": "Now go back to one word on that list"
+  },
+  {
+   "from": "005",
+   "image": "ep17_a_great_light/06_shepherds_keeping_watch.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge."
+  },
+  {
+   "from": "005",
+   "image": "ep17_a_great_light/07_the_glory_shone_around.jpg",
+   "card": "An angel of the Lord stood before them",
+   "prompt": "",
+   "description": "The same fields flooded with a great golden-white light from above: the shepherds, seen from behind, down on their knees and shielding their eyes, long shadows behind them, the sheep lit bright. No angel is pictured, only the light.",
+   "at_phrase": "An angel of the Lord stood before them"
+  },
+  {
+   "from": "005",
+   "image": "ep07_the_stumbling_block/10_henry_study.jpg",
+   "card": "Matthew Henry, three hundred years ago",
+   "prompt": "",
+   "description": "Matthew Henry at his desk, from episode 7.",
+   "at_phrase": "Matthew Henry, three hundred years ago"
+  },
+  {
+   "from": "005",
+   "image": "ep01_man_born_blind/11_pharisees.png",
+   "card": "The angel, he wrote",
+   "prompt": "",
+   "description": "Teachers seated in rows in a stone hall, from episode 1.",
+   "at_phrase": "The angel, he wrote"
+  },
+  {
+   "from": "005",
+   "image": "ep17_a_great_light/06_shepherds_keeping_watch.jpg",
+   "card": "but to a company of poor shepherds",
+   "prompt": "",
+   "description": "Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.",
+   "at_seconds": 43.5
+  },
+  {
+   "from": "006",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "A great light",
+   "prompt": "",
+   "description": "The scroll: Scripture being read."
+  },
+  {
+   "from": "006",
+   "image": "ep17_a_great_light/08_shepherds_at_the_manger.jpg",
+   "card": "So they hurried off",
+   "prompt": "",
+   "description": "The stable doorway from outside at night: three shepherds from behind, kneeling on their staffs, looking in at the lamplit manger and the baby, the woman seated beside it turned away, stars over the roof.",
+   "at_phrase": "So they hurried off"
+  },
+  {
+   "from": "006",
+   "image": "ep17_a_great_light/05_the_manger.jpg",
+   "card": "But Mary treasured up",
+   "prompt": "",
+   "description": "A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.",
+   "at_phrase": "But Mary treasured up"
+  },
+  {
+   "from": "006",
+   "image": "ep17_a_great_light/06_shepherds_keeping_watch.jpg",
+   "card": "The shepherds returned",
+   "prompt": "",
+   "description": "Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.",
+   "at_phrase": "The shepherds returned"
+  },
+  {
+   "from": "007",
+   "image": "ep17_a_great_light/08_shepherds_at_the_manger.jpg",
+   "card": "They believed it and they went",
+   "prompt": "",
+   "description": "The stable doorway from outside at night: three shepherds from behind, kneeling on their staffs, looking in at the lamplit manger and the baby, the woman seated beside it turned away, stars over the roof.",
+   "at_phrase": "They believed it and they went"
+  },
+  {
+   "from": "007",
+   "image": "ep17_a_great_light/06_shepherds_keeping_watch.jpg",
+   "card": "Then they spread the word",
+   "prompt": "",
+   "description": "Fields outside a hill town on a dark night full of stars, no fire: sheep lying close as pale shapes, three or four shepherds with staffs keeping watch as dark shapes seen from behind, the town a dark outline on the ridge.",
+   "at_phrase": "Then they spread the word"
+  },
+  {
+   "from": "008",
+   "image": "ep17_a_great_light/05_the_manger.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows."
+  },
+  {
+   "from": "008",
+   "image": "ep01_man_born_blind/03_temple_court.png",
+   "card": "Some weeks later",
+   "prompt": "",
+   "description": "The Temple court in Jerusalem, from episode 1.",
+   "at_phrase": "Some weeks later"
+  },
+  {
+   "from": "009",
+   "image": "ep01_man_born_blind/04_scripture.png",
+   "card": "A great light",
+   "prompt": "",
+   "description": "The scroll: Scripture being read."
+  },
+  {
+   "from": "009",
+   "image": "ep01_man_born_blind/03_temple_court.png",
+   "card": "Led by the Spirit",
+   "prompt": "",
+   "description": "The Temple court in Jerusalem, from episode 1.",
+   "at_phrase": "Led by the Spirit"
+  },
+  {
+   "from": "009",
+   "image": "ep17_a_great_light/09_simeon_in_the_temple.jpg",
+   "card": "And when the parents brought in the child",
+   "prompt": "",
+   "description": "A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.",
+   "at_phrase": "And when the parents brought in the child"
+  },
+  {
+   "from": "010",
+   "image": "ep01_man_born_blind/03_temple_court.png",
+   "card": "Everyone in the Temple that day",
+   "prompt": "",
+   "description": "The Temple court in Jerusalem, from episode 1.",
+   "at_phrase": "Everyone in the Temple that day"
+  },
+  {
+   "from": "010",
+   "image": "ep17_a_great_light/09_simeon_in_the_temple.jpg",
+   "card": "Simeon, though, saw who He was",
+   "prompt": "",
+   "description": "A sunlit court of the Temple: an old white-haired man, seen from behind, lifting a small wrapped baby in both arms toward the light, a young couple standing near him from behind, the man holding a cage with two doves.",
+   "at_phrase": "Simeon, though, saw who He was"
+  },
+  {
+   "from": "011",
+   "image": "ep04_the_ones_who_followed/07_capernaum.png",
+   "card": "When the time came",
+   "prompt": "",
+   "description": "Capernaum on the shore of the Sea of Galilee, from episode 4.",
+   "at_phrase": "When the time came"
+  },
+  {
+   "from": "011",
+   "image": "ep17_a_great_light/02_marched_away_from_galilee.jpg",
+   "card": "The land that went dark first.",
+   "prompt": "",
+   "description": "A long line of people with bundles walking away across a plain toward far northern mountains at dusk, soldiers with spears alongside, all seen from far behind.",
+   "at_phrase": "The land that went dark first."
+  },
+  {
+   "from": "011",
+   "image": "ep04_the_ones_who_followed/07_capernaum.png",
+   "card": "Isaiah had said",
+   "prompt": "",
+   "description": "Capernaum on the shore of the Sea of Galilee, from episode 4.",
+   "at_phrase": "Isaiah had said"
+  },
+  {
+   "from": "011",
+   "image": "site_batch2/17_eyes_opened.jpg",
+   "card": "Jesus made His home there",
+   "prompt": "",
+   "description": "A man standing to read from a scroll in a small synagogue.",
+   "at_phrase": "Jesus made His home there"
+  },
+  {
+   "from": "011",
+   "image": "ep17_a_great_light/03_a_great_light.jpg",
+   "card": "On the land that went into the dark first",
+   "prompt": "",
+   "description": "People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.",
+   "at_phrase": "On the land that went into the dark first"
+  },
+  {
+   "from": "011",
+   "image": "ep01_man_born_blind/03_temple_court.png",
+   "card": "Then, in Jerusalem",
+   "prompt": "",
+   "description": "The Temple court in Jerusalem, from episode 1.",
+   "at_phrase": "Then, in Jerusalem"
+  },
+  {
+   "from": "011",
+   "image": "ep17_a_great_light/16_the_temple_lamps.jpg",
+   "card": "All that week",
+   "prompt": "",
+   "description": "The Temple courts at night during the feast: four enormous golden lampstands taller than a house with bowls of fire at the top, their blaze on white marble walls and on a crowd of small figures below, a black sky above.",
+   "at_phrase": "All that week"
+  },
+  {
+   "from": "013",
+   "image": "ep17_a_great_light/03_a_great_light.jpg",
+   "card": "A great light",
+   "prompt": "",
+   "description": "People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road."
+  },
+  {
+   "from": "013",
+   "image": "ep17_a_great_light/17_augustine_at_hippo.jpg",
+   "card": "One more voice.",
+   "prompt": "",
+   "description": "A plain Roman church in North Africa about the year 400: an older bishop in a pale robe seated with an open book on his knees, seen from behind, speaking to a standing crowd that fills the nave, sunlight from high windows.",
+   "at_phrase": "One more voice."
+  },
+  {
+   "from": "013",
+   "image": "ep14_the_voice_in_the_night/01_the_lamp_in_the_dark_house.jpg",
+   "card": "Looking back, he called those years darkness",
+   "prompt": "",
+   "description": "A dark stone room with one small lamp, from episode 14.",
+   "at_phrase": "Looking back, he called those years darkness"
+  },
+  {
+   "from": "013",
+   "image": "ep17_a_great_light/17_augustine_at_hippo.jpg",
+   "card": "Later, as a bishop",
+   "prompt": "",
+   "description": "A plain Roman church in North Africa about the year 400: an older bishop in a pale robe seated with an open book on his knees, seen from behind, speaking to a standing crowd that fills the nave, sunlight from high windows.",
+   "at_phrase": "Later, as a bishop"
+  },
+  {
+   "from": "013",
+   "image": "site_batch2/12_eyes_that_cannot_see.jpg",
+   "card": "And Augustine, a man who could see",
+   "prompt": "",
+   "description": "Men standing together in a lamplit room, turned toward a figure who gestures to them: eyes that cannot see.",
+   "at_phrase": "And Augustine, a man who could see"
+  },
+  {
+   "from": "013",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "Now, Brian.",
+   "prompt": "",
+   "description": "Brian's picture.",
+   "at_phrase": "Now, Brian."
+  },
+  {
+   "from": "014",
+   "image": "ep11_the_last_thing_he_saw/01_closed_door.jpg",
+   "card": "Darkness is not knowing.",
+   "prompt": "",
+   "description": "A closed wooden door at the end of a dim passage, from episode 11.",
+   "at_phrase": "Darkness is not knowing."
+  },
+  {
+   "from": "014",
+   "image": "site_batch2/13_gods_people_called_blind.jpg",
+   "card": "That is the darkness Isaiah meant",
+   "prompt": "",
+   "description": "A long line of people walking hand in hand down a valley at dusk.",
+   "at_phrase": "That is the darkness Isaiah meant"
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/05_the_manger.jpg",
+   "card": "Then one night in Bethlehem",
+   "prompt": "",
+   "description": "A stone stable at night seen from the doorway: a baby wrapped in cloth bands in a feeding trough of straw, a woman kneeling and a man standing beside it, both from behind, one small lamp, an ox and a donkey in the shadows.",
+   "at_phrase": "Then one night in Bethlehem"
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/03_a_great_light.jpg",
+   "card": "He walked into the room",
+   "prompt": "",
+   "description": "People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light breaking over the ridge and spilling down the road.",
+   "at_phrase": "He walked into the room"
+  },
+  {
+   "from": "014",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "Now, I follow Him",
+   "prompt": "",
+   "description": "Brian's picture.",
+   "at_phrase": "Now, I follow Him"
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/14_one_flame_in_the_dark.jpg",
+   "card": "John says the Light shines",
+   "prompt": "",
+   "description": "One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.",
+   "at_phrase": "John says the Light shines"
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/19_the_empty_chair.jpg",
+   "card": "There is still plenty of dark",
+   "prompt": "",
+   "description": "A table set for a Christmas meal in a modest home, one candle burning in the middle, and one chair left empty and pushed in. Nobody in the picture.",
+   "at_phrase": "There is still plenty of dark"
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/14_one_flame_in_the_dark.jpg",
+   "card": "And John says the dark does not win.",
+   "prompt": "",
+   "description": "One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.",
+   "at_phrase": "And John says the dark does not win."
+  },
+  {
+   "from": "014",
+   "image": "ep01_man_born_blind/05_brian.png",
+   "card": "So here I am",
+   "prompt": "",
+   "description": "Brian's picture.",
+   "at_phrase": "So here I am"
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/18_candles_on_christmas_eve.jpg",
+   "card": "So do something for me tonight.",
+   "prompt": "",
+   "description": "A small church on Christmas Eve with the lights off, seen from the back: the congregation standing in the pews from behind, every person holding a small lit candle, hundreds of flames filling the dark room with gold light.",
+   "at_phrase": "So do something for me tonight."
+  },
+  {
+   "from": "014",
+   "image": "ep17_a_great_light/14_one_flame_in_the_dark.jpg",
+   "card": "I will not see one flame",
+   "prompt": "",
+   "description": "One small clay lamp with a steady flame on a stone ledge, deep darkness on every side, the flame lighting a small circle of stone and nothing else.",
+   "at_phrase": "I will not see one flame"
+  }
+ ]
+}

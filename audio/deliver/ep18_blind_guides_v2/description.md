@@ -1,0 +1,145 @@
+# ep18_blind_guides_v2: shots and credits
+
+Each still, with its written description (for blind viewers and for the record):
+
+- 00:00  A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.
+- 00:14  Teachers seated in rows in a pillared stone hall, from episode 1.
+- 00:28  Brian's picture: a white cane resting against a church pew.
+- 00:43  A photograph treated to match the paintings: Brian as a young sailor in Navy whites, from the years when he could see.
+- 00:58  Brian's picture: a white cane resting against a church pew.
+- 01:10  Title card: Not By Sight, Episode 18: Blind guides, lettered over a line of people following one man toward a washed-out gully.
+- 01:32  The series picture: a clay lamp burning on a window ledge, the first line of dawn beyond.
+- 01:37  People picking their way along a ruined street, each with a hand on the broken walls.
+- 01:42  A long line of people walking hand in hand down a valley at dusk.
+- 01:53  The series picture: a clay lamp burning on a window ledge, the first line of dawn beyond.
+- 02:18  A figure in a plain robe, seen from behind, speaks to a crowd on a hillside, from episode 6.
+- 02:34  A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.
+- 02:43  A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.
+- 02:49  A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.
+- 03:15  A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.
+- 03:36  A figure in a plain robe, seen from behind, speaks to a crowd on a hillside, from episode 6.
+- 03:45  A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.
+- 03:57  A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.
+- 04:10  A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.
+- 04:20  Boats drawn up on a gravel shore of the Sea of Galilee, nets spread to dry, from episode 3.
+- 04:33  Thousands of people camped on an open hillside above the lake at dusk, from episode 5.
+- 04:43  A fishing boat on open water with a dozen men aboard, from episode 3.
+- 04:51  People hurry down to a boat that has just landed, one man guiding a friend by the arm, from episode 3.
+- 05:00  A road along the Sea of Galilee: five men in fine robes and prayer shawls, seen from behind, walk toward a fishing town, a servant leading a loaded donkey behind them, fishermen turning to watch.
+- 05:06  The episode map: Capernaum in gold on the Sea of Galilee, the plain of Gennesaret just down the shore, a line running south to Jerusalem about eighty miles away, Tyre and Sidon on the coast to the north-west.
+- 05:43  A crowd of older men in long robes and prayer shawls in a stone hall, seen from behind, one holding an open scroll: the scribes, from episode 17.
+- 05:58  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 06:15  A room in a Roman house in the first century: a man in a plain tunic sits writing at a low table. Josephus, from episode 7.
+- 06:27  Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.
+- 07:00  Fishermen in worn tunics sit on the ground in the shade of a boat, seen from behind, sharing bread and dried fish with their bare hands; a few men in fine robes stand at a distance, watching.
+- 07:11  A road along the Sea of Galilee: five men in fine robes and prayer shawls, seen from behind, walk toward a fishing town, a servant leading a loaded donkey behind them, fishermen turning to watch.
+- 07:23  Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.
+- 07:30  An older couple stand close together in a doorway, heads lowered, from episode 1.
+- 07:38  Inside a poor stone house an old man and an old woman, seen from behind, sit at a bare table with an empty bowl; through the open door a well-dressed man walks away up the street carrying a heavy purse.
+- 07:57  The open scroll in warm light.
+- 08:11  Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.
+- 08:19  An older couple stand close together in a doorway, heads lowered, from episode 1.
+- 08:32  Inside a poor stone house an old man and an old woman, seen from behind, sit at a bare table with an empty bowl; through the open door a well-dressed man walks away up the street carrying a heavy purse.
+- 08:53  An older couple stand close together in a doorway, heads lowered, from episode 1.
+- 08:57  A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.
+- 09:07  A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.
+- 09:14  A crowd on a green hillside in Galilee around a figure in a plain robe, seen from behind, from episode 6.
+- 09:32  Two disciples lean in to speak to Jesus as they walk, seen from behind, from episode 2.
+- 09:46  A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.
+- 09:55  Fishermen in worn tunics sit on the ground in the shade of a boat, seen from behind, sharing bread and dried fish with their bare hands; a few men in fine robes stand at a distance, watching.
+- 10:09  Men in prayer shawls argue with raised hands in a town square, from episode 4.
+- 10:26  Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.
+- 10:33  Fishermen in worn tunics sit on the ground in the shade of a boat, seen from behind, sharing bread and dried fish with their bare hands; a few men in fine robes stand at a distance, watching.
+- 10:44  Men in prayer shawls argue with raised hands in a town square, from episode 4.
+- 11:00  Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.
+- 11:05  Two disciples lean in to speak to Jesus as they walk, seen from behind, from episode 2.
+- 11:12  A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.
+- 11:31  The open scroll in warm light.
+- 11:49  A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.
+- 11:52  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 12:01  The episode map: Capernaum in gold on the Sea of Galilee, the plain of Gennesaret just down the shore, a line running south to Jerusalem about eighty miles away, Tyre and Sidon on the coast to the north-west.
+- 12:09  A figure in a plain robe sits on a rock at the top of a hill, seen from behind, a long line of people climbing toward him, from episode 5.
+- 12:17  People set down a stretcher and help others to sit on the ground before the seated figure, from episode 5.
+- 12:21  Thousands of people camped on an open hillside above the lake at dusk, from episode 5.
+- 12:28  Two men walk away from a lakeside village onto open ground, one leading the other by the hand, from episode 3.
+- 12:39  A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.
+- 12:50  A stepped street in Jerusalem full of people, climbing toward the white and gold Temple; a man stoops to put a coin in a beggar's bowl.
+- 12:57  A crowd on the Jericho road stands still, turned toward one figure at its centre; at the edge a beggar begins to rise. From episode 2.
+- 13:07  The outer court of the Temple as a market: money changers at small tables, cages of doves, sheep, from episode 5.
+- 13:20  Tables overturned and coins scattered on the paving; through the gap come people led by the hand and on crutches, from episode 5.
+- 13:25  Children in the Temple court, seen from behind with arms raised, shouting; at the far side a few robed elders watch, from episode 5.
+- 13:37  The Temple's outer court, crowded with pilgrims, from episode 1.
+- 13:47  A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.
+- 14:15  The open scroll in warm light.
+- 14:30  The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.
+- 14:59  The great altar in the Temple court, built of rough stones with a ramp, a thin column of smoke rising; at the foot of the ramp a worshipper, seen from behind, hands a basket to a priest in white.
+- 15:21  The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.
+- 15:26  Night over quiet hill country, the sky thick with stars, a village asleep with one lamp burning, from episode 7.
+- 15:33  A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.
+- 15:40  The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.
+- 15:52  The great altar in the Temple court, built of rough stones with a ramp, a thin column of smoke rising; at the foot of the ramp a worshipper, seen from behind, hands a basket to a priest in white.
+- 15:59  A small boy in a village lane, seen from behind, talks to a friend; behind his back, where the friend cannot see, two of his fingers are crossed.
+- 16:07  The front of the Temple seen from the court below: a towering white marble front with great golden doors and gold plating blazing in the sun, small figures on the steps.
+- 16:23  A table in a sunlit courtyard: green mint leaves, feathery dill and tiny brown cumin seeds, each sorted into ten little piles in a row, and a pair of hands moving one pile of each into a clay dish.
+- 16:36  A field at sunset after the harvest: a landowner, seen from behind, counts coins into a worker's hand, from episode 7.
+- 16:47  A courtyard: in front, a pair of hands pours wine through a square of fine cloth stretched over a cup, straining it with great care; behind, filling the gateway, stands a large camel.
+- 16:54  A table in a sunlit courtyard: green mint leaves, feathery dill and tiny brown cumin seeds, each sorted into ten little piles in a row, and a pair of hands moving one pile of each into a clay dish.
+- 17:14  A field at sunset after the harvest: a landowner, seen from behind, counts coins into a worker's hand, from episode 7.
+- 17:36  A courtyard: in front, a pair of hands pours wine through a square of fine cloth stretched over a cup, straining it with great care; behind, filling the gateway, stands a large camel.
+- 17:58  A cup and a dish on a stone shelf by a window, polished and gleaming on the outside; the cup is tilted toward us, and inside it is dark and crusted with old dregs.
+- 18:30  A hillside outside the walls of Jerusalem in spring sunshine: a row of rock-cut tombs freshly whitewashed, brilliant white against grass and wild flowers; a man with a bucket and brush, small and seen from behind, paints the last one.
+- 18:41  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 18:51  A cup and a dish on a stone shelf by a window, polished and gleaming on the outside; the cup is tilted toward us, and inside it is dark and crusted with old dregs.
+- 19:01  A hillside outside the walls of Jerusalem in spring sunshine: a row of rock-cut tombs freshly whitewashed, brilliant white against grass and wild flowers; a man with a bucket and brush, small and seen from behind, paints the last one.
+- 19:06  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 19:16  Two hands held up over a stone basin while water is poured over them from a small clay jug, the water running down to the wrists. Only hands and sleeves are shown.
+- 19:23  A table in a sunlit courtyard: green mint leaves, feathery dill and tiny brown cumin seeds, each sorted into ten little piles in a row, and a pair of hands moving one pile of each into a clay dish.
+- 19:28  A hillside outside the walls of Jerusalem in spring sunshine: a row of rock-cut tombs freshly whitewashed, brilliant white against grass and wild flowers; a man with a bucket and brush, small and seen from behind, paints the last one.
+- 19:35  A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.
+- 19:45  An older couple stand close together in a doorway, heads lowered, from episode 1.
+- 19:58  A courtyard in Bethlehem: an old prophet with white hair and a horn of oil, seen from behind, stands before a row of seven tall young men and their father; far off through the gateway a boy tends sheep on the hill.
+- 20:26  A cup and a dish on a stone shelf by a window, polished and gleaming on the outside; the cup is tilted toward us, and inside it is dark and crusted with old dregs.
+- 20:33  A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.
+- 20:43  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 20:55  Teachers seated in rows in a pillared stone hall, from episode 1.
+- 21:10  A minister's study in England in the early 1700s: a heavy writing desk by a tall window, a quill and open books. Matthew Henry's study, from episode 7.
+- 21:16  A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.
+- 21:26  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 21:37  A line of people follows one man along a hillside path; a few steps ahead of him the path has fallen away into a deep washed-out gully.
+- 21:55  A long line of people walking hand in hand down a valley at dusk.
+- 21:59  A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.
+- 22:17  A footpath climbing through olive trees in evening light: an older teacher in a long robe walks ahead and a young student follows a step behind him, both seen from behind, their shadows long on the path.
+- 22:24  A road between olive trees: an old man walks with a tall staff, and ahead of him a man leads a child by the hand.
+- 22:35  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 22:45  A court of the Temple in morning light: a figure in a plain robe, seen from behind, speaks with one hand raised to a large crowd; at one side, in the shade of the columns, teachers in fine robes stand apart with folded arms.
+- 22:52  A carpenter's yard: a huge rough roof timber lying across two trestles, and on the workbench in front of it one tiny splinter of wood beside a mallet.
+- 23:01  People set down a stretcher and help others to sit on the ground before the seated figure, from episode 5.
+- 23:06  Two men walk away from a lakeside village onto open ground, one leading the other by the hand, from episode 3.
+- 23:08  A man in a ragged cloak sits in the dust beside the road at the edge of Jericho, from episode 2.
+- 23:10  Tables overturned and coins scattered on the paving; through the gap come people led by the hand and on crutches, from episode 5.
+- 23:17  A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.
+- 23:25  Brian's picture: a white cane resting against a church pew.
+- 23:46  A present-day restaurant: a couple seated side by side at a table, seen from behind, a folded white cane on the table by the man's glass; a server with a notepad stands turned toward the woman.
+- 23:52  A wide, bright corridor in a present-day training center: two men walk away from us side by side; one holds a long white cane out to the floor ahead, and the other walks close at his shoulder, holding his arm.
+- 24:15  Brian's picture: a white cane resting against a church pew.
+- 24:22  A close view of one person's hand resting on another man's forearm. Only hands and sleeves are shown. From episode 4.
+- 24:33  A road between olive trees: an old man walks with a tall staff, and ahead of him a man leads a child by the hand.
+- 24:37  Men in striped prayer shawls, seen from behind, walking away down a narrow stone street, from episode 1.
+- 24:48  A road climbing from a shadowed valley toward golden hills at sunrise, a single traveller walking up it.
+- 24:51  People walking a dark road through the hills at night, seen from behind, and ahead of them a great warm light, from episode 17.
+- 24:58  Hymn card over a country church in England: Holy, Holy, Holy, words by Reginald Heber, 1826.
+- 25:14  Night over quiet hill country, the sky thick with stars, a village asleep with one lamp burning, from episode 7.
+- 25:34  A long line of people walking hand in hand down a valley at dusk.
+- 25:48  Brian's picture: a white cane resting against a church pew.
+- 25:51  Teachers seated in rows in a pillared stone hall, from episode 1.
+- 26:03  Brian's picture: a white cane resting against a church pew.
+- 26:07  The series picture: a clay lamp burning on a window ledge, the first line of dawn beyond.
+- 26:37  Hymn card over a country church in England: Holy, Holy, Holy, words by Reginald Heber, 1826.
+- 26:50  A small old stone church in the English countryside in the 1820s on a bright Sunday morning: a square tower, a yew tree, old gravestones, the door open, a few villagers walking up the path, seen from behind.
+- 27:02  A courtyard in Bethlehem: an old prophet with white hair and a horn of oil, seen from behind, stands before a row of seven tall young men and their father; far off through the gateway a boy tends sheep on the hill.
+- 27:14  A man stands on the grass with his back to us, arms lifted a little, looking out at the whole lake in clear light, from episode 3.
+- 27:26  Closing card: For we walk by faith, not by sight. 2 Corinthians 5:7. blindnessinthebible.com. Lettered over a road climbing toward the sunrise.
+
+Scripture quotations are from the Holy Bible, Berean Standard Bible, BSB, public domain.
+Scenes introduced with the word 'imagine' are our own. Voices generated with ElevenLabs; mix by Brian Clark.
+Original music by Brian Clark, made with Suno. All rights held by the author.

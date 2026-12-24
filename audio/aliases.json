@@ -41,5 +41,9 @@
   "ep17_a_great_light_v2": {
     "002": "selected/ep13_i_know_my_son_v2/section_1/007_narrator.mp3",
     "067": "selected/ep11_the_last_thing_he_saw_v2/section_1/050_narrator.mp3"
+  },
+  "ep18_blind_guides_v2": {
+    "004": "selected/ep13_i_know_my_son_v2/section_1/007_narrator.mp3",
+    "044": "selected/ep11_the_last_thing_he_saw_v2/section_1/050_narrator.mp3"
   }
 }
