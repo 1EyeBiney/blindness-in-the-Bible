@@ -206,7 +206,7 @@ ARE_WE_BLIND_TOO = {
         that has grown hard.""",
         """The oldest scene is in Isaiah chapter 6. "In the year that King Uzziah died", more than seven hundred
         years before Jesus, Isaiah saw the Lord seated on a throne. He heard Him ask who would go, and he said,
-        "Here am I. Send me!" The message he was given is about a calloused heart. The New Testament quotes it
+        "Here am I. Send me!" The errand he was given is about a calloused heart. The New Testament quotes it
         in all four Gospels and in Acts.""",
         """The second scene is beside the Sea of Galilee, in the north of the country. In Matthew it follows a
         clash. A man who was blind and could not speak was brought to Jesus, and He healed him. That man is in
@@ -298,7 +298,7 @@ ARE_WE_BLIND_TOO = {
                 said, "If only you had known on this day what would bring you peace! But now it is hidden from
                 your eyes.\"""")),
             ("Is there a way back?", _t(
-                """Each of these hard passages has something after the hard part. Isaiah's chapter ends with a stump and a holy
+                """Several of these hard passages have something after the hard part. Isaiah's chapter ends with a stump and a holy
                 seed. John's summing up has the word "Nevertheless" in it: "Nevertheless, many of the leaders
                 believed in Him." Later, in that same city, Acts says "a great number of priests became obedient
                 to the faith". Mark calls the disciples' hearts hardened, and yet Jesus later sent the eleven out to make disciples of all nations. Through Ezekiel God makes a promise to His people in exile: "I will
@@ -310,7 +310,7 @@ ARE_WE_BLIND_TOO = {
         this man is a sinner." He answers, "Whether He is a sinner I do not know. There is one thing I do know: I
         was blind, but now I see!" Later, when Jesus finds him, the man asks a question: "Who is He, Sir?" And
         then, "Tell me so that I may believe in Him." He does not know, he says so, and he asks to be told. And he is told.""",
-        """Now put the disciples beside the Pharisees. Mark uses the same Greek word, hardened, for the hearts of the disciples that John uses in "hardened their hearts". And Jesus asks the disciples about eyes that do not see and ears that do not hear. That is the language of the prophets (Jeremiah 5:21), and close to Isaiah's message. So a hard heart is not
+        """Now put the disciples beside the Pharisees. Mark uses the same Greek word, hardened, for the hearts of the disciples that John uses in "hardened their hearts". And Jesus asks the disciples about eyes that do not see and ears that do not hear. That is the language of the prophets (Jeremiah 5:21), and close to the words Isaiah was given. So a hard heart is not
         something only His enemies had.""",
         """What is different about the disciples? In these passages, they keep coming back and asking. After the
         sower, "they asked Him about the parable". After another story they say, "Explain to us the parable of
@@ -326,8 +326,8 @@ ARE_WE_BLIND_TOO = {
         company Jesus kept, and He answered, "It is not the healthy who need a doctor, but the sick." A man who
         is sure he is well does not send for the doctor. Read John 9:41 again with that in mind. The guilt is
         tied to the claim: "since you claim you can see". The man born blind made no such claim.""",
-        """So the page comes round to something simple. In these passages the people who say they do not know,
-        and ask, are the ones who are told. Jesus put it as a promise: "Ask, and it will be given to you; seek,
+        """So the page comes round to something simple. The man born blind said he did not know. He asked, and he
+        was told. The disciples asked, and He explained. Jesus made a promise about asking: "Ask, and it will be given to you; seek,
         and you will find; knock, and the door will be opened to you.\""""),
     "assumes": _t("""John 9:41 has something to say about blindness and blame. If they were
                   blind, Jesus says, they "would not be guilty of sin". As this page reads it, He takes real blindness as the picture of a thing nobody can be blamed for. The chapter began the same way. The disciples asked whose sin
@@ -694,7 +694,7 @@ ARE_WE_BLIND_TOO["place_and_time"] = [
     _pt(""""For this reason they were unable to believe." Augustine preached on that sentence more than three hundred years after John wrote it, and he did not pretend it was easy. His first answer was short: "But if I am
         asked why they could not, I reply at once, because they would not". His second was about what it means
         for God to blind anyone: "For God thus blinds and hardens, simply by letting alone and withdrawing His
-        aid". Then he said he could go no further. "This is too high for my stature, and too strong for my strength", he said, and
+        aid". But why one person is left and another is helped, he would not try to say. "This is too high for my stature, and too strong for my strength", he said, and
         "God forbid that I should not be still more ready to learn than to teach.\"""",
         f"{AUG}, Tractate LIII.", AU),
     _pt("""Matthew Henry began the same way: "This is a hard saying, who can explain it?" On Isaiah 6 he gives an
@@ -704,7 +704,7 @@ ARE_WE_BLIND_TOO["place_and_time"] = [
         his own heart". But the old books also notice that the sentence in Isaiah falls on a nation and not on
         any one person. Delitzsch says it "did not preclude the possibility of the salvation of individuals".
         Henry says the remnant in the chapter's last verse was enough to keep "a door of hope open to particular persons; for each one might say, Why may not I be
-        of that remnant?\"""",
+        of that remnant?" In today's words: why couldn't I be one of those?""",
         f"{HENRY}, on John 12, Isaiah 6 and Matthew 13; {DELITZSCH}, volume 1, on Isaiah 6:10.", H5, H4, D1),
     _pt("""The man born blind paid for his answers. John says, "they threw him out". Edersheim describes what a ban
         from the synagogue could mean. In one form, "as if he were a leper, people would keep at a distance

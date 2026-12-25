@@ -473,7 +473,29 @@ SPIRITUAL_PICTURES = {
         {"slot": "banner", "source": "ep01_man_born_blind/11_pharisees.png", "name": "spiritual-are-we-blind-too-banner",
          "alt": "A pillared stone hall with light slanting down from a high window. One man stands in the middle of "
                 "the floor, seen from behind, facing rows of seated teachers in prayer shawls.",
-         "caption": "Are we blind too? From John 9:40." + IMAGINED},
+         "caption": "Are we blind too? From John 9:40. The pictures on this page are paintings made for the "
+                    "episode. They are imagined, not records."},
+        {"slot": "around", "source": "ep19_are_we_blind_too/06_teaching_from_the_boat.jpg", "name": "spiritual-are-we-blind-too-boat",
+         "crop": (0, 0, 2720, 1530),
+         "alt": "The stony shore of a wide lake with hills beyond. A man sits in a small wooden boat a little way "
+                "out on the water. A large crowd stands and sits along the water's edge, facing him.",
+         "caption": "So many people came that He got into a boat and taught from it. From Matthew 13:2." + IMAGINED},
+        {"slot": "says", "source": "ep19_are_we_blind_too/08_seed_on_the_path.jpg", "name": "spiritual-are-we-blind-too-path",
+         "crop": (0, 0, 2720, 1530),
+         "alt": "A hard, bare footpath running through a ploughed field. Grains of seed lie on top of the packed "
+                "earth, and three small brown birds are picking them up.",
+         "caption": "Some seed fell along the path, and the birds came and devoured it. From Matthew 13:4." + IMAGINED},
+        {"slot": "word", "source": "ep19_are_we_blind_too/18_knock_and_the_door.jpg", "name": "spiritual-are-we-blind-too-door",
+         "crop": (0, 0, 2720, 1530),
+         "alt": "A wooden door in the wall of a stone house at night. A hand is raised against the door, knocking. "
+                "The door has begun to open, and warm lamp light spills out through the gap.",
+         "caption": "Knock, and the door will be opened to you. From Matthew 7:7." + IMAGINED},
+        {"slot": "place", "source": "ep19_are_we_blind_too/04_isaiah_in_the_temple.jpg", "name": "spiritual-are-we-blind-too-isaiah",
+         "crop": (0, 0, 2720, 1530),
+         "alt": "The inside of a great stone temple, filled with smoke and golden light. A small man kneels on the "
+                "floor with his back to us. High above him a throne is lost in the brightness, and the folds of a "
+                "great robe spread across the floor.",
+         "caption": "Isaiah in the Temple, in the year that King Uzziah died. From Isaiah 6." + IMAGINED},
     ],
     "spiritual/the-veil": [
         {"slot": "banner", "source": "site_batch1/09_saul.jpg", "name": "spiritual-the-veil-banner",
