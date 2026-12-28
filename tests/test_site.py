@@ -726,7 +726,10 @@ def test_audio_maps_are_copied_whole_and_linked_above_whats_new(tmp_path):
     src = ROOT / "maps"
     page = tmp_path / "maps" / "bible.html"
     assert page.read_bytes() == (src / "bible.html").read_bytes()
-    assert sorted(f.name for f in (tmp_path / "maps").iterdir()) == sorted(f.name for f in src.iterdir())
+    made = {f.relative_to(tmp_path / "maps").as_posix(): f for f in (tmp_path / "maps").rglob("*") if f.is_file()}
+    kept = {f.relative_to(src).as_posix(): f for f in src.rglob("*") if f.is_file()}
+    assert sorted(made) == sorted(kept)        # folders inside it too, such as pictures
+    assert all(made[k].read_bytes() == kept[k].read_bytes() for k in kept)
     h = page.read_text(encoding="utf-8")
     scripts = re.findall(r'<script src="([^"]+)"', h)
     assert scripts and all((tmp_path / "maps" / x).is_file() for x in scripts)

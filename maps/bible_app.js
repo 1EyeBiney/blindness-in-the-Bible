@@ -17,6 +17,9 @@ AMAP.bibleApp = (() => {
     }
     const maps = AMAP.bible.maps.map(load);
 
+    // The picture for sighted people, from bible_picture.js, if the page has one. It follows what is heard and says nothing.
+    const pic = (what, ...rest) => { if (AMAP.picture) AMAP.picture[what](...rest); };
+
     // ---------- Words ----------
     function show(text) { st.last = text; $('readout').textContent = text; }
     function say(text, wait = 0) {
@@ -25,7 +28,7 @@ AMAP.bibleApp = (() => {
         clearTimeout(st.timer);
         st.timer = setTimeout(() => { $('live').textContent = text; }, 30 + wait * 1000);
     }
-    function hush() { A.stop(); clearTimeout(st.timer); st.waiting.forEach(clearTimeout); st.waiting = []; st.playing = false; }
+    function hush() { A.stop(); clearTimeout(st.timer); st.waiting.forEach(clearTimeout); st.waiting = []; st.playing = false; pic('settle'); }
     const later = (sec, fn) => st.waiting.push(setTimeout(fn, sec * 1000));
     const cap = t => t[0].toUpperCase() + t.slice(1);
     const list = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
@@ -86,6 +89,7 @@ AMAP.bibleApp = (() => {
     // Plays a leg from start to end. Water ripples under it, on a crossing by boat or where it fords a river.
     // On the wide map, waves and creaking timber mean a ship, and footsteps mean a road.
     function legSound(leg, back, seconds, storm) {
+        pic('travel', leg, back, seconds);
         const at = legEar(leg), n = Math.max(4, Math.min(20, Math.round(seconds / 0.09))), gap = seconds / n;
         const fords = M.rivers.filter(r => !r.dry).flatMap(r => C.crossings(leg, r));
         for (let i = 0; i <= n; i++) {
@@ -147,6 +151,7 @@ AMAP.bibleApp = (() => {
     function playAround(near, p, t) {
         const dir = r => { const d = C.dist(p, r) || 1; return [(r[0] - p[0]) / d, (r[1] - p[1]) / d]; };
         for (const q of near) {
+            later(t, () => pic('near', q, spokenPlace(q, p)));
             const [dx, dy] = dir(q.p), [x, y, up] = M.wide ? wideSpot(q.p, dy) : [dx, dy, dy], g = 1 - 0.6 * Math.min(1, q.d / M.near);
             if (q.run) {                                   // a ripple along the water, or a low hum along a valley
                 q.run.map(dir).forEach(([rx, ry], i) => q.dry ? A.tone(A.pitch(ry) / 2, 'triangle', 0.14, 0.35 * g, rx, t + i * 0.13, ry)
@@ -200,6 +205,7 @@ AMAP.bibleApp = (() => {
         const leg = next && st.tour.legs[back ? i + 1 : i], q = stops()[i], b = M.places[q.at];
         const newPart = partOf(i) !== partOf(st.i);
         st.i = i; st.here = q.at;
+        pic('stop', i);
         let when = 0, pos = stopEar(b.p);
         const legStop = stops()[back ? i + 1 : i] || {};     // the stop whose leg is being travelled
         // Going back past a stop that was reached from somewhere else, the line would not end here, so skip it.
@@ -241,6 +247,7 @@ AMAP.bibleApp = (() => {
         const next = i => {
             if (i >= stops().length) { A.finish(); st.playing = false; return say('End of the journey.'); }
             st.i = i; st.here = stops()[i].at;
+            pic('stop', i);
             const b = placeOf(i), leg = st.tour.legs[i], s = leg ? legSound(leg, false, Math.max(0.4, Math.min(1.2, 0.4 + leg.length / M.half[1])), stops()[i].storm) : { end: 0, at: stopEar(b.p) };
             const { end, named } = arrive(b, s.at, s.end);
             if (named) show(b.name); else later(end, () => say(b.name));
@@ -251,6 +258,7 @@ AMAP.bibleApp = (() => {
     function startTour(t) {
         begin('tour');
         st.tour = t; st.i = -1; st.here = t.stops[0].at;
+        pic('open', M, t, -1);
         say(`${t.name}. ${t.stops.length} stops. ${t.intro} Press Right arrow to begin at ${low(placeOf(0).name)}, and again for each stop. Enter tells you more, and P plays the whole journey.`);
     }
 
@@ -348,6 +356,7 @@ AMAP.bibleApp = (() => {
             $('journey').value = M.tours.indexOf(back.tour);
             writeStops();
             st.here = placeOf(st.i).id;
+            pic('open', M, st.tour, st.i);
             return say(`${M.name}. ${stopName(M.places[st.here])}. Back on your journey, ${st.tour.name}.`);
         }
         explore(id, `${M.name}. `);
@@ -377,7 +386,7 @@ AMAP.bibleApp = (() => {
         h: () => { A.hrtf = !A.hrtf; say(A.hrtf ? 'HRTF on. Use headphones.' : 'HRTF off. Plain stereo.'); },
         ...(st.mode === 'tour' ? { p: playTour, l: () => { st.around = !st.around; say(st.around ? 'Landmarks at each stop are on.' : 'Landmarks at each stop are off. N still plays them.'); }, e: () => explore(st.here, 'Exploring freely. ') } : {
             s: e => { st.mode = 'explore'; byName(e.shiftKey ? -1 : 1); }, m: toggleRoam,
-            t: () => { if (!st.tour) return say('You have not started a journey on this map.'); st.mode = 'tour'; st.here = placeOf(st.i).id; where(); },
+            t: () => { if (!st.tour) return say('You have not started a journey on this map.'); st.mode = 'tour'; st.here = placeOf(st.i).id; pic('open', M, st.tour, st.i); where(); },
             ...(st.mode === 'roam' && { '-': () => setStep(-1), '=': () => setStep(1), '+': () => setStep(1) }),
         }),
     });
@@ -405,9 +414,10 @@ AMAP.bibleApp = (() => {
     // ---------- The page ----------
     // The present-day map, from middle_east_app.js, comes last in the Map box. It has its own keys, and its tours fill the Journey box.
     const T = AMAP.extra, today = () => !!T && +$('map-choice').value === maps.length;
-    function begin(mode) { A.init(); hush(); st.mode = mode; }
+    function begin(mode) { A.init(); hush(); st.mode = mode; pic('close'); }
     function chooseMap(i) {
         hush();
+        pic('close');
         if (T) {
             const on = i === maps.length;
             T.use(on);
@@ -505,7 +515,7 @@ AMAP.bibleApp = (() => {
     $('map-choice').replaceChildren(...maps.map((m, i) => new Option(m.name, i)), ...(T ? [new Option('The Middle East today', maps.length)] : []));
     if (T) { T.own.exit = 'map-choice'; T.own.onTour = k => { $('journey').value = k; writeStops(); }; }
     $('map-choice').addEventListener('change', e => { shut(); st.back = null; chooseMap(+e.target.value); });
-    $('journey').addEventListener('change', () => { shut(); if (today()) T.use(true); st.mode = 'none'; st.tour = null; writeStops(); show('Press Follow this journey to start.'); });
+    $('journey').addEventListener('change', () => { shut(); pic('close'); if (today()) T.use(true); st.mode = 'none'; st.tour = null; writeStops(); show('Press Follow this journey to start.'); });
     // Focus moves first, so the screen reader announces the map and then what is said.
     $('follow').addEventListener('click', () => whenReady(() => today() ? T.controls.start(+$('journey').value) : startTour(M.tours[$('journey').value])));
     $('explore').addEventListener('click', () => whenReady(() => today() ? $('open').click() : explore(M.start, `${M.name}. `)));
