@@ -128,6 +128,14 @@ def e(s) -> str:
     return html.escape(str(s), quote=True)
 
 
+
+# The audio maps come whole from C:\nbs\AudioMaps (node tools/make_website.js there, then its website folder is copied
+# into maps/ here; see that folder's HANDOVER.md). The page stands alone, with its own style and scripts, and is not
+# edited in this project. It is linked from the navigation, right above What's new (Brian, 27 December 2026).
+MAPS = ROOT / "maps"
+MAPS_PAGE = "maps/bible.html"
+MAPS_LABEL = "Bible lands by sound (under construction)"
+
 def page(title: str, body: str, current: str, root: str = "", share: dict | None = None,
          banner: dict | None = None) -> str:
     """share: the picture shown when a link to this page is pasted into a message or a post, as
@@ -147,6 +155,7 @@ def page(title: str, body: str, current: str, root: str = "", share: dict | None
            ("walk-by-faith.html", "Walk by faith"),
            ("catalog.html", "The catalog"), ("how-it-was-made.html", "How it was made"),
            ("words.html", "The words"), ("brian-asks.html", "Brian asks"), ("check-our-work.html", "Check our work"), ("bookshelf.html", "The bookshelf"),
+           (MAPS_PAGE, MAPS_LABEL),
            ("whats-new.html", "What's new"), ("accessibility.html", "Accessibility"), ("about.html", "About")]
     links = "".join(
         f'<li><a href="{root}{href}"{" aria-current=\"page\"" if href == current else ""}'
@@ -889,6 +898,8 @@ def render_all(out: Path = OUT) -> None:
                 shutil.copy(f, out / "media" / f.name)
         if (media / "images").is_dir():
             shutil.copytree(media / "images", out / "media" / "images", dirs_exist_ok=True)
+    if MAPS.is_dir():                # the audio maps: a page of its own, made by the AudioMaps project, copied as it is
+        shutil.copytree(MAPS, out / "maps", dirs_exist_ok=True)
     (out / "static" / "style.css").write_text(CSS, encoding="utf-8")
     (out / "static" / "display.js").write_text(display.script(), encoding="utf-8", newline="\n")
     (out / display.SLUG).write_text(page(display.TITLE, display.BODY, display.SLUG), encoding="utf-8")

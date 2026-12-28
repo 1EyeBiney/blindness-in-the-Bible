@@ -46,10 +46,16 @@ def test_blindfold_verses_are_set_aside():
     assert len(other) == 3 and all("blindfold" in x["text"].lower() for x in other)
 
 
+def site_pages(out):
+    """Every page this project writes. The audio maps page under maps/ is made by the AudioMaps project and copied
+    in whole, with its own style and scripts, so the rules for our own pages are not applied to it."""
+    return [p for p in out.rglob("*.html") if "maps" not in p.relative_to(out).parts]
+
+
 def test_site_builds_and_is_accessible(tmp_path):
     build_site.render_all(tmp_path)
     assert sorted(p.name for p in tmp_path.glob("*.html")) == ["a-blind-mans-car.html", "about.html", "accessibility.html", "bookshelf.html", "brian-asks.html", "catalog.html", "check-our-work.html", "episodes.html", "how-it-was-made.html", "index.html", "walk-by-faith.html", "what-blind-means.html", "whats-new.html", "words.html"]
-    pages = sorted(tmp_path.rglob("*.html"))
+    pages = sorted(site_pages(tmp_path))
     for p in pages:
         h = p.read_text(encoding="utf-8")
         assert '<html lang="en">' in h and h.count("<h1>") == 1, p.name
@@ -320,7 +326,7 @@ def test_reading_settings_panel_is_on_every_page_and_is_labelled(tmp_path):
             assert f'data-{key}="{value}"' in css, (key, value)   # every choice offered does something
     assert set(v for v, _ in display.OPTIONS["theme"][1] if v) == set(display.THEMES)
     assert "localStorage" in js and "http" not in js  # kept on the device, sent nowhere
-    for p in tmp_path.rglob("*.html"):
+    for p in site_pages(tmp_path):
         h = p.read_text(encoding="utf-8")
         panel = h[h.index('<details class="display"'):h.index("</details>", h.index('<details class="display"'))]
         assert " hidden>" in panel.split("<summary>")[0], p.name      # hidden until the script is known to run
@@ -360,7 +366,7 @@ def test_story_pictures_are_described_made_and_placed(tmp_path):
 
 def test_every_page_has_its_icons_and_a_share_picture_that_exists(tmp_path):
     build_site.render_all(tmp_path)
-    for p in tmp_path.rglob("*.html"):
+    for p in site_pages(tmp_path):
         h = p.read_text(encoding="utf-8")
         og = re.search(r'<meta property="og:image" content="https://blindnessinthebible.com/([^"]+)">', h)
         assert og and (tmp_path / og.group(1)).is_file(), p.name
@@ -612,7 +618,7 @@ def test_brians_car_story_is_built_but_unlinked_until_he_says(tmp_path):
     for _, paras in secs:
         for p in paras:
             assert p in text, p[:60]
-    linked = [f for f in tmp_path.rglob("*.html") if f.name != bst.SLUG and bst.SLUG in f.read_text(encoding="utf-8")]
+    linked = [f for f in site_pages(tmp_path) if f.name != bst.SLUG and bst.SLUG in f.read_text(encoding="utf-8")]
     if bst.LINKED:
         assert 'name="robots"' not in h and linked
     else:
@@ -711,3 +717,23 @@ def test_spiritual_series_drafts_are_marked_and_every_quotation_is_real(tmp_path
             assert t.count('"') % 2 == 0 and '"' in t and item["files"], (p["slug"], t[:50])
             for q in re.findall(r'"([^"]+)"', t):
                 assert any(q in book(name) for name in item["files"]) or in_bible(q), (p["slug"], q)
+
+
+def test_audio_maps_are_copied_whole_and_linked_above_whats_new(tmp_path):
+    """The audio maps page comes from the AudioMaps project. It is copied as it is, every script it names is there,
+    and every page of the site links to it right above What's new, marked under construction."""
+    build_site.render_all(tmp_path)
+    src = ROOT / "maps"
+    page = tmp_path / "maps" / "bible.html"
+    assert page.read_bytes() == (src / "bible.html").read_bytes()
+    assert sorted(f.name for f in (tmp_path / "maps").iterdir()) == sorted(f.name for f in src.iterdir())
+    h = page.read_text(encoding="utf-8")
+    scripts = re.findall(r'<script src="([^"]+)"', h)
+    assert scripts and all((tmp_path / "maps" / x).is_file() for x in scripts)
+    assert "under construction" in h
+    for p in site_pages(tmp_path):
+        t = p.read_text(encoding="utf-8")
+        root = "../" if p.parent != tmp_path else ""
+        link = f'<li><a href="{root}maps/bible.html">Bible lands by sound (under construction)</a></li>'
+        assert link in t, p.name
+        assert t.index(link) + len(link) == t.index(f'<li><a href="{root}whats-new.html"'), p.name

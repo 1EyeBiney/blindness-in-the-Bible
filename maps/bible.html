@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="version" content="Test version 1">
+<title>Bible lands by sound (under construction) - AudioMaps</title>
+<style>
+body { font: 1.2rem/1.5 sans-serif; background: #121212; color: #fff; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
+a { color: #ffb74d; }
+button, select { font: inherit; padding: .5rem 1rem; margin: .25rem 0; max-width: 100%; }
+label { display: block; }
+summary { cursor: pointer; padding: .5rem 0; }
+#map { min-height: 6rem; padding: 1rem; border: 2px solid #888; margin: 1rem 0; }
+:focus { outline: 4px solid #ff9800; }
+textarea, input { font: inherit; display: block; width: 100%; box-sizing: border-box; padding: .5rem; }
+#feedback-box { position: fixed; inset: 0; margin: auto; max-width: 40rem; height: fit-content; max-height: 100%; overflow: auto; box-sizing: border-box; padding: 1rem; background: #222; border: 4px solid #ff9800; }
+#feedback-box[hidden] { display: none; }
+#live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+</style>
+</head>
+<body>
+<h1>Bible lands by sound (under construction)</h1>
+<p>Follow Jesus through Galilee, Judea and Jerusalem, or Paul across the Roman world, and hear where each place lies. Or choose The Middle East today in the Map box, to learn where its countries, cities and rivers are now.</p>
+
+<h2>Welcome, start here</h2>
+<ol>
+<li>Put on headphones.</li>
+<li>Choose a map and a journey, then press the button called Follow this journey.</li>
+<li>Press Right arrow to go to the first stop, and again for each stop after it.</li>
+<li>Press the question mark at any time to hear the keys.</li>
+</ol>
+<p>You need a computer with a keyboard. This page does not work on phones or tablets yet.</p>
+<p>This is a test version, so you will probably find mistakes. To tell us about one, press Control+Shift+F anywhere on this page, or use the <button id="report" type="button">Report a problem</button> button.</p>
+<p>Routes and borders are estimates. They are for learning where places lie, not for settling exactly where a road or a border ran.</p>
+
+<h2>Choose a journey</h2>
+<label for="map-choice">Map</label><select id="map-choice"></select>
+<label for="journey">Journey</label><select id="journey"></select>
+<div id="country-box" hidden><label for="state" id="unit">Country</label><select id="state"></select></div>
+<div hidden><select id="country"></select><button id="open" type="button">Open the map</button></div>
+<p><button id="follow" type="button">Follow this journey</button>
+<button id="explore" type="button">Explore freely</button></p>
+
+<div id="map" role="application" tabindex="0" aria-label="Bible lands map"><div id="readout" aria-hidden="true"></div></div>
+<div id="live" aria-live="assertive" aria-atomic="true"></div>
+
+<div role="group" aria-label="Journey buttons">
+<button id="prev" type="button">Previous stop</button>
+<button id="next" type="button">Next stop</button>
+<button id="more" type="button">More about this stop</button>
+<button id="play" type="button">Play the whole journey</button>
+<button id="stop" type="button">Stop the sound</button>
+</div>
+
+<details><summary>Read this journey as text</summary><div id="stops"></div></details>
+
+<div id="bible-help">
+<h2>How sure is it?</h2>
+<p>Some places, such as Capernaum and Jericho, are well established. Others are debated, or known only by tradition. Press Enter at any stop to hear which. The routes between stops are reasonable guesses, since the Bible rarely says which road or sea lane was taken. Distances follow those simplified routes, so the real walk was longer. Coasts, borders and city walls are rough sketches. The region borders show about AD 30, and the provinces on Paul's map about AD 50. Dates for Paul's journeys are approximate.</p>
+
+<h2>How it sounds</h2>
+<p>Left and right in your ears is west and east. Higher pitch is farther north. When you go to the next stop, the sound travels the way the journey goes, and a rising chime marks the stop. A watery ripple means you are on the water or crossing the Jordan. Short trips are stretched, so you can still hear which way they go.</p>
+<p>On Paul's map, each journey is spread across your ears, and every step starts where the last one ended. Waves and creaking timber mean he is on a ship, and footsteps mean he is on the road. Distances are rounded to ten miles, or to fifty when they are long. Nearby places are heard where they lie on that same map, so a place close to the stop sounds close to it, and places south of the stop are behind you. At every stop you also hear which way Jerusalem lies, and on the voyage to Rome, which way Rome lies.</p>
+<p>When you move with the arrow keys, each stop also plays up to five landmarks from their own directions, with nearer ones louder. Picture yourself at the stop facing north: places to the north are ahead of you, places to the south are behind you and a little softer in tone, and west and east are to your left and right. Three quick rising notes mark a place from the podcast. A single note is a town or building, and a note with a higher one over it is a mountain or other natural place. A river or sea ripples along its length, from north to south.</p>
+
+<h2>Keys on a journey</h2>
+<ul>
+<li>Right and Left arrows: next or previous stop.</li>
+<li>Down and Up arrows: next or previous part of the journey.</li>
+<li>Enter: more about this stop, with the Bible passage and how sure the location is.</li>
+<li>L: turn the landmarks at each stop on or off.</li>
+<li>P: play the whole journey, without stories or landmarks. Any key on the map stops it.</li>
+<li>E: leave the journey and explore from here.</li>
+</ul>
+<h2>Keys when exploring</h2>
+<ul>
+<li>Arrow keys: go to the next place north, south, east or west.</li>
+<li>S and Shift+S: next or previous place by name.</li>
+<li>Enter: about this place.</li>
+<li>M: switch to roaming, where the arrow keys move in steps over land and water. Minus and Equals change the step size.</li>
+<li>T: go back to your journey.</li>
+</ul>
+<h2>Keys everywhere</h2>
+<ul>
+<li>N: what is nearby, each heard from its own direction.</li>
+<li>O and Shift+O: hear the shapes of the map, such as the Sea of Galilee, the Jordan or the city wall.</li>
+<li>G: switch between Paul's map and the closer map of the land, at a place on both, such as Jerusalem or Damascus. Press G again to go back to your journey.</li>
+<li>W: where am I. R: repeat. H: HRTF on or off. Question mark: hear the keys. Escape: leave the map.</li>
+<li>Control+Shift+F: report a problem.</li>
+</ul>
+</div>
+<div id="today-help" hidden>
+<p>This map shows the countries as they are now, starting in Syria. Choose a tour in the Journey box and press Follow this journey, or press Explore freely to move from country to country.</p>
+<h2>How it sounds</h2>
+<p>Left and right in your ears is west and east. Higher pitch is farther north. When you move, a soft tick is where you were, and the longer note is where you are now. When you press N or B, the notes come from all around you instead, with north ahead and south behind. Names, distances and directions are recorded, and your screen reader adds the rest. A wave means the sea. A ripple is a river. On a tour or a river, a chime marks crossing into another country.</p>
+
+<h2>Keys on the country map</h2>
+<ul>
+<li>Arrow keys: move to the next country north, south, east or west.</li>
+<li>N: the countries and seas around this one, clockwise from the north.</li>
+<li>Enter: about this country, with its capital, its size and its cities.</li>
+<li>S and Shift+S: next or previous country by name.</li>
+<li>M: switch between countries, and cities and landmarks.</li>
+<li>P: zoom in and walk the border.</li>
+<li>O: play the outline of the whole region.</li>
+<li>Escape: leave the map.</li>
+</ul>
+
+<h2>Keys for cities and landmarks</h2>
+<ul>
+<li>Arrow keys: go to the next city or landmark in that direction.</li>
+<li>N: the six nearest.</li>
+<li>Enter: about this place.</li>
+<li>S and Shift+S: next or previous by name.</li>
+<li>P: zoom in to the country it is in.</li>
+<li>M or Escape: back to countries.</li>
+</ul>
+
+<h2>Keys that work everywhere</h2>
+<ul>
+<li>C and Shift+C: next or previous city in this country, starting with the capital.</li>
+<li>B: how far you are from your home point, and which way. The home point is Damascus to begin with.</li>
+<li>Shift+B: make this place your home point.</li>
+<li>V and Shift+V: play the rivers, seas and mountain ranges, one at a time.</li>
+<li>T and Shift+T: choose a guided tour. Then Right and Left arrows go from stop to stop, P plays the whole tour, and Escape leaves it.</li>
+<li>W: where am I.</li>
+<li>H: switch between HRTF, which needs headphones, and plain stereo.</li>
+<li>R: repeat the last message.</li>
+<li>Question mark: hear the keys.</li>
+<li>Control+Shift+F: report a problem.</li>
+</ul>
+
+<h2>Keys when zoomed in</h2>
+<ul>
+<li>Tracing, Right and Left arrows: follow the border clockwise and back.</li>
+<li>Tracing, Down and Up arrows: jump to the next or previous corner or junction.</li>
+<li>Roaming, arrow keys: move north, south, east and west. You hear when you cross a border or a river, or come to a city.</li>
+<li>M: switch between tracing and roaming.</li>
+<li>P: play the whole border, stopping to name the neighbors. J turns the stops on or off.</li>
+<li>L: look around, with the distance to the border in four directions.</li>
+<li>K and Shift+K: next or previous separate piece of land.</li>
+<li>Minus and Equals: smaller or larger steps.</li>
+<li>Home: back to the start of the border, or to the middle when roaming.</li>
+<li>Escape: zoom back out.</li>
+</ul>
+
+<h2>Borders that are disputed</h2>
+<p>This map draws the borders that the United Nations uses. The Golan Heights is drawn with Syria, although Israel has held it since 1967. The West Bank, with East Jerusalem, and Gaza are listed separately from Israel. Cyprus is drawn as one island, although the north is run separately. When you trace one of the unsettled borders, the map says so.</p>
+
+<h2>About the map</h2>
+<p>Borders, rivers and city positions come from Natural Earth, which is free for anyone to use. Seas and mountain ranges are rough sketches. Only the bigger cities are included. Distances between places are straight lines, rounded to ten miles.</p>
+</div>
+<p>If your screen reader catches the arrow keys, switch it to focus mode. In NVDA, that is Insert+Space.</p>
+<script src="bible_data.js"></script>
+<script src="bible_paul.js"></script>
+<script src="city_geo.js"></script>
+<script src="map_audio.js"></script>
+<script src="middle_east_data.js"></script>
+<script src="middle_east_text.js"></script>
+<script src="map_geo.js"></script>
+<script src="map_app.js"></script>
+<script src="middle_east_app.js"></script>
+<script src="bible_app.js"></script>
+<script src="map_feedback.js"></script>
+</body>
+</html>
