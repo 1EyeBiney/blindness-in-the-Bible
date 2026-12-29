@@ -225,11 +225,17 @@ AMAP.bible = (() => {
         jerusalem: { siloam: [1], gentiles: [5, 10, 18], holyplace: [17] },
     };
 
+    // Explorer locations: the main places heard around Jerusalem, and around the temple. Seas and valleys go by their name in lines.
+    const LOOK_LAND = { near: ['sychar', 'jericho', 'jordan', 'bethany', 'The Dead Sea', 'hebron', 'bethlehem', 'joppa'],
+                        far: ['nazareth', 'capernaum', 'The Sea of Galilee', 'hermon', 'damascus', 'gaza', 'caesarea'] };
+    const LOOK_CITY = { near: ['bethesda', 'gethsemane', 'The Kidron Valley', 'southsteps', 'cityofdavid', 'westernwall', 'antonia'],
+                        far: ['olives', 'bethany', 'siloam', 'caiaphas', 'upper', 'palace', 'golgotha'] };
+
     return { episodes, visits, maps: [
-        { id: 'land', name: 'The whole land', hub: 'jerusalem', start: 'nazareth', places: land, tours: [ministry, sight], box: [34.38, 31.20, 36.00, 33.65], near: 25, steps: [2, 5, 10, 20], step: 1, unit: 'mile', ...water, shapes: LAND_SHAPES },
+        { id: 'land', name: 'The whole land', hub: 'jerusalem', look: LOOK_LAND, start: 'nazareth', places: land, tours: [ministry, sight], box: [34.38, 31.20, 36.00, 33.65], near: 25, steps: [2, 5, 10, 20], step: 1, unit: 'mile', ...water, shapes: LAND_SHAPES },
         { id: 'galilee', name: 'Around the Sea of Galilee', hub: 'capernaum', start: 'capernaum', places: Object.fromEntries(['capernaum', 'beatitudes', 'gennesaret', 'magdala', 'tiberias', 'decapolis', 'gergesa', 'bethsaida', 'chorazin', 'mountain'].map(k => [k, land[k]])),
           tours: [lakeTour], box: [35.47, 32.68, 35.70, 32.93], near: 6, steps: [0.5, 1, 2], step: 1, unit: 'mile', ...water, shapes: LAND_SHAPES.slice(1, 2) },
-        { id: 'jerusalem', name: 'Jerusalem in the time of Jesus', hub: 'holiest', hubName: 'the temple', start: 'gentiles', places: city, tours: [lastDays, signs, templeTour], box: [35.2255, 31.7680, 35.2580, 31.7830], near: 0.4, steps: [100, 250, 500, 1000], step: 1, unit: 'foot',
+        { id: 'jerusalem', name: 'Jerusalem in the time of Jesus', hub: 'holiest', hubName: 'the temple', look: LOOK_CITY, start: 'gentiles', places: city, tours: [lastDays, signs, templeTour], box: [35.2255, 31.7680, 35.2580, 31.7830], near: 0.4, steps: [100, 250, 500, 1000], step: 1, unit: 'foot',
           lines: [{ name: 'The Kidron Valley', pts: kidron, dry: 1 }], water: [], rivers: [{ name: 'the Kidron Valley', pts: kidron, dry: 1 }],
           areas: [{ name: 'the temple mount', ring: mount }, { name: 'the walled city', ring: walls }, { name: 'the Mount of Olives', ring: [[35.2392, 31.7850], [35.2540, 31.7850], [35.2600, 31.7680], [35.2385, 31.7680], [35.2392, 31.7770]] }], elsewhere: 'outside the city walls',
           shapes: [{ name: 'The city wall', pts: walls, closed: 1, words: 'as it probably ran in Jesus\'s day, clockwise from the west. The northern part is debated. The later third wall, farther north, had not been built yet' },

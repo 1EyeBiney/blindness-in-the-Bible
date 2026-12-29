@@ -87,12 +87,13 @@ AMAP.picture = (() => {
         wake();
     }
     // Travels the leg that is being heard: the one into this stop, or, going back, the one out of it.
-    function travel(leg, back, seconds) {
+    // It sets off after wait seconds, while the stop is announced.
+    function travel(leg, back, seconds, wait = 0) {
         if (!tour) return;
         const k = tour.legs.indexOf(leg);
         if (k < 0) return;
         if (back) { const f = frameFor(k); aim = { x: (f.x0 + f.x1) / 2, y: (f.y0 + f.y1) / 2, h: f.h }; if (still.matches) view = { ...aim }; }
-        move = { k, back, start: performance.now(), ms: seconds * 1000, t: 0 };
+        move = { k, back, start: performance.now() + wait * 1000, ms: seconds * 1000, t: 0 };
         wake();
     }
     // Shows the landmark whose name is being spoken.
@@ -123,7 +124,7 @@ AMAP.picture = (() => {
         for (const key of ['x', 'y', 'h']) view[key] += (aim[key] - view[key]) * pull;
         const settled = Math.abs(aim.h - view.h) + Math.abs(aim.x - view.x) + Math.abs(aim.y - view.y) < 0.02;
         if (settled) view = { ...aim };
-        if (move && move.t < 1) move.t = still.matches ? 1 : Math.min(1, (now - move.start) / move.ms);
+        if (move && move.t < 1) move.t = still.matches ? 1 : Math.max(0, Math.min(1, (now - move.start) / move.ms));
         draw(now);
         const pulse = spoken && !still.matches && now - spoken.start < 1500;
         if (!settled || (move && move.t < 1) || pulse) { running = true; requestAnimationFrame(tick); }

@@ -2,7 +2,7 @@
    Uses map_audio.js for sound and city_geo.js for lines and directions. */
 AMAP.bibleApp = (() => {
     const C = AMAP.cityGeo, A = AMAP.audio, $ = id => document.getElementById(id), MI = 69.05;
-    const st = { mode: 'none', tour: null, i: 0, here: '', p: [0, 0], step: 1, shape: -1, last: '', lastMove: 0, timer: null, waiting: [], playing: false, around: true };
+    const st = { mode: 'none', tour: null, i: 0, here: '', p: [0, 0], step: 1, shape: -1, last: '', lastMove: 0, timer: null, waiting: [], playing: false, around: true, at: '', order: 0, hinted: false };
     let M, P;                                              // the current map, and its places in miles
 
     // ---------- Setting up a map ----------
@@ -49,6 +49,7 @@ AMAP.bibleApp = (() => {
         if (M.wide) return mi < 5 ? 'a few miles' : inWords(rounded(mi)) + ' miles';
         const yards = mi * 1760, near = yards < 175 ? Math.max(1, Math.round(yards / 50)) * 50 : Math.round(yards / 100) * 100;
         if (M.unit === 'foot' && near < 900) return near === 50 ? 'fifty yards' : inWords(near) + ' yards';
+        if (M.unit === 'foot' && mi < 0.875) return mi < 0.625 ? 'half a mile' : 'three quarters of a mile';
         const n = Math.round(mi);
         return n < 1 ? 'less than a mile' : `${inWords(n)} mile${n === 1 ? '' : 's'}`;
     }
@@ -173,7 +174,7 @@ AMAP.bibleApp = (() => {
     const beside = q => q.d < (M.unit === 'foot' ? 0.01 : 0.3);
     const spokenPlace = (q, p) => beside(q) ? 'right beside you' : `${spokenFar(q.d)}, ${C.compass(C.bearing(p, q.p))}`;
     // Recorded in short pieces, distance, direction and episode, which are joined as they play.
-    const spokenParts = (q, p) => [...spokenPlace(q, p).split(', '), ...(q.pod && !M.wide ? [spokenEpisodes(q.id)] : [])];
+    const spokenParts = (q, p) => [...spokenPlace(q, p).split(', '), ...(q.pod && !q.brief && !M.wide ? [spokenEpisodes(q.id)] : [])];
     const spokenEpisodes = id => { const n = M.visits[id]; return `episode${n.length > 1 ? 's' : ''} ${list(n.map(inWords))}`; };
     // Sally names a stop, and on the wide map its province or island too, speaking from where the stop lies.
     const stopName = (b, map = M) => map.wide ? hereWords(b) : b.name;
@@ -198,6 +199,22 @@ AMAP.bibleApp = (() => {
         if (Math.abs(up) >= 500) out.push(`${up > 0 ? 'climbing' : 'going down'} about ${(Math.round(Math.abs(up) / 100) * 100).toLocaleString('en-GB')} feet`);
         return out.join(', ') + '.';
     }
+    // What Sally says before the walking sounds: "Next stop, Gergesa, from Capernaum, six miles, southeast", each piece recorded separately.
+    // The distance follows the route that is then heard, as W gives it.
+    function nextParts(i, back) {
+        const k = back ? i + 1 : i, q = stops()[k], to = placeOf(i), from = M.places[back ? q.at : q.from || stops()[k - 1].at], mi = st.tour.legs[k].length;
+        return [back ? 'Back to' : 'Next stop', stopName(to), ...(q.from && !back ? [`from ${low(from.name)}`] : []),
+                M.unit === 'foot' && mi * 1760 < 25 ? 'a few steps' : spokenFar(mi), C.compass(C.bearing(from.p, to.p))];
+    }
+    // Says it, and returns how long it takes. If any piece has no recording, the screen reader says all of it.
+    function announceNext(i, back) {
+        const parts = nextParts(i, back), keys = parts.map(sallyKey), words = `${parts[0]}${back ? ' ' : ', '}${parts.slice(1).join(', ')}.`;
+        if (!keys.every(k => A.clips[k])) { say(words); return 0.8 + words.length * 0.065; }
+        show(words);
+        let t = 0;
+        keys.forEach((k, n) => { t += A.name(k, 0, t) + (n ? 0.12 : 0.05); });
+        return t + 0.2;
+    }
     function goStop(i, jump) {
         const n = stops().length, d = i > st.i ? 1 : -1;
         if (i < 0 || i >= n) { A.finish(); return say(d > 0 ? 'End of this journey.' : 'Start of this journey.'); }
@@ -206,28 +223,35 @@ AMAP.bibleApp = (() => {
         const newPart = partOf(i) !== partOf(st.i);
         st.i = i; st.here = q.at;
         pic('stop', i);
-        let when = 0, pos = stopEar(b.p);
         const legStop = stops()[back ? i + 1 : i] || {};     // the stop whose leg is being travelled
         // Going back past a stop that was reached from somewhere else, the line would not end here, so skip it.
-        if (leg && !(back && stops()[i + 1].from)) ({ end: when, at: pos } = legSound(leg, back, Math.max(0.6, Math.min(1.8, 0.6 + leg.length / M.half[1])) + (legStop.storm ? 1.5 : 0), legStop.storm));
-        const sally = !!A.clips[sallyKey(stopName(b))], { end, named } = arrive(sally ? { name: sallyKey(stopName(b)) } : b, sally && !M.wide ? [0, pos[1]] : pos, when);
-        const words = [`Stop ${i + 1}`];
-        if (jump || newPart) words.unshift(partOf(i));
-        const head = `${words.filter(Boolean).join('. ')}. ${named ? '' : stopName(b) + '. '}`, intro = `${leg && !(back && stops()[i + 1].from) ? legWords(i, back) + ' ' : ''}`;
-        const near = st.around ? landmarksAt(b.p, b.id) : [], pod = st.around && M.visits[b.id], rest = `${pod ? 'This is a podcast place. ' : ''}${aroundWords(near, b.p)}`;
-        // The name comes first, from its recording or the screen reader. Then the recorded story if there is one, the landmarks, and the screen reader with everything else.
-        if (pod) podChime(pos[0], pos[1] - 0.2, 1, end);
-        const early = !named && near.length > 0;
-        if (early) say(head, end);
-        let t = end + (early ? 0.5 + head.length * 0.05 : pod ? 0.45 : 0.05);
-        const told = A.name(storyKey(q), 0, t);
-        if (told) t += told + 0.3;
-        t = playAround(near, b.p, t);
-        // With Sally announcing the stop, the screen reader adds only what has no recording. W gives the leg.
-        const left = aroundWords(near.filter(q => !q.told), b.p);
-        const speak = `${early || sally ? '' : head}${sally ? '' : intro}${told ? '' : q.text + ' '}${sally ? left : rest}`.trim(), full = `${head}${intro}${q.text} ${rest}`.trim();
-        later(t, () => { if (speak) say(speak); show(full); });
-        show(full);
+        const walk = leg && !(back && stops()[i + 1].from), seconds = walk ? Math.max(0.6, Math.min(1.8, 0.6 + leg.length / M.half[1])) + (legStop.storm ? 1.5 : 0) : 0;
+        // The stop is announced first, with its distance and direction. Then the walk is heard, and then the arrival.
+        const wait = walk ? announceNext(i, back) : 0;
+        if (walk) pic('travel', leg, back, seconds, wait);
+        const go = () => {
+            let when = 0, pos = stopEar(b.p);
+            if (walk) ({ end: when, at: pos } = legSound(leg, back, seconds, legStop.storm));
+            const sally = !!A.clips[sallyKey(stopName(b))], { end, named } = arrive(sally ? { name: sallyKey(stopName(b)) } : b, sally && !M.wide ? [0, pos[1]] : pos, when);
+            const words = [`Stop ${i + 1}`];
+            if (jump || newPart) words.unshift(partOf(i));
+            const head = `${words.filter(Boolean).join('. ')}. ${named ? '' : stopName(b) + '. '}`, intro = walk ? legWords(i, back) + ' ' : '';
+            const near = st.around ? landmarksAt(b.p, b.id) : [], pod = st.around && M.visits[b.id], rest = `${pod ? 'This is a podcast place. ' : ''}${aroundWords(near, b.p)}`;
+            // The name comes first, from its recording or the screen reader. Then the recorded story if there is one, the landmarks, and the screen reader with everything else.
+            if (pod) podChime(pos[0], pos[1] - 0.2, 1, end);
+            const early = !named && near.length > 0;
+            if (early) say(head, end);
+            let t = end + (early ? 0.5 + head.length * 0.05 : pod ? 0.45 : 0.05);
+            const told = A.name(storyKey(q), 0, t);
+            if (told) t += told + 0.3;
+            t = playAround(near, b.p, t);
+            // With Sally announcing the stop, the screen reader adds only what has no recording. W gives the leg.
+            const left = aroundWords(near.filter(q => !q.told), b.p);
+            const speak = `${early || sally ? '' : head}${told ? '' : q.text + ' '}${sally ? left : rest}`.trim(), full = `${head}${intro}${q.text} ${rest}`.trim();
+            later(t, () => { if (speak) say(speak); show(full); });
+            show(full);
+        };
+        if (walk) later(wait, go); else go();
     }
     function goPart(d) {
         const at = stops().map((q, i) => q.part || !i ? i : -1).filter(i => i >= 0);
@@ -237,7 +261,9 @@ AMAP.bibleApp = (() => {
         goStop(next, true);
     }
     function more() {
-        const q = st.mode === 'tour' ? stops()[Math.max(0, st.i)] : null, b = M.places[st.here];
+        const item = st.mode === 'look' && lookItems().find(q => q.name === st.at);
+        if (item && !item.id) return say(`${item.name}, ${M.shapes.find(l => l.name === item.name).words.replace(/(, |\. (It|This) goes )clockwise from.*$/, '')}. The closest part is ${spokenPlace(item, st.p)}.`);
+        const q = st.mode === 'tour' ? stops()[Math.max(0, st.i)] : null, b = item || M.places[st.here];
         if (!b) return say('No place here. Press N for what is nearby.');
         say(`${b.name}. ${q ? `Read ${q.ref}. ${q.more ? q.more + ' ' : ''}` : ''}${b.about}${height(b.ft)} ${SURE[b.sure]}${podWords(b.id)}`);
     }
@@ -260,6 +286,70 @@ AMAP.bibleApp = (() => {
         st.tour = t; st.i = -1; st.here = t.stops[0].at;
         pic('open', M, t, -1);
         say(`${t.name}. ${t.stops.length} stops. ${t.intro} Press Right arrow to begin at ${low(placeOf(0).name)}, and again for each stop. Enter tells you more, and P plays the whole journey.`);
+    }
+
+    // ---------- Explorer locations ----------
+    // You stay in one place, facing north, and the main places around you are named from their own directions.
+    const ORDERS = ['Clockwise from the north', 'Nearest first', 'In alphabetical order'];
+    const SIDES = ['To the north', 'To the east', 'To the south', 'To the west'], NEAR = 'First, the closer places', FAR = 'Now, the places farther away';
+    const lookIntro = (map = M) => `You are ${map.hubName ? 'at ' + map.hubName : 'in ' + map.places[map.hub].name}, facing north. These are the main places around you`;
+    const lookKey = words => 'Explorer: ' + words;
+    // The places in the chosen order. A lake or valley counts from its closest point, and is heard along its whole length.
+    function lookItems() {
+        const p = M.places[M.hub].p, item = (id, far) => {
+            const q = M.places[id], l = q ? null : M.lines.find(r => r.name === id);
+            const out = q ? { ...q, kind: q.kind || 'town', pod: !!M.visits[id], d: C.dist(p, q.p) } : { name: l.name, kind: 'water', dry: l.dry, ...lineNear(l, p, Infinity) };
+            return { ...out, far, brief: true, deg: C.bearing(p, out.p) };
+        };
+        const all = [...M.look.near.map(id => item(id, false)), ...M.look.far.map(id => item(id, true))], bare = q => q.name.replace(/^The /, '');
+        return all.sort([(a, b) => a.far - b.far || a.deg - b.deg, (a, b) => a.d - b.d, (a, b) => bare(a).localeCompare(bare(b))][st.order]);
+    }
+    // One place: its sound, name, distance and direction. Returns when it ends.
+    function lookOne(q) {
+        const words = `${q.name}, ${spokenPlace(q, st.p)}.`, end = playAround([q], st.p, 0);
+        st.at = q.name;
+        if (q.told) { show(words); return end; }
+        say(words, end);
+        return end + 0.8 + words.length * 0.065;
+    }
+    // Plays phrases and places one after another. Any key stops it, and R then repeats the place that was playing.
+    function lookPlay(parts, done) {
+        if (!parts.length) return done && done();
+        const [q, ...rest] = parts;
+        let t;
+        if (typeof q === 'string') {
+            t = A.name(lookKey(q), 0, 0);
+            if (t) show(q + '.'); else { say(q + '.'); t = 0.8 + q.length * 0.065; }
+        } else t = lookOne(q);
+        later(t + 0.35, () => lookPlay(rest, done));
+    }
+    function lookAll(first = []) {
+        const all = lookItems(), rings = st.order ? all : [NEAR, ...all.filter(q => !q.far), FAR, ...all.filter(q => q.far)];
+        st.at = '';
+        lookPlay([...first, ORDERS[st.order], ...rings], () => {
+            if (st.hinted) return A.finish();
+            st.hinted = true;
+            say('That is all of them. Arrow keys play the places in one direction. S goes through them one at a time, and R repeats one. C changes the order, and P plays them all again. Enter tells you about a place.');
+        });
+    }
+    function lookSide(deg) {
+        const k = deg / 90, found = lookItems().filter(q => Math.round(q.deg / 90) % 4 === k).sort((a, b) => a.d - b.d);
+        if (!found.length) { A.finish(); return say(`Nothing marked ${SIDES[k].toLowerCase()}.`); }
+        lookPlay([SIDES[k], ...found]);
+    }
+    function lookStep(d) {
+        const all = lookItems(), at = all.findIndex(q => q.name === st.at);
+        lookPlay([all[at < 0 ? (d > 0 ? 0 : all.length - 1) : C.mod(at + d, all.length)]]);
+    }
+    function lookAgain() {
+        const q = lookItems().find(r => r.name === st.at);
+        if (q) lookPlay([q]); else say(st.last);
+    }
+    function look() {
+        if (!M.look) return say(`Explorer locations are on these maps: ${list(maps.filter(m => m.look).map(m => m.name))}.`);
+        begin('look');
+        Object.assign(st, { here: M.hub, p: M.places[M.hub].p, at: '' });
+        lookAll([lookIntro()]);
     }
 
     // ---------- Exploring ----------
@@ -371,22 +461,34 @@ AMAP.bibleApp = (() => {
         const hub = M.places[M.hub];
         const off = p => C.dist(p, hub.p) < 0.01 ? '' : ` ${cap(between(hub.p, p))} of ${M.hubName || low(hub.name)}.`;
         if (st.mode === 'tour') { const b = placeOf(st.i); if (st.i < 0) return say(`Before the first stop, ${b.name}. Press Right arrow to begin.`); return say(`${hereWords(b)}. Stop ${st.i + 1} of ${stops().length} on this journey, ${st.tour.name}${partOf(st.i) ? `, in the part called ${partOf(st.i)}` : ''}.${off(b.p)}${st.i ? ` From the stop before: ${legWords(st.i, false)}` : ''}`); }
+        if (st.mode === 'look') return say(`${lookIntro().split('.')[0]}.${st.at ? ` The last place you heard was ${low(st.at)}.` : ''}`);
         if (st.mode === 'explore') { A.spot(...ear(st.p)); return say(`${hereWords(M.places[st.here])}.${off(st.p)}`); }
         say(`${cap(areaAt(st.p))}.${off(st.p)}`);
     }
     const HELP = {
-        tour: 'Following a journey. Right and Left arrows go to the next or previous stop. Down and Up jump to the next or previous part. Enter tells you more about this stop, with the Bible passage and how sure the location is. L turns the landmarks at each stop on or off. P plays the whole journey, without stories or landmarks. E leaves the journey and explores from here.',
+        look: 'Explorer locations. You stay in one place, facing north, and hear what is around you. Up, Right, Down and Left arrows play the places to the north, east, south and west, nearest first. S and Shift S go through the places one at a time. R repeats the last place. C changes the order: clockwise, nearest first, or alphabetical. P plays them all. Enter tells you about the last place. E explores freely from the last place. T goes back to your journey.',
+        tour: 'Following a journey. Right and Left arrows go to the next or previous stop. The stop is announced with its distance and direction before you hear the walk. Down and Up jump to the next or previous part. Enter tells you more about this stop, with the Bible passage and how sure the location is. L turns the landmarks at each stop on or off. P plays the whole journey, without stories or landmarks. E leaves the journey and explores from here.',
         explore: 'Exploring. Arrow keys go to the next place north, south, east or west. S and Shift S go through the places by name. Enter tells you about this place. M switches to roaming in steps over land and water. T goes back to your journey.',
         roam: 'Roaming. Arrow keys move in steps over land and water. Minus and Equals change the step size. Enter tells you about a place when you are at one. M goes back to moving from place to place. T goes back to your journey.',
     };
-    const COMMON = ' N, what is nearby. O and Shift O play the shapes of the map, such as a lake or a wall. G switches between the wide map of Paul\'s world and the closer map, at a place on both. W, where am I. R repeats. H switches HRTF. Control Shift F reports a problem. Escape leaves the map.';
+    const COMMON = ' X starts Explorer locations, the main places around Jerusalem or the temple. N, what is nearby. O and Shift O play the shapes of the map, such as a lake or a wall. G switches between the wide map of Paul\'s world and the closer map, at a place on both. W, where am I. R repeats. H switches HRTF. Control Shift F reports a problem. Escape leaves the map.';
+    function backToTour() {
+        if (!st.tour) return say('You have not started a journey on this map.');
+        begin('tour');
+        st.here = placeOf(st.i).id;
+        pic('open', M, st.tour, st.i);
+        where();
+    }
     const ACTIONS = () => ({
-        '?': () => say(HELP[st.mode] + COMMON), w: where, g: swap, n: nearby, r: () => say(st.last), enter: more,
+        '?': () => say(HELP[st.mode] + COMMON), w: where, g: swap, x: look, n: nearby, r: () => st.mode === 'look' ? lookAgain() : say(st.last), enter: more,
         o: e => shapes(e && e.shiftKey ? -1 : 1), escape: () => $('map-choice').focus(),
         h: () => { A.hrtf = !A.hrtf; say(A.hrtf ? 'HRTF on. Use headphones.' : 'HRTF off. Plain stereo.'); },
-        ...(st.mode === 'tour' ? { p: playTour, l: () => { st.around = !st.around; say(st.around ? 'Landmarks at each stop are on.' : 'Landmarks at each stop are off. N still plays them.'); }, e: () => explore(st.here, 'Exploring freely. ') } : {
+        ...(st.mode === 'tour' ? { p: playTour, l: () => { st.around = !st.around; say(st.around ? 'Landmarks at each stop are on.' : 'Landmarks at each stop are off. N still plays them.'); }, e: () => explore(st.here, 'Exploring freely. ') } : st.mode === 'look' ? {
+            p: () => lookAll(), s: e => lookStep(e.shiftKey ? -1 : 1), c: () => { st.order = (st.order + 1) % ORDERS.length; lookAll(); },
+            e: () => explore((lookItems().find(q => q.name === st.at) || {}).id || M.hub, 'Exploring freely. '), t: backToTour,
+        } : {
             s: e => { st.mode = 'explore'; byName(e.shiftKey ? -1 : 1); }, m: toggleRoam,
-            t: () => { if (!st.tour) return say('You have not started a journey on this map.'); st.mode = 'tour'; st.here = placeOf(st.i).id; pic('open', M, st.tour, st.i); where(); },
+            t: backToTour,
             ...(st.mode === 'roam' && { '-': () => setStep(-1), '=': () => setStep(1), '+': () => setStep(1) }),
         }),
     });
@@ -400,6 +502,7 @@ AMAP.bibleApp = (() => {
             if (e.repeat && (st.mode !== 'roam' || now - st.lastMove < 150)) return;
             st.lastMove = now;
             hush();
+            if (st.mode === 'look') return lookSide(arrow[2]);
             if (st.mode === 'tour') return arrow[0] ? goStop(st.i + arrow[0]) : goPart(-arrow[1]);
             return st.mode === 'roam' ? roam(arrow[0], arrow[1]) : toward(arrow[2]);
         }
@@ -414,10 +517,13 @@ AMAP.bibleApp = (() => {
     // ---------- The page ----------
     // The present-day map, from middle_east_app.js, comes last in the Map box. It has its own keys, and its tours fill the Journey box.
     const T = AMAP.extra, today = () => !!T && +$('map-choice').value === maps.length;
-    function begin(mode) { A.init(); hush(); st.mode = mode; pic('close'); }
+    // In Explorer locations, each name is also shown in large type, for low vision.
+    function begin(mode) { A.init(); hush(); st.mode = mode; pic('close'); $('readout').className = mode === 'look' ? 'large' : ''; }
     function chooseMap(i) {
         hush();
         pic('close');
+        $('readout').className = '';
+        $('look').hidden = i === maps.length || !maps[i].look;
         if (T) {
             const on = i === maps.length;
             T.use(on);
@@ -432,7 +538,7 @@ AMAP.bibleApp = (() => {
             }
         }
         M = maps[i]; P = M.places;
-        Object.assign(st, { mode: 'none', tour: null, i: 0, step: M.step, shape: -1, here: M.start, p: P[M.start].p });
+        Object.assign(st, { mode: 'none', tour: null, i: 0, step: M.step, shape: -1, at: '', here: M.start, p: P[M.start].p });
         $('journey').replaceChildren(...M.tours.map((t, k) => new Option(`${t.name}, ${t.stops.length} stops`, k)));
         writeStops();
         show('Choose Follow this journey, or Explore freely.');
@@ -518,6 +624,7 @@ AMAP.bibleApp = (() => {
     $('journey').addEventListener('change', () => { shut(); pic('close'); if (today()) T.use(true); st.mode = 'none'; st.tour = null; writeStops(); show('Press Follow this journey to start.'); });
     // Focus moves first, so the screen reader announces the map and then what is said.
     $('follow').addEventListener('click', () => whenReady(() => today() ? T.controls.start(+$('journey').value) : startTour(M.tours[$('journey').value])));
+    $('look').addEventListener('click', () => whenReady(look));
     $('explore').addEventListener('click', () => whenReady(() => today() ? $('open').click() : explore(M.start, `${M.name}. `)));
     $('prev').addEventListener('click', inTour(() => goStop(st.i - 1), 'previous'));
     $('next').addEventListener('click', inTour(() => goStop(st.i + 1), 'next'));
@@ -527,5 +634,5 @@ AMAP.bibleApp = (() => {
     $('map').addEventListener('keydown', atGate, true);
     $('map').addEventListener('keydown', onKey);
     chooseMap(0);
-    return { st, maps, areaAt, waterAt, crossed, landmarksAt, legEar, storyKey, sallyKey, stopName, clipKey, spokenParts, get map() { return M; } };
+    return { st, maps, areaAt, waterAt, crossed, landmarksAt, legEar, storyKey, sallyKey, stopName, nextParts, lookItems, lookKey, lookIntro, lookPhrases: [...ORDERS, ...SIDES, NEAR, FAR], clipKey, spokenParts, get map() { return M; } };
 })();

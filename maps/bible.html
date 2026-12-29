@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="version" content="Test version 2">
+<meta name="version" content="Test version 3">
 <title>Bible lands by sound (under construction) - AudioMaps</title>
 <style>
 body { font: 1.2rem/1.5 sans-serif; background: #121212; color: #fff; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; }
@@ -18,6 +18,7 @@ textarea, input { font: inherit; display: block; width: 100%; box-sizing: border
 #feedback-box[hidden] { display: none; }
 #live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 /* The picture for sighted people. The map, a painting and captions, side by side. */
+#readout.large { font-size: 2.6rem; line-height: 1.25; font-weight: bold; }
 #map.wide { width: min(96vw, 1500px); margin-left: 50%; transform: translateX(-50%); box-sizing: border-box; padding: .5rem; border-color: #c9b68c; background: #ece2cc; }
 #map.wide #readout { display: none; }
 #picture { display: flex; gap: 1.25rem; height: min(82vh, 60rem); color: #3c2c1e; font-family: Georgia, 'Times New Roman', serif; }
@@ -41,7 +42,8 @@ textarea, input { font: inherit; display: block; width: 100%; box-sizing: border
 <h2>Welcome, start here</h2>
 <ol>
 <li>Put on headphones.</li>
-<li>Choose a map and a journey, then press the button called Follow this journey.</li>
+<li>If this land is new to you, press the button called Explorer locations. You stand in Jerusalem, and hear the main places around you, with how far away each one is and which way.</li>
+<li>Then choose a map and a journey, and press the button called Follow this journey.</li>
 <li>Press Right arrow to go to the first stop, and again for each stop after it.</li>
 <li>Press the question mark at any time to hear the keys.</li>
 </ol>
@@ -55,7 +57,8 @@ textarea, input { font: inherit; display: block; width: 100%; box-sizing: border
 <label for="journey">Journey</label><select id="journey"></select>
 <div id="country-box" hidden><label for="state" id="unit">Country</label><select id="state"></select></div>
 <div hidden><select id="country"></select><button id="open" type="button">Open the map</button></div>
-<p><button id="follow" type="button">Follow this journey</button>
+<p><button id="look" type="button">Explorer locations</button>
+<button id="follow" type="button">Follow this journey</button>
 <button id="explore" type="button">Explore freely</button></p>
 
 <div id="map" role="application" tabindex="0" aria-label="Bible lands map"><div id="picture" aria-hidden="true" hidden></div><div id="readout" aria-hidden="true"></div></div>
@@ -76,9 +79,23 @@ textarea, input { font: inherit; display: block; width: 100%; box-sizing: border
 <p>Some places, such as Capernaum and Jericho, are well established. Others are debated, or known only by tradition. Press Enter at any stop to hear which. The routes between stops are reasonable guesses, since the Bible rarely says which road or sea lane was taken. Distances follow those simplified routes, so the real walk was longer. Coasts, borders and city walls are rough sketches. The region borders show about AD 30, and the provinces on Paul's map about AD 50. Dates for Paul's journeys are approximate.</p>
 
 <h2>How it sounds</h2>
-<p>Left and right in your ears is west and east. Higher pitch is farther north. When you go to the next stop, the sound travels the way the journey goes, and a rising chime marks the stop. A watery ripple means you are on the water or crossing the Jordan. Short trips are stretched, so you can still hear which way they go.</p>
+<p>Left and right in your ears is west and east. Higher pitch is farther north. When you go to the next stop, you first hear its name, how far it is and which way. Then the sound travels the way the journey goes, and a rising chime marks the stop. A watery ripple means you are on the water or crossing the Jordan. Short trips are stretched, so you can still hear which way they go.</p>
 <p>On Paul's map, each journey is spread across your ears, and every step starts where the last one ended. Waves and creaking timber mean he is on a ship, and footsteps mean he is on the road. Distances are rounded to ten miles, or to fifty when they are long. Nearby places are heard where they lie on that same map, so a place close to the stop sounds close to it, and places south of the stop are behind you. At every stop you also hear which way Jerusalem lies, and on the voyage to Rome, which way Rome lies.</p>
 <p>When you move with the arrow keys, each stop also plays up to five landmarks from their own directions, with nearer ones louder. Picture yourself at the stop facing north: places to the north are ahead of you, places to the south are behind you and a little softer in tone, and west and east are to your left and right. Three quick rising notes mark a place from the podcast. A single note is a town or building, and a note with a higher one over it is a mountain or other natural place. A river or sea ripples along its length, from north to south.</p>
+
+<h2>Explorer locations</h2>
+<p>This helps you build a picture of the land before you travel through it. On the map called The whole land, you stand in Jerusalem. On the map of Jerusalem, you stand at the temple. You face north, and each place is named from its own direction, with its distance. The closer places come first, then the ones farther away, both clockwise from the north. A sea or valley is measured to its closest point.</p>
+<ul>
+<li>X: start Explorer locations, from anywhere on those two maps.</li>
+<li>Up, Right, Down and Left arrows: only the places to the north, east, south or west, nearest first.</li>
+<li>S and Shift+S: next or previous place, one at a time.</li>
+<li>R: repeat the last place.</li>
+<li>C: change the order. The choices are clockwise, nearest first, and alphabetical.</li>
+<li>P: play them all again. Any key on the map stops it.</li>
+<li>Enter: about the last place you heard.</li>
+<li>E: explore freely from the last place you heard.</li>
+<li>T: go back to your journey.</li>
+</ul>
 
 <h2>Keys on a journey</h2>
 <ul>
