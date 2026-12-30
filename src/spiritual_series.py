@@ -510,9 +510,8 @@ THE_VEIL = {
         the Law and is "convinced that you are a guide for the blind, a light for those in darkness". Episode 18
         was about guides like that. Paul does not say he is describing his old self there. Matthew Henry, quoted
         further down, made that link.""",
-        """When Paul tells the story to Agrippa, he gives a line that the other two tellings leave out: "It is hard
-        for you to kick against the goads." A goad is a pointed stick for driving an ox. The saying suggests
-        that Saul had been prodded before that day. Acts does not say how. It does say that he was there when
+        """In the Berean Bible, when Paul tells the story to Agrippa, he gives a line that the other two tellings leave out: "It is hard
+        for you to kick against the goads." A goad is a pointed stick for driving an ox. The saying may suggest that Saul had been prodded before that day. That is this page's own reading, and Acts does not say. It does say that he was there when
         Stephen prayed, "Lord, do not hold this sin against them.\"""",
         """Notice what blinded him. It was not darkness. It was light, at noon, "brighter than the sun". Episode
         17 was about a great light coming to people who walked in darkness. Here the light shines around Saul and the men with him, and for three days it is more than Saul's eyes can take.""",
@@ -880,8 +879,7 @@ THE_VEIL["place_and_time"] = [
         f"{ISBE}, articles \"Scales\" and \"Blindness\"; {EASTON}, entry \"Thorn in the flesh\"; {HENRY}, on "
         "Galatians 4 and 6.", "isbe_1915_vol4.txt", "isbe_1915_vol1.txt", EA, H6),
     _pt("""What is the veil? Augustine: "By the veil he means the covering over of prophecy, so that it was not
-        understood." Matthew Henry said that the Old Testament under the veil was "beauty veiled, gold in the
-        mine, a pearl in the shell". Nothing was wrong with what lay under the cover. And when a person turns to
+        understood." Matthew Henry, writing on Exodus, said the old ceremonies had much of Christ in them under a veil: "beauty veiled, gold in the mine, a pearl in the shell". And when a person turns to
         God, Henry says, "the veil of ignorance is taken away; the blindness of the mind, and the hardness of the
         heart, are cured". Why does he put blindness and hardness together? The King James Bible he was reading does. The Greek word in 2 Corinthians 3:14 and Romans 11:7 comes from turning to stone, and Ephesians 4:18 has a noun made from it. The King James translators gave them as blinded and blindness. Henry: "Blindness and hardness are expressive of
         the same senselessness and stupidity of spirit.\"""",
