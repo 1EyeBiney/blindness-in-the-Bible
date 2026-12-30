@@ -498,10 +498,45 @@ SPIRITUAL_PICTURES = {
          "caption": "Isaiah in the Temple, in the year that King Uzziah died. From Isaiah 6." + IMAGINED},
     ],
     "spiritual/the-veil": [
-        {"slot": "banner", "source": "site_batch1/09_saul.jpg", "name": "spiritual-the-veil-banner",
+        {"slot": "banner", "source": "ep20_the_veil/08_the_veil_lifted.jpg", "name": "spiritual-the-veil-lifted",
+         "crop": [0, 0, 2720, 1530],
+         "alt": "A thin linen cloth hangs in front of a small window in a stone wall. A hand reaches in from the "
+                "right and draws one edge of it aside, and bright morning light pours through the gap onto the "
+                "stone sill. Only the hand and sleeve are shown.",
+         "caption": "But whenever anyone turns to the Lord, the veil is taken away. From 2 Corinthians 3:16. The "
+                    "pictures on this page are paintings made for the episode. They are imagined, not records."},
+        {"slot": "around", "source": "ep20_the_veil/04_moses_veiled.jpg", "name": "spiritual-the-veil-moses",
+         "crop": [0, 0, 2720, 1530],
+         "alt": "A man stands in the desert with his back to us, a staff in his hand and a plain linen cloth "
+                "draped over his head. Far off in front of him a great crowd stands before rows of dark tents, "
+                "under a wall of red rock mountains.",
+         "caption": "When Moses had finished speaking with them, he put a veil over his face. From Exodus 34:33."
+                    + IMAGINED},
+        {"slot": "says", "source": "site_batch1/09_saul.jpg", "name": "spiritual-the-veil-banner",
          "alt": "Three men walking away from us down a dusty road between olive trees, toward a walled city in the "
                 "distance. The man in the middle is being led by the hand by the two on either side of him.",
          "caption": "So they led him by the hand into Damascus. From Acts 9:8." + IMAGINED},
+        {"slot": "word", "source": "ep20_the_veil/16_brother_saul.jpg", "name": "spiritual-the-veil-brother-saul",
+         "crop": [0, 0, 2720, 1530],
+         "alt": "A bare room with stone walls. A grey-haired man, seen from behind, stands and lays both hands on "
+                "the bowed head of a man kneeling on a mat in front of him. Neither face shows.",
+         "caption": "Brother Saul. From Acts 9:17." + IMAGINED},
+        {"slot": "place", "source": "ep20_the_veil/15_straight_street.jpg", "name": "spiritual-the-veil-straight-street",
+         "crop": [0, 0, 2720, 1530],
+         "alt": "A long, straight paved street in early morning, lined on both sides with tall stone columns and "
+                "market stalls. One man in a plain robe walks away from us down the middle of it.",
+         "caption": "Straight Street in Damascus, where Ananias was sent. From Acts 9:11." + IMAGINED},
+        {"slot": "map", "source": "maps/ep20.png", "name": "map-ep20",
+         "alt": "The series map, with Jerusalem marked in gold and a straight line running north and a little "
+                "east from it to Damascus. The Sea of Galilee and Mount Hermon are marked along the way.",
+         "caption": "The map, in words. Jerusalem is in gold, where Saul set out with letters from the high "
+                    "priest. Stand at Jerusalem and face north, with north at twelve o'clock. Damascus is ahead "
+                    "and a little to the right, at about one o'clock, about a hundred and thirty miles away, "
+                    "perhaps six days on the road. A straight line joins the two cities. It is only a line: Acts "
+                    "does not say which road Saul took, or where on it the light came, only that he was drawing "
+                    "near to Damascus. The Sea of Galilee lies a little more than halfway along, to the left of "
+                    "the line. Beyond it Mount Hermon is marked, the north boundary of the land. Damascus is past "
+                    "the mountain, in Syria, in a wide fertile plain on the edge of the desert."},
     ],
     "spiritual/salve-for-your-eyes": [
         {"slot": "banner", "source": "ep08_the_servants_eye/08_silver_weighed.jpg", "name": "spiritual-salve-for-your-eyes-banner",

@@ -374,24 +374,37 @@ ARE_WE_BLIND_TOO = {
 
 THE_VEIL = {
     "slug": "the-veil", "section": "spiritual", "title": "The veil", "draft": True,
-    # Reworked on 29 December 2026 on Brian's direction: the backbone is Saul, blinded and then sent to open eyes
-    # (Henry's reading), with Elymas the sorcerer as the second scene, Moses and the veil kept, and links back to
-    # the earlier episodes of the series. Plain words. Isaiah's Servant is Jesus, not Paul: Brian asked for care.
-    "question": _t("""Saul was a Pharisee. He could see, and he was wrong about Jesus. A light took his sight for
-                   three days. Then he was sent to open the eyes of others. Years later he wrote about a veil over
-                   the heart. What is that veil, and how does it come off?"""),
-    "passages": [("Acts", 9, 1, 22), ("Acts", 26, 12, 18), ("Acts", 13, 6, 12), ("Exodus", 34, 29, 35),
-                 ("2 Corinthians", 3, 12, 18), ("2 Corinthians", 4, 3, 6)],
+    # Reworked on 29 December 2026 on Brian's direction: Saul, blinded and then sent to open eyes (Henry's
+    # reading), with Elymas the sorcerer as the second scene and Moses and the veil kept. Isaiah's Servant is
+    # Jesus, not Paul: Brian asked for care.
+    # Brought into line with the finished episode 20 script on 30 December 2026: the veil comes first and runs
+    # through every part, most look-backs to earlier episodes and the asides about light are gone, the goads are
+    # explained, the reading that the veil began to lift on the road is added and labelled as ours, and Brian's
+    # words are the ones he approved for the episode that day. Still marked draft until he has read the page.
+    "question": _t("""Moses came down from the mountain and put a veil over his face. Many centuries later Paul
+                   wrote about a veil over the heart. Paul had once been a Pharisee named Saul, sure that he was
+                   right about Jesus. Then a light on the road left him without sight for three days. What is the
+                   veil, and how did it come off the man who wrote about it?"""),
+    "passages": [("Exodus", 34, 29, 35), ("2 Corinthians", 3, 12, 18), ("Acts", 9, 1, 22), ("Acts", 26, 12, 18),
+                 ("Acts", 13, 6, 12), ("2 Corinthians", 4, 3, 6)],
     "around": _ps(
-        """The last page ended with some Pharisees asking Jesus, "Are we blind too?" This page follows one
-        Pharisee. His name was Saul. Most of us know him by his other name, Paul.""",
-        """Saul was born in Tarsus and brought up in Jerusalem. He says he was "educated at the feet of Gamaliel".
-        Acts calls Gamaliel "a teacher of the law who was honored by all the people". Paul describes himself in
-        those years this way: "as to the law, a Pharisee; as to zeal, persecuting the church; as to righteousness
-        in the law, faultless." He knew the Scriptures well, and he was sure the followers of Jesus were
-        wrong.""",
-        """All of this comes after the cross and the resurrection. Jesus has gone up to heaven, and the number of
-        disciples in Jerusalem is growing.""",
+        """The last page followed a question. Some Pharisees asked Jesus, "Are we blind too?" This page follows
+        one Pharisee and one picture. The Pharisee is Saul. Most of us know him by his other name, Paul. The
+        picture is a veil.""",
+        """A veil is a cloth over the face. It keeps a person from seeing, or from being seen. Paul did not make
+        the picture up. He took it from Moses, so this page starts with Moses.""",
+        """That part of the story is long before Jesus, at Mount Sinai. Israel has come out of Egypt. Moses has
+        been up on the mountain with God, and he comes down carrying the two stone tablets of the Law.""",
+        """Many centuries later, Paul wrote a letter to the church at Corinth. In it he writes about people who
+        hear Moses read aloud and have not turned to the Lord. He says a veil covers their hearts.""",
+        """Paul had been brought up under that reading himself. He was born in Tarsus and brought up in
+        Jerusalem. He says he was "educated at the feet of Gamaliel". Acts calls Gamaliel "a teacher of the law
+        who was honored by all the people". Paul describes himself in those years this way: "as to the law, a
+        Pharisee; as to zeal, persecuting the church; as to righteousness in the law, faultless." He knew the
+        Scriptures well, and he was sure the followers of Jesus were wrong. Long afterward he told a king, "I
+        too was convinced that I ought to do all I could to oppose the name of Jesus of Nazareth.\"""",
+        """His story in Acts comes after the cross and the resurrection. Jesus has gone up to heaven, and the
+        number of disciples in Jerusalem is growing.""",
         """We first meet Saul at a killing. A believer named Stephen was brought before the council. He told them,
         "You stiff-necked people with uncircumcised hearts and ears!" They were enraged. Then Stephen said he
         could see heaven open, and the Son of Man standing at the right hand of God. "At this they covered their
@@ -404,15 +417,21 @@ THE_VEIL = {
         """What happened on that road is told three times in Acts. Luke tells it in chapter 9. Paul tells it
         himself in chapter 22, to a crowd in Jerusalem, and again in chapter 26, to King Agrippa. This page uses
         all three.""",
-        """The second scene is on the island of Cyprus. By then Saul was one of the teachers in the church at
-        Antioch. That church sent him out with Barnabas, and they sailed to Cyprus.""",
-        """Last, there is a letter. Paul wrote it to the church at Corinth. In it he reaches back to an old story
-        about Moses, from the book of Exodus. Moses had been up on Mount Sinai with God, and he came down
-        carrying the two stone tablets of the Law."""),
+        """There is one more scene, on the island of Cyprus. By then Saul was one of the teachers in the church
+        at Antioch. That church sent him out with Barnabas, and they sailed to Cyprus."""),
     "says": _ps(
-        """Start on the road. Saul was near Damascus. Paul says it was "About noon". A light from heaven flashed
-        around him, "brighter than the sun". He fell to the ground and heard a voice say, "Saul, Saul, why do you
-        persecute Me?\"""",
+        """Start with Moses. When he came down the mountain, "he was unaware that his face had become radiant
+        from speaking with the LORD". The people saw his face shining, "and they were afraid to approach him".
+        Moses called them back and told them everything the LORD had said. Then: "When Moses had finished
+        speaking with them, he put a veil over his face." He took the veil off whenever he went in to speak with
+        the LORD. He put it back on after he had come out and told the people what he had been commanded.""",
+        """Now Paul's letter. He picks up that veil, and he moves it. First it is on the face of Moses. Then it
+        is on the reading: "to this day the same veil remains at the reading of the old covenant". Then it is on
+        the people listening: "when Moses is read, a veil covers their hearts". Then he gives the way out: "But
+        whenever anyone turns to the Lord, the veil is taken away.\"""",
+        """Now the man who wrote that. Saul was near Damascus. Paul says it was "About noon". A light from heaven
+        flashed around him, "brighter than the sun". He fell to the ground and heard a voice say, "Saul, Saul,
+        why do you persecute Me?\"""",
         """Saul asked two questions. The first was, "Who are You, Lord?" The answer was, "I am Jesus, whom you
         are persecuting". The second was, "What should I do, Lord?" The answer was, "Get up and go into
         Damascus", and then, "There you will be told all that you have been appointed to do.\"""",
@@ -443,29 +462,25 @@ THE_VEIL = {
         """Luke says, "Immediately mist and darkness came over him, and he groped about, seeking someone to lead
         him by the hand." The governor saw it. "He believed, for he was astonished at the teaching about the
         Lord." Acts says nothing more about Elymas.""",
-        """Now Moses. When he came down the mountain, "he was unaware that his face had become radiant from
-        speaking with the LORD". The people saw his face shining, "and they were afraid to approach him". Moses
-        called them back and told them everything the LORD had said. Then: "When Moses had finished speaking with
-        them, he put a veil over his face." He took the veil off whenever he went in to speak with the LORD. He
-        put it back on after he had come out and told the people what he had been commanded.""",
-        """Paul picks up that veil in his letter, and he moves it. First it is on the face of Moses. Then it is on
-        the reading: "to this day the same veil remains at the reading of the old covenant". Then it is on the
-        people listening: "when Moses is read, a veil covers their hearts". Then he gives the way out: "But
-        whenever anyone turns to the Lord, the veil is taken away.\"""",
-        """A few lines later he uses the picture once more: "even if our gospel is veiled, it is veiled to those who are perishing". And he names an enemy: "The god of this age has blinded the minds of unbelievers,
-        so they cannot see the light of the gospel of the glory of Christ". And he finishes the thought with a
-        sentence about light: "For God, who said, 'Let light shine out of darkness,' made His light shine in our
-        hearts"."""),
+        """Last, back to Paul's letter. A few lines after the veil over the heart, he uses the picture once more:
+        "even if our gospel is veiled, it is veiled to those who are perishing". And he names an enemy: "The god
+        of this age has blinded the minds of unbelievers, so they cannot see the light of the gospel of the
+        glory of Christ". He finishes the thought this way: "For God, who said, 'Let light shine out of
+        darkness,' made His light shine in our hearts"."""),
     "plain": {
         "title": "The veil, one step at a time",
         "items": [
             ("What a veil is", _t(
                 """A veil is a piece of cloth worn over the face. Strong's dictionary gives the Greek word Paul
-                uses as a cover. That makes it a different kind of picture from a callus. A callus is part of the person. A veil is something laid over, and it can be lifted off. Paul does not make it sound harmless, though. In the same sentence he says, "their minds were closed".""")),
+                uses as a cover. That makes it a different kind of picture from the callus of the last page. A
+                callus is part of the person. A veil is something laid over, and it can be lifted off. Paul does
+                not make it sound harmless, though. In the same place he says, "their minds were closed".""")),
             ("Why Moses wore one", _t(
                 """Exodus does not say why Moses put the veil on. It says when. He spoke to the people with his
                 face uncovered, and he covered it when he had finished. Paul gives a reason in his letter. Moses
-                did it, he says, "to keep the Israelites from gazing at the end of what was fading away". Paul says the shine on his face did not last. He calls it a "fleeting glory". Exodus does not mention that.""")),
+                did it, he says, "to keep the Israelites from gazing at the end of what was fading away". Paul
+                says the shine on his face did not last. He calls it a "fleeting glory". Exodus does not mention
+                that.""")),
             ("Paul moves the veil", _t(
                 """Paul's point is not really about the face of Moses. It is about what happens when the books of
                 Moses are read aloud. That happened every week. James says Moses "is read in the synagogues on
@@ -474,80 +489,109 @@ THE_VEIL = {
                 them. As this page reads it, Saul had been one of those hearers. He was educated, he says, "in
                 strict conformity to the law of our fathers".""")),
             ("Who put it there?", _t(
-                """Paul says it more than one way, as the last page found with Isaiah's verse. In one line he
-                says only that "their minds were closed". Strong's dictionary gives that Greek word as to
-                petrify. It is the word John used for hardened hearts on the last page. In another line there is
-                an enemy at work: "The god of this age has blinded the minds of unbelievers". And when Paul speaks
-                of his own past, he blames nobody else. He says, "I was formerly a blasphemer, a persecutor, and a
-                violent man". Then he adds, "I had acted in ignorance and unbelief".""")),
+                """Paul does not say who laid the veil over the reading of Moses. In one line he says only that
+                "their minds were closed". Strong's dictionary gives that Greek word as to petrify. It is the
+                word John used for hardened hearts on the last page. In another line there is an enemy at work:
+                "The god of this age has blinded the minds of unbelievers". And when Paul speaks of his own past,
+                he blames nobody else. He says, "I was formerly a blasphemer, a persecutor, and a violent man".
+                Then he adds, "I had acted in ignorance and unbelief".""")),
             ("How it comes off", _t(
                 """Paul's sentence is short: "whenever anyone turns to the Lord, the veil is taken away". He does
-                not say the person pulls it off. And he says, "only in Christ can it be removed". Now look at the
-                road again. Saul's first words to Jesus were a question: "Who are You, Lord?" His next words were
-                another: "What should I do, Lord?" On the last page, the man born blind asked, "Who is He, Sir?"
-                Both men asked, and both were answered.""")),
-            ("Light out of darkness", _t(
-                """Near the start of the Bible we read, "And God said, 'Let there be light,' and there was light."
-                Paul seems to have that in mind. The God who said it, he writes, "made His light shine in our
-                hearts". He says our hearts, so he counts himself in. On the road the light was all around Saul,
-                and it was too bright for his eyes. In the letter, the light shines in the heart.""")),
-            ("Whose work is opening eyes?", _t(
-                """Jesus sent Paul "to open their eyes". Does that make Paul the one who opens them? Paul did not claim the light as his own. In the same speech to Agrippa he says it is the Christ who "would proclaim light
-                to our people and to the Gentiles". Long before, Isaiah had written of God's Servant as "a light
-                to the nations, to open the eyes of the blind". Matthew quotes the opening of that chapter of
-                Isaiah, "Here is My Servant", and says Jesus fulfilled it. So the Servant of that passage is Jesus, not Paul. The light is Christ's, and Paul was sent to carry it. Paul says as much in this same
-                letter: "For we do not proclaim ourselves, but Jesus Christ as Lord".""")),
+                not say the person pulls it off. And he says, "only in Christ can it be removed". Right after the
+                veil he writes, "where the Spirit of the Lord is, there is freedom".""")),
+            ("When did it start to come off Saul?", _t(
+                """Look at the road again. A veil keeps a person from seeing. But the meeting that tells Saul who
+                Jesus is, is the same meeting that leaves him unable to see. The voice says, "I am Jesus". Saul
+                calls Him Lord and asks, "What should I do, Lord?" Paul's own rule was that the veil is taken
+                away when anyone turns to the Lord. Acts does not use the word veil here. Paul does not say in so
+                many words that his own veil came off on the road. So this is our own reading. But we think the
+                road is where it began to lift. He could see nothing, and he was beginning to see.""")),
+            ("The three days and the scales", _t(
+                """In those three days the Lord says of Saul, "he is praying". Ananias calls him "Brother Saul"
+                before the scales fall, not after. Then "something like scales fell from Saul's eyes". It is easy to take
+                the scales as the moment Saul's eyes were opened in the deeper sense. Matthew Henry, quoted
+                further down, takes the falling scales as a sign of that. We do not disagree. But as this page reads it, the veil
+                had been lifting for three days by then. It began on the road, when he called Jesus Lord. It
+                showed in the praying. The scales are where it could be seen. That is our own reading, and Acts
+                does not put a moment on it.""")),
+            ("Who takes it away?", _t(
+                """Jesus sent Paul "to open their eyes". Does that make Paul the one who lifts the veil? Paul did
+                not claim that. God "made His light shine in our hearts", he writes. He says our hearts, so he
+                counts himself in. And in the same place he says, "For we do not proclaim ourselves, but Jesus
+                Christ as Lord". As this page reads it, the veil is taken away,
+                and Paul is not the one who takes it. He was sent to tell people where to turn.""")),
         ],
     },
     "notice": _ps(
-        """Notice the order of things in Saul's life. For years he could see, and he could not see who Jesus was.
-        Then the light came, and the light is what took his sight. Then Ananias put the two things in one
-        sentence: "so that you may see again and be filled with the Holy Spirit". In this one man the two kinds
-        of darkness meet.""",
-        """He had been sure of himself. He told Agrippa, "I too was convinced that I ought to do all I could to
-        oppose the name of Jesus of Nazareth." On the last page the men questioning the man born blind said, "We
-        know that this man is a sinner." And in his letter to the Romans, Paul speaks to someone who relies on
-        the Law and is "convinced that you are a guide for the blind, a light for those in darkness". Episode 18
-        was about guides like that. Paul does not say he is describing his old self there. Matthew Henry, quoted
-        further down, made that link.""",
-        """In the Berean Bible, when Paul tells the story to Agrippa, he gives a line that the other two tellings leave out: "It is hard
-        for you to kick against the goads." A goad is a pointed stick for driving an ox. The saying may suggest that Saul had been prodded before that day. That is this page's own reading, and Acts does not say. It does say that he was there when
-        Stephen prayed, "Lord, do not hold this sin against them.\"""",
-        """Notice what blinded him. It was not darkness. It was light, at noon, "brighter than the sun". Episode
-        17 was about a great light coming to people who walked in darkness. Here the light shines around Saul and the men with him, and for three days it is more than Saul's eyes can take.""",
-        """In Luke's telling, and in Paul's speech at Jerusalem, Saul hears on the road, "you will be told what you must do". His errand is not given there. He is led by the hand into a city, and for three days he cannot see. The one who comes to him is one of the people he had come to arrest. And that man calls him brother before the scales fall, not after. When Paul tells the story to Agrippa he is brief. He leaves Ananias out and gives the errand as the words of Jesus.""",
+        """Notice how little Saul is told on the road in two of the three tellings. In Luke's telling, all he hears
+        about what comes next is, "you will be told what you must do". Paul's speech at Jerusalem says much the
+        same. In that telling too, the errand is not given on the road. He is led by the hand into a city, and he
+        waits. When Paul tells the story to Agrippa, he leaves Ananias out, and the errand comes as the words of
+        Jesus on the road.""",
+        """Notice who comes to him. It is one of the people he had come to arrest. Ananias has heard about this
+        man, and he says so. He is told, "Go!" And his first words to Saul are "Brother Saul". Then he puts two
+        things in one sentence: "so that you may see again and be filled with the Holy Spirit".""",
+        """During those three days, nobody in the story calls Saul blind in the second sense, the sense this
+        series follows. The Lord says "he is praying" and calls him "My chosen instrument". All of that is before
+        the scales fall.""",
+        """In the Berean Bible, when Paul tells the story to Agrippa, he gives a line that the other two tellings
+        leave out: "It is hard for you to kick against the goads." Picture an ox pulling a plow. The farmer walks
+        behind with a long stick that has a sharp point. That stick is a goad. A touch of it tells the ox which
+        way to go. An ox that does not want to go kicks back at it.""",
+        """Here is this page's own reading of that line. The goad comes before the kick. If Saul had been
+        kicking, something had been prodding him. Acts does not say what. But Saul was there when Stephen died.
+        He was there when Stephen cried out, "Lord, do not hold this sin against them." And he had dragged men
+        and women out of their houses. We think those things stayed with him. Years later Paul still spoke of
+        that day: "when the blood of Your witness Stephen was shed, I stood there giving my approval".""",
+        """In that same telling Jesus gives Paul his errand: "I am sending you to them to open their eyes". The
+        man who could not see for three days is sent to open eyes. Matthew Henry saw that connection three
+        hundred years ago. His words are further down this page.""",
         """Now put Cyprus beside Damascus. Saul's companions "led him by the hand". Elymas went about "seeking
         someone to lead him by the hand". Saul was without sight for three days. Elymas was to be blind "for a
-        time". The words are close. And it is Paul who tells Elymas he will be blind, a man who had once been led that way himself. As far as Acts tells us, it is the first miracle done through Paul.""",
+        time". The words are close. And it is Paul who tells Elymas he will be blind, a man who had once been led
+        that way himself. As far as Acts tells us, it is the first miracle done through Paul.""",
         """The two stories are not the same, and the difference matters. Acts does not call Saul's blindness a
         punishment. In those three days the Lord says "he is praying" and calls him "My chosen instrument".
         Elymas's blindness is a judgment, and Paul says so: "the hand of the Lord is against you". Even there, the
         words are "for a time". And we are not told how his story ended.""",
-        """Think about what Elymas was doing. He was at the governor's side, and he "tried to turn the proconsul
-        from the faith". In episode 18 Jesus said, "If a blind man leads a blind man, both will fall into a pit."
-        On Cyprus the man who was steering the governor loses his sight and has to look for a guide himself.
-        The governor is the one who comes to see. That link is this page's own reading.""",
-        """Acts ends in Rome, with Paul still explaining Jesus "from the Law of Moses and the Prophets". Luke
-        says, "Some of them were convinced by what he said, but others refused to believe." And the last
-        Scripture Paul quotes in Acts is the one from the last page: "For this people's heart has grown callous;
-        they hardly hear with their ears, and they have closed their eyes." The man who was blinded on the road
-        is the one who reads it out."""),
+        """One more thing about Elymas, and it is this page's own reading. He stood at the governor's side and
+        "tried to turn the proconsul from the faith". He was trying to keep something between the governor and
+        what Paul was saying. You could say he was holding a veil in place. Now look at what Luke says came over
+        Elymas: "mist and darkness". The man who tried to keep another man covered is covered himself, for a
+        time. And the governor is the one who comes to see. "He believed", Luke says."""),
     "assumes": _t("""What do these stories take for granted about a person who cannot see? That he will need
                   someone to lead him on a strange road. Saul's companions led him by the hand, and Elymas went
                   looking for someone to do the same. Saul is not treated as less of a man for it. During his
                   three days the Lord says he is praying and calls him "My chosen instrument". Ananias calls him
                   "Brother Saul" while he still cannot see. One of the two stories does use blindness as a
                   judgment. It is a judgment on one man who was working against the faith, and it is "for a
-                  time". The Bible does not say that every blind person is under judgment. When the disciples asked whose sin had made a man
-                  blind from birth, Jesus said, "Neither this man nor his parents sinned"."""),
-    "who": _t("""Count who is called blind on this page. Paul writes of unbelievers, whose minds "the god of this
-              age has blinded". He writes of people at the reading of Moses with a veil over their hearts. Those
-              are people whose eyes work. Two men on this page lose their eyesight for a time, Saul and Elymas.
-              During the three days when Saul could not see, nobody in the story calls him blind in the second
-              sense. The Lord calls him chosen. Paul does not use the word blind for his earlier self. He says he
-              acted "in ignorance and unbelief". Matthew Henry was willing to say it for him, and his words are
-              further down this page."""),
-    "brian": [],
+                  time". The Bible does not say that every blind person is under judgment. When the disciples
+                  asked whose sin had made a man blind from birth, Jesus said, "Neither this man nor his parents
+                  sinned"."""),
+    "who": _t("""Count who is called blind on this page, or veiled. Paul writes of unbelievers, whose minds "the
+              god of this age has blinded". He writes of people at the reading of Moses with a veil over their
+              hearts. Those are people whose eyes work. Two men on this page lose their eyesight for a time, Saul
+              and Elymas. During the three days when Saul could not see, the Lord called him chosen and Ananias
+              called him brother. Paul does not use the word blind, in that second sense, for his earlier self. He says he acted "in
+              ignorance and unbelief". Matthew Henry was willing to say it for him. As Henry reads it, Saul's
+              spiritual blindness was in the years before, when he could see. His words are further down this
+              page."""),
+    # Brian's words, as he approved them for the episode on 30 December 2026 after reading the whole script.
+    "brian": [
+        _t("""After I went blind, I sat around for two years and did not do much. I had to be led around, mostly
+           by the hand, because I had not learned the right way to take someone's elbow. It drove me nuts. I felt
+           helpless, and I felt worthless."""),
+        _t("""I did not feel much like eating or drinking either. I was just sad and depressed."""),
+        _t("""Jesus did not tell Saul to go and recover. He did not tell him to go and shrink away. He told him
+           to get up and go, and that he would be told what to do."""),
+        _t("""I never got a direct message like that. But in time I started to feel that I still had many things
+           to do."""),
+        _t("""Saul did not eat or drink for three days. I think he used that time to fast and pray. I used mine
+           to be sad. But I think each of us needed to be worked on before we were ready to begin our new life's
+           work."""),
+        _t("""A veil is supposed to keep you from seeing. I think Saul's started to come off on the day his eyes
+           stopped working."""),
+    ],
     "place_and_time": [],
 }
 
@@ -828,11 +872,19 @@ ARE_WE_BLIND_TOO["place_and_time"] = [
 ]
 
 THE_VEIL["place_and_time"] = [
-    _pt("""From Jerusalem to Damascus was, in Easton's words, "a long journey of about 130 miles, which would
-        occupy perhaps six days". Saul was near the end of it when the light came. Acts does not say whether the party rode or walked. Acts speaks of "the synagogues in Damascus", so there was more than one. Josephus tells of a massacre there during the Jewish war, a generation later,
-        in which the Jews killed were "in number ten thousand". Ananias was sent to a house on Straight Street. Easton describes that street as "a long broad street, running from east to west, about a mile in length". Smith's dictionary is careful about the houses shown to visitors: "little confidence can be placed in
+    _pt("""Where is this? Stand at Jerusalem and face north, with north at twelve o'clock. Damascus is ahead of you
+        and a little to the right, at about one o'clock. Easton calls it "a long journey of about 130 miles,
+        which would occupy perhaps six days". The Sea of Galilee is a little more than halfway there. Beyond it
+        stands Mount Hermon. Easton says of that mountain, "It marks the north boundary of Palestine". Damascus
+        is past it, in Syria. Smith's dictionary says the city lies "in a plain of vast size and of extreme
+        fertility", "on the edge of the desert". So Saul was leaving the country to make his arrests. Acts does
+        not name the road he took or the exact spot, and it does not say whether the party rode or walked. Luke
+        says only that Saul "drew near to Damascus". The clock direction and the halfway point are worked out
+        from the map, in a straight line.""",
+        f"{EASTON}, entries \"Paul\" and \"Hermon\"; {SMITH}, entry \"Damascus\"; Acts 9:3.", EA, SM),
+    _pt("""Acts speaks of "the synagogues in Damascus", so there was more than one. Josephus tells of a massacre there during the Jewish war, in which the Jews killed were "in number ten thousand". Ananias was sent to a house on Straight Street. Easton describes that street as "a long broad street, running from east to west, about a mile in length". Smith's dictionary is careful about the houses shown to visitors: "little confidence can be placed in
         any of these traditions".""",
-        f"{EASTON}, entries \"Paul\" and \"Street\"; Josephus, The Wars of the Jews (Whiston's translation, "
+        f"{EASTON}, entry \"Street\"; Josephus, The Wars of the Jews (Whiston's translation, "
         f"1737), Book II, chapter 20; {SMITH}, entry \"Damascus\".", EA, JW, SM),
     _pt("""Saul's teacher was one of the most respected men in Jerusalem. Smith's dictionary says he "is generally identified with the very celebrated Jewish doctor Gamaliel, grandson of Hillel". Doctor here means a teacher of the Law. Easton thinks Saul was sent to Jerusalem to study "when about thirteen years of age probably". Smith's sees the irony: "He who was to resist so stoutly the usurpations
         of the law had for his teacher one of the most eminent of all the doctors of the law." Whatever kept Saul
@@ -851,14 +903,11 @@ THE_VEIL["place_and_time"] = [
         what was fading away".""", f"{EASTON}, entry \"Veil\".", EA),
     _pt("""Matthew Henry said outright what Paul never quite says of himself. "Paul, being a Pharisee, was proud of
         his spiritual eyesight." He goes straight to the question from our last page: "The Pharisees said, Are we
-        blind also?" And then to the guides of episode 18: "they were confident that they themselves were guides
-        to the blind". Then he gives his reading of the three days: "Now Paul was thus struck with bodily blindness
+        blind also?" Then he gives his reading of the three days: "Now Paul was thus struck with bodily blindness
         to make him sensible of his spiritual blindness". Sensible here means aware. That is Henry's reading.
         Acts gives the cause, which was the light. It does not give a purpose.""",
         f"{HENRY}, on Acts 22.", H6),
-    _pt("""Henry noticed how it was done. People who are being turned round, he says, are struck blind as Paul was, "not by darkness, but by light". He is not of one mind about the cause, though. Writing on Acts 9 he says, "It was not so much this glaring light", but "a sight of Christ, whom the rest saw not". Paul's own words are that the light blinded him. Henry compares it to the mud Jesus put on the eyes of the man born
-        blind, in our first episode: "the putting of clay upon the eyes of the blind man was the designed method
-        of his cure". And he tied the scales to the work Paul was given. Opening eyes was "what Saul was sent
+    _pt("""Henry noticed how it was done. Sinners who are being brought to see their sin, he says, are struck blind as Paul was, "not by darkness, but by light". He is not of one mind about the cause, though. Writing on Acts 9 he says, "It was not so much this glaring light", but "a sight of Christ, whom the rest saw not". Paul's own words are that the light blinded him. And he tied the scales to the work Paul was given. Opening eyes was "what Saul was sent
         among the Gentiles to do, by the preaching of the gospel, and therefore must first experience it in
         himself".""", f"{HENRY}, on Acts 9 and Acts 22.", H6),
     _pt("""On being led by the hand, Henry saw a man whose plans had been turned upside down. Saul had meant to
@@ -866,6 +915,20 @@ THE_VEIL["place_and_time"] = [
         Damascus". But Henry did not think he was left alone in those three days. "Though Saul was sadly mortified
         when he lay three days blind, yet he was not abandoned." By mortified he means crushed in spirit. He pictures Saul in those days as "suffering God's terrors for his sins". And of Saul's question, What shall I do, Henry says, "never did Christ leave any that were brought
         to that".""", f"{HENRY}, on Acts 9.", H6),
+    _pt("""The Lord says of Saul, "he is praying". Matthew Henry stops on that. Saul was a Pharisee, and Henry
+        supposes he had made long prayers like the rest of them. But Henry says, "then he said his prayers, now
+        he prayed them". And he takes the praying as proof: "There is no question, saith Christ, but he is a true
+        convert, for behold he prayeth." That is before the scales fall. Of the cure and the falling scales, Henry says, "This signified the recovering of him", and first of all "From the darkness of his unconverted state". Henry
+        does not use the word veil in either place. Joining his words to the veil is this page's own step.""",
+        f"{HENRY}, on Acts 9.", H6),
+    _pt("""What did the saying about the goads mean? Easton says it "was proverbial for unavailing resistance to
+        superior power". In plain words, it was a proverb for fighting something too strong for you. Matthew
+        Henry says that kicking like that "will be of fatal consequence to him that does it". And he says who
+        does it: "Those kick at the goad that stifle and smother the convictions of conscience". That is close to
+        this page's reading that something had been prodding Saul before that day. The King James Bible, which
+        Henry and Easton read, has the line in Acts 9 as well. The Berean has it only where Paul speaks to
+        Agrippa, in Acts 26.""",
+        f"{EASTON}, entry \"Goad\"; {HENRY}, on Acts 9.", EA, H6),
     _pt("""A. T. Robertson, writing in 1915, read Paul's later letter straight back into the Damascus road: "The
         god of this world could blind him no longer." He was moved by what came next: "There is infinite pathos in
         the picture of the blind Saul led by the hand". Augustine needed one sentence for the whole event: "That
@@ -874,8 +937,7 @@ THE_VEIL["place_and_time"] = [
         f"{ISBE}, article \"Paul, the Apostle\"; Augustine, Homilies on the First Epistle of John, Homily VIII "
         "(printed with his Homilies on the Gospel of John).", "isbe_1915_vol4.txt", AU),
     _pt("""Were there real scales? Luke says "something like scales". The 1915 encyclopedia says there is nothing
-        in the text which "compels us to think of literal scales", and the writer of its article on blindness thought it "was doubtless a temporary paralysis of the retinal cells from the bright light". Did Paul's eyes ever
-        fully recover? The Bible does not say. Some have thought that his thorn in the flesh was poor sight. Easton thought it likely: "With a great amount of probability, it has been alleged that his malady was defect of sight, consequent on the dazzling light which shone around him at his conversion". The encyclopedia's writer on blindness agrees: "It probably left behind a weakness of the eyes". Matthew Henry, nearly two centuries earlier, makes no such link. The Bible leaves it open.""",
+        in the text which "compels us to think of literal scales", and the writer of its article on blindness thought Paul's blindness "was doubtless a temporary paralysis of the retinal cells from the bright light". Luke says "his sight was restored". Whether any weakness stayed with him afterward, the Bible does not say. Some have thought that his thorn in the flesh was poor sight. Easton lists several views, and says of this one: "With a great amount of probability, it has been alleged that his malady was defect of sight, consequent on the dazzling light which shone around him at his conversion". The encyclopedia's writer on blindness thought it probable: "It probably left behind a weakness of the eyes". Matthew Henry, nearly two centuries earlier, makes no such link. The Bible leaves it open.""",
         f"{ISBE}, articles \"Scales\" and \"Blindness\"; {EASTON}, entry \"Thorn in the flesh\"; {HENRY}, on "
         "Galatians 4 and 6.", "isbe_1915_vol4.txt", "isbe_1915_vol1.txt", EA, H6),
     _pt("""What is the veil? Augustine: "By the veil he means the covering over of prophecy, so that it was not
@@ -895,7 +957,7 @@ THE_VEIL["place_and_time"] = [
         staff. Smith's dictionary says that across the Roman empire "imposture was rampant", and it speaks of
         "the lucrative trade of such men as Simon Magus". Lucrative means it paid well.""",
         f"Strong's Greek Dictionary (1890), entry 3097; {ISBE}, article \"Bar-Jesus\"; {EASTON}, entry "
-        f"\"Bar-jesus\"; {SMITH}, entry \"Divination\".", "isbe_1915_vol1.txt", EA, SM),
+        f"\"Bar-jesus\"; {SMITH}, entry \"Divination\".", "isbe_1915_vol1.txt", EA, SM, "strongs-greek-dictionary.js"),
     _pt("""Elymas was a Jew, and the Law of Moses forbade what he did. Deuteronomy says, "Let no one be found
         among you" who "practices sorcery". Matthew Henry describes him as "a conjurer", a man who "took on him
         to tell people their fortune". He does not think the governor had sent for him. He writes that Elymas
@@ -909,16 +971,14 @@ THE_VEIL["place_and_time"] = [
         because of what Elymas had been doing: "he shut his eyes, the eyes of his mind, against the light of the
         gospel", and "he sought to blind the deputy". Deputy is the King James word for the governor. Then Henry
         turns it over: "Yet it was a moderate punishment". He gives two reasons. Elymas "was only struck blind, when he might most justly have been struck dead". And "it was only for a season". He
-        thinks the man's sight was to be given back "to try if he will be led to repentance either by the judgments of God or by his mercies". He also calls it a warning of "a much sorer punishment if he repent not". Luke's words are close to the ones he had used of Saul at Damascus.
+        thinks the man's sight was to be given back "to try if he will be led to repentance either by the judgments of God or by his mercies". He also calls it a foretaste of "a much sorer punishment if he repent not". Luke's words are close to the ones he had used of Saul at Damascus.
         Elymas went "seeking someone to lead him by the hand".""",
         f"{HENRY}, on Acts 13; Acts 13:11.", H6),
     _pt("""Whose light is it? Later in the same chapter of Acts, Paul and Barnabas quote Isaiah about their own
         orders: "I have made you a light for the Gentiles". Matthew Henry takes those words as spoken first to
         the Messiah. He writes, "Wherever Christ is designed to be salvation, he is set up to be a light; he
-        enlightens the understanding, and so saves the soul." In episode 17, Simeon said the same thing over
-        the child in the Temple: "a light for revelation to the Gentiles". And on Acts 9 Henry writes, "Christ's commission is to open the blind eyes". So when Jesus sends Paul to open eyes,
-        Paul goes as a messenger carrying someone else's light.""",
-        f"Acts 13:47, quoting Isaiah 49:6; {HENRY}, on Acts 13; Luke 2:32.", H6),
+        enlightens the understanding, and so saves the soul." And on Acts 9 Henry writes, "Christ's commission is to open the blind eyes". So, as this page reads it, when Jesus sends Paul to open eyes, Paul goes as a messenger carrying someone else's light.""",
+        f"Acts 13:47, quoting Isaiah 49:6; {HENRY}, on Acts 13 and Acts 9.", H6),
 ]
 
 SALVE_FOR_YOUR_EYES["place_and_time"] = [
@@ -1062,6 +1122,6 @@ BLIND_GUIDES["see_also"] = [
     ("spiritual/a-great-light.html", "A great light: the first study in this series"),
 ]
 ARE_WE_BLIND_TOO["see_also"] = [('stories/man-born-blind.html', 'The man born blind: the whole of John 9'), ('stories/blind-and-mute-man.html', "A man who was blind and mute, earlier in Matthew's account"), ('stories/bethsaida.html', 'The blind man at Bethsaida, where the boat landed'), ('spiritual/blind-guides.html', 'Blind guides: the study before this one'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
-THE_VEIL["see_also"] = [('stories/saul-on-the-damascus-road.html', 'Saul on the road to Damascus'), ('stories/elymas.html', 'Elymas the sorcerer'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
+THE_VEIL["see_also"] = [('stories/saul-on-the-damascus-road.html', 'Saul on the road to Damascus'), ('spiritual/are-we-blind-too.html', 'Are we blind too? The study before this one'), ('stories/elymas.html', 'Elymas the sorcerer'), ('picture/eyes-that-cannot-see.html', 'The verses on eyes that cannot see, read one group at a time')]
 SALVE_FOR_YOUR_EYES["see_also"] = [('picture/gods-people-called-blind.html', "The verses where God's own people are called blind, read one group at a time")]
 EYES_OPENED["see_also"] = [('picture/eyes-opened.html', 'The verses that promise the eyes of the blind will be opened'), ('stories/answer-to-john.html', "Jesus's answer to John the Baptist"), ('walk-by-faith.html', 'We walk by faith, not by sight'), ('spiritual/a-great-light.html', 'A great light: the first study in this series')]
